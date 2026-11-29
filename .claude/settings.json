@@ -3,7 +3,21 @@
     "allow": [
       "mcp__Notion__notion-fetch",
       "mcp__Notion__notion-search",
-      "mcp__Notion__notion-update-page"
+      "mcp__Notion__notion-update-page",
+      "mcp__Notion__notion-query-data-sources",
+      "mcp__Notion__notion-update-data-source",
+      "mcp__Notion__notion-create-pages",
+      "mcp__Notion__notion-create-view",
+      "mcp__Notion__notion-update-view",
+      "mcp__Notion__notion-get-comments",
+      "mcp__Notion__notion-list-page-backlinks"
+    ],
+    "ask": [
+      "mcp__Notion__notion-delete-pages",
+      "mcp__Notion__notion-delete-databases",
+      "mcp__Notion__notion-move-pages",
+      "mcp__Notion__notion-restore-pages",
+      "mcp__Notion__notion-restore-version"
     ]
   }
 }
