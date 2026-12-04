@@ -19,5 +19,30 @@
       "mcp__Notion__notion-restore-pages",
       "mcp__Notion__notion-restore-version"
     ]
+  },
+  "autoCompactWindow": 400000,
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": 400000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 400000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 400000
+    }
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/context_check.py\" 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/context_check.py\" 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }
