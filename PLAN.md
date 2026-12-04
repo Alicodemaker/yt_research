@@ -11,7 +11,7 @@ Two standard-library scripts, run by a GitHub Action every night and from a "Run
 3. ✅ `tools/guide_snapshot.py` + tests: walk the page's blocks recursively and write Markdown (headings, lists, to-dos, toggles as indented lists, callouts, quotes, code, tables, links, bold/italic/code). Child databases and unknown blocks become a one-line placeholder. The first line records when the page was last edited in Notion (not the run time, so an unchanged page makes no commit).
 4. ✅ `tools/yt_export.py` + tests: query rows with Status `New`; for each, write title, link and the transcript (the page's code blocks) to `inbox/<id>.txt`; delete inbox files for rows that are no longer `New`, so `inbox/` always mirrors New.
 5. ✅ `.github/workflows/notion-sync.yml`: nightly (about 03:00 Copenhagen) + `workflow_dispatch`; runs both scripts with the `NOTION_TOKEN` secret and commits `docs/guide.md` and `inbox/` to main only if they changed.
-6. AGENTS.md: the filing rule and the Sonnet-worker brief read `docs/guide.md` and `inbox/` first (check the snapshot date; if older than a day, ask the user to tap Run workflow). README: the one-time setup (add the secret, share the page with the integration).
+6. ✅ AGENTS.md: the filing rule and the Sonnet-worker brief read `docs/guide.md` and `inbox/` first (check the snapshot date; if older than a day, ask the user to tap Run workflow). README: the one-time setup (add the secret, share the page with the integration).
 
 ## What we're NOT doing
 
