@@ -8,7 +8,7 @@ This is the only rules file for this repo. `CLAUDE.md` points here, and rules mu
 - **For:** one person doing research, mostly from a Claude Code cloud session started on an Android phone, with a Windows PC as fallback.
 - **Main problem:** getting channel video lists, video metadata and plain-text transcripts into Claude without manual copying.
 - **Version 1 must:** provide `channel_videos.py` (latest / popular videos) and `video_info.py` (metadata, chapters, transcript). Cloud backend first (YouTube Data API + Supadata), local backend as fallback (yt-dlp + youtube-transcript-api). Clear JSON errors.
-- **Version 1 must NOT:** see "What we're NOT doing" in `PLAN.md`.
+- **Version 1 must NOT:** see "What we're NOT doing" in `docs/plans/2026-11-yt-research-skill.md`.
 - **Budget:** 0 kr/month at up to 50 videos a month (free tiers only).
 - **Data:** nothing is stored. Keys come from environment variables.
 

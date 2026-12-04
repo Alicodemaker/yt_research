@@ -76,6 +76,6 @@ Without `uv`, run `pip install -U yt-dlp youtube-transcript-api` once, then use 
 
 ## Development
 
-- **Rules:** [AGENTS.md](AGENTS.md) is the single rules file. `CLAUDE.md` only points to it. The plan is in [PLAN.md](PLAN.md).
+- **Rules:** [AGENTS.md](AGENTS.md) is the single rules file. `CLAUDE.md` only points to it. The current plan is in [PLAN.md](PLAN.md); finished plans are in [docs/plans/](docs/plans/).
 - **Tests:** `pip install pytest`, then `pytest -q`. They run offline with fakes of each service, and CI runs them on every pull request.
 - **When YouTube changes something:** update yt-dlp first (`pip install -U yt-dlp`). `uv run` always gets a recent version.
