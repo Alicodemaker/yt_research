@@ -74,8 +74,20 @@ uv run scripts/video_info.py https://youtu.be/dQw4w9WgXcQ --lang da,en
 
 Without `uv`, run `pip install -U yt-dlp youtube-transcript-api` once, then use `python scripts/...`. All options and error codes are in [`yt-research/SKILL.md`](yt-research/SKILL.md).
 
+## Notion sync (guide and New videos as local files)
+
+The **Notion sync** Action copies the "Build with AI" page to `docs/guide.md` and every 🎬 YT videos row with Status `New` to `inbox/<video id>.txt`, every night (about 03:00 Copenhagen time) and whenever you tap **Actions → Notion sync → Run workflow** in the GitHub app. It commits to `main` only when something changed. Sessions read these files instead of fetching Notion, which saves a lot of tokens.
+
+One-time setup:
+
+1. GitHub → this repo → **Settings → Secrets and variables → Actions → New repository secret**: name `NOTION_TOKEN`, value: the same Notion integration secret `yt_notion.py` uses.
+2. In Notion, share the **Build with AI** page with that integration (page ⋯ → Connections), like 🎬 YT videos already is.
+3. Tap **Run workflow** once and check that a commit with `docs/guide.md` and `inbox/` appears.
+
+The scripts are `tools/guide_snapshot.py` and `tools/yt_export.py` (standard library, read-only). They also run on a PC: set `NOTION_TOKEN`, then `python tools/guide_snapshot.py`.
+
 ## Development
 
-- **Rules:** [AGENTS.md](AGENTS.md) is the single rules file. `CLAUDE.md` only points to it. The plan is in [PLAN.md](PLAN.md).
+- **Rules:** [AGENTS.md](AGENTS.md) is the single rules file. `CLAUDE.md` only points to it. The current plan is in [PLAN.md](PLAN.md); finished plans are in [docs/plans/](docs/plans/).
 - **Tests:** `pip install pytest`, then `pytest -q`. They run offline with fakes of each service, and CI runs them on every pull request.
 - **When YouTube changes something:** update yt-dlp first (`pip install -U yt-dlp`). `uv run` always gets a recent version.
