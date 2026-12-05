@@ -1,0 +1,82 @@
+# 🔬 **8 · Testing & verification**
+
+> 🎯 **Goal:** proof, not promises. Agents confidently say "done" even when they're not, so verification is built into every task.
+**Every task**
+- Claude checks its own work in the real browser (`claude --chrome`): clicks the flow, screenshots desktop + mobile, reads the console.
+- **Don't accept "tested on mobile" or "reviewed all files" as claims:** ask for screenshots at 320–375 px (menu button fully on screen) and for the list of files actually read.
+- **Break the UI on purpose:** have Claude try weird input in every form (very long unbroken email, long names, right-to-left text, empty) and show screenshots.
+- **Design QA pass:** screenshot key pages on desktop, tablet and mobile in light and dark, have Claude score them against your design principles and list only the top 3 systemic problems. Fix, re-run; mark accepted ones as deliberate.
+- Claude runs typecheck, lint and tests, and reports exactly what **passed, failed or wasn't run**. Fast checks inside the loop (typecheck and lint after each edit, about a second); the full test suite before calling it done.
+- Proof includes the Network tab: no API key or secret visible in any request or the page source.
+- **Let the agent sign in.** An agent can't click "Sign in with Google". Give the dev or preview build an email-and-password login (or a test login) so it can register, log in, test end to end and attach screenshots to the PR. Decide before launch whether that login stays (the video left it on) (Leon van Zyl).
+- Check the agent's report against the done when: "I didn't re-read everything" means not done.
+- PRs include proof: before/after screenshots or a short recording. For non-visual work, numbers (e.g. "page load 850 ms → 60 ms"). Measured numbers beat screenshots.
+- **Test in the real runtime.** Node tests passed while the Worker failed with "Illegal invocation" (a detached `fetch`). Run server code in workerd (`wrangler dev` or a preview) and check the logs/traces before calling it done.
+**Bugs**
+1. Reproduce first and show evidence (this also catches "bugs" that are user error).
+2. Explain the cause.
+3. Fix.
+4. Prove the fix with a before/after.
+5. Keep the reproduction as a regression test (for logic: write the failing test first, then fix). Check the test can actually fail.
+**Tests**
+- **Default to a lean test suite:** a fast unit test for each feature's logic (for important logic, write the test first) and end-to-end browser tests only for the core flows (sign-in, checkout, the main form). Say this in the first prompt, or the agent writes a huge suite and every deploy waits 15–20 minutes for it (Leon van Zyl). Add a test when a bug gets through, not in advance.
+- **Checks for long runs** (Lydia Hallie, Anthropic): the same prompt can move auth to a new API but leave the old one, or log everyone out, and all look reasonable. Define "done" as pass/fail checks (tests, build, screenshot), ask the agent to split the work into tasks that each have their own test and to show the real output. For checks that must run, use hooks: lint on every edit, the tests for the touched area when a task is marked done, the full suite before the session ends. Review the checks instead of the whole diff.
+- Check the tests test the *requirements*, not just repeat the implementation.
+- **Three documented test commands** (in `AGENTS.md`): one test file, one feature area, and the checks required before done. The agent reports exactly which files or patterns it ran; "tests passed" alone means nothing.
+- **Test at the boundary that can be wrong:** a query bug needs the real query against a test database, not a mock that returns what you expected. Failures should say what broke (compare the actual list, not true/false). No silent retries for flaky tests: find the cause or mark it uncertain ([Flavio Copes](https://flaviocopes.com/fast-tests-for-agents/)). → tool: AI tools → Testcontainers.
+- **Prove each new test can fail:** break the fix on purpose, run the test, see it fail, then restore it. Clear stale caches first (Astro's content cache, an old `dist/`), or a broken build can look green. Data types matter too: in YAML, `year: 2023` is a number and `year: "2023"` is text.
+- Test a module through its small public interface, not one test per line, so the inside can change without rewriting the tests.
+- **Turn review comments into checks:** when you write the same review comment twice, make the mistake impossible instead. A type rule (no `any`), a lint rule or a test beats a line in `CLAUDE.md`; choose the deterministic check whenever you can.
+**Regular audits**
+- Performance + SEO: Lighthouse /goal to 100, plus Addy Osmani's web-quality-skills (`npx skills add addyosmani/web-quality-skills`: performance, Core Web Vitals, SEO, best practices).
+- UX + accessibility: Vercel's web-design-guidelines skill reviews focus states, labels, keyboard use and forms; ask Claude to mark each issue on the page itself. Impeccable: on a frozen design only the scan (`npx impeccable detect`), fixing findings by hand; its `/audit` and `/quieter` only on new designs, tested against plain Claude first (toggle 2). Check WCAG 2.4.11 (Focus Not Obscured): a sticky header must never cover the focused element (`scroll-padding-top`).
+- Security: OWASP Top 10 review + dependency audit, especially for anything with logins or money. Repeat before every launch.
+- **shadcn apps (React):** shadscan (OrcDev's, free, no AI) scores a project against 59 fixed shadcn rules (config, theme provider, favicon, dark-mode shortcut…), writes a fix prompt for the agent and runs in GitHub Actions. It audits React shadcn components; the site (v0.18.0, read 2026-12-04) lists Next.js, Vite, TanStack Start, Laravel, Astro and React Router, so in Astro it only helps where shadcn React components are used (not Connectric). Run: `npx @shadscan/cli` ([shadscan.com](https://www.shadscan.com/)).
+- **Security as a gate, not a prompt:** a script (`npm audit`, Semgrep or CodeQL in GitHub Actions) runs on every PR; Claude fixes everything red and re-runs it, and the PR is only ready when it's green. Add a secret scanner before commits.
+- **Make it try to break in instead of asking "is it secure?"** Launch three subagents logged in as user A, user B and an admin. User A tries to read user B's data and reach admin pages. Each hole needs proof; fix them all, then re-run (Nate Herk).
+- **Deep security audit with Cloudflare's skill** (Cloudflare; walkthrough by the video's creator): see AI Skills → security-audit. Ideas worth copying into any audit prompt: a finding counts only with a source trace and a result someone observed; a hunch goes to "needs validation", not "critical" (open that list first); a fresh agent that never saw the hunt tries to disprove each finding; never treat one clean run as a clean codebase, run it twice on the part that worries you. It only runs the target's code inside an OS sandbox and refuses without one. It never edits your code: review its suggested fixes as feature changes too. Use it as an occasional sweep (hours, real cost), not on every PR; keep `npm audit` for dependencies, its sandbox has no network.
+- **Your QA walk:** after a batch of work, Claude writes a step-by-step QA plan; you walk it and log every defect as its own task for an agent to fix while you keep testing.
+- Full-app QA: Claude writes a test plan for every page and feature, runs it, and reports.
+- **Find the hidden states.** Prompt: "Find all the implicit state machines in my app (loading, halfway through checkout, error, signed out), then improve them for users, developers and agents without breaking anything." Bugs hide in modes nobody planned (Nate Herk; the "over a million views" claim not checked).
+**You still**
+- Click through every feature yourself before merging.
+- **Watch five real people use it:** hand your phone or laptop to someone who has never seen the app, say nothing, don't ask them to explain (they will say it's great), and note where they hesitate or get stuck. Fix, then run it again with new people. You know too much about your own product to see these problems yourself. Before designing, write down the one number you want to move and test two versions against it instead of voting. (Brutally Honest Advice About App Design in 18 Minutes)
+- Use the product for real. Real use finds edge cases tests miss.
+- **Reproduce before you fix:** prove the bug exists (a failing sample, a screenshot, a number), fix the cause, then run the same check again to prove it's gone.
+- **Comparing speed (Lighthouse):** clean builds of main and the branch, runs interleaved in the same sitting, compare medians. Numbers drift about 0.1 s between sittings, so isolate variants before chasing a small difference.
+**Definition of done**
+- [ ] Acceptance criteria from the plan are met
+- [ ] Typecheck, lint and tests pass (and the tests are meaningful)
+- [ ] Checked in the browser on desktop + mobile, no console errors
+- [ ] Empty, loading and error states work
+- [ ] Security implications considered
+- [ ] Reviewed: fresh review subagent, plus Greptile 4/5+ on risky PRs; comments resolved
+- [ ] I tested it myself
+- [ ] `project-log.md` and docs updated
+- ▸ 📋 Prompts to copy
+  ```javascript
+  First reproduce this bug and show me evidence (screenshot or recording). Then explain the cause, fix it, and prove the fix with a before/after.
+  ```
+  ```javascript
+  Create a testing plan that covers every page and every feature of this app. Run it in the browser, record what passes and fails, then we fix the failures one by one.
+  ```
+  ```javascript
+  Review this app for security issues against the OWASP Top 10, including a dependency audit. For each finding, show proof it's real before fixing anything.
+  ```
+- ▸ 🎥 Learn more from these videos
+  - [How I Build Apps So Fast (UPDATED AI coding workflow)](https://www.youtube.com/watch?v=9vPyxCucxqI) — self-testing with Claude in Chrome
+  - [Trust me, you're sleeping on Cloud Agents](https://www.youtube.com/watch?v=G1VRGryuAII) — reproduce first, full QA
+  - [How I build and test iOS apps with Claude Code](https://www.youtube.com/watch?v=3V2NmlyX5s4) — clear completion criteria + /goal, short
+  - [My Agentic Workflow with GPT 6 Astra](https://www.youtube.com/watch?v=F98hTo4Yx5E) — performance + security audits
+  - [The Best Free Local AI Coding Setup Right Now](https://www.youtube.com/watch?v=npnaL1r4i0E) — "read the code that comes out, not the summary"
+  - [How to trust code that AI wrote](https://www.youtube.com/watch?v=Yk4d2Hk90UQ) — verification loops, browser CLI
+  - [No One Talks Enough About Security for AI Coding](https://www.youtube.com/watch?v=SGodxQHnVxc) — scripted security gate (sponsored; take the idea)
+  - [I Tested Claude Skills for Web Design](https://www.youtube.com/watch?v=jT5YdajTg6I) — frontend-design, Impeccable, UI/UX Pro Max, Vercel guidelines
+  - [web-quality-skills (Addy Osmani, GitHub)](https://github.com/addyosmani/web-quality-skills) — Lighthouse + Core Web Vitals audit skills
+  - [Your AI Prompts Should Feel a Little Delusional (Apparently)](https://www.youtube.com/watch?v=KNaiEGPfzhc) — don't accept claims, ask for proof
+  - [I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)](https://www.youtube.com/watch?v=T8IReVFl-lM) — mobile claims, check screenshots
+  - [Designing With AI Agents: The New Design-to-Code Workflow](https://www.youtube.com/watch?v=-7eDA1WQ7p8) — break the UI on purpose
+  - [How a Solo Founder Ships Her Entire Product and Catches AI Slop](https://www.youtube.com/watch?v=yGnszpz8NAY) — design QA pass
+  - [39 Essential Claude Code Tricks in Just 17 Minutes](https://www.youtube.com/watch?v=hdFfDdPXRVk) — user A/B/admin attack, hidden states
+  - [You Need to Start Using Claude Code Like This](https://www.youtube.com/watch?v=LqgvLRF5O4k) — agent sign-in, lean CI tests
+  - [Security Audit Skill - Cloudflare's Agent Auditor (Full Tutorial)](https://www.youtube.com/watch?v=gcP6NnH2pPE) — six-phase audit, verifier agents

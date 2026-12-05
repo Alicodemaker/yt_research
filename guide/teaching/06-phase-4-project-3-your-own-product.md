@@ -1,0 +1,31 @@
+# 🟠 **Phase 4 · Project 3: your own product** (week 9+)
+
+- ▸ **L14 · Validate your own product** · 1 week, part-time
+  - **Goal:** evidence before effort.
+  - **Guide toggles:** 3
+  - **Watch:** [I Built A New App In 1 Week](https://www.youtube.com/watch?v=TsYgtI-b6n8)
+  - **Do with Claude:** a rough prototype, one killer demo, a waitlist page.
+  - **Do alone (no AI):** run 5 cold tests yourself and score clarity and excitement.
+  - **Done when:** a build / shrink / kill decision backed by evidence.
+- ▸ **L15 · Turn your workflow into skills** · 2–4 h
+  - **Goal:** stop repeating yourself.
+  - **Guide toggles:** 2, 15
+  - **Watch:** [I have a software factory, it's just all skills](https://www.youtube.com/watch?v=blI10_91xgA)
+  - **Do with Claude:** pick the 3 things you repeated most in projects 1 and 2; walk Claude through each by hand, then make skills from the successful runs.
+  - **Do alone (no AI):** write the description line of each skill yourself (it decides when the skill triggers).
+  - **Done when:** 3 skills that work on a brand-new project.
+- ▸ **L16 · Parallel agents & automation** · 3–5 h
+  - **Goal:** more output without more chaos.
+  - **Guide toggles:** 7, 15
+  - **Watch:** [Boss + Worker Agents Cut My Claude Bill by 80%](https://www.youtube.com/watch?v=k5oiv4O5vzE) · [Trust me, you're sleeping on Cloud Agents](https://www.youtube.com/watch?v=G1VRGryuAII)
+  - **Do with Claude:** a boss/worker run on 3 roadmap cards, 2–3 worktrees in parallel, one scheduled task.
+  - **Do alone (no AI):** decide which tasks are safe to run in parallel and which must go in order, and explain why.
+  - **Done when:** a week of work shipped with parallel agents and no collisions.
+- ▸ **L17 · AI features (optional)** · 2–4 h
+  - **Goal:** add AI to your product safely.
+  - **Guide toggles:** 12
+  - **Watch:** [So... Shipping AI Apps Is Hard](https://www.youtube.com/watch?v=IM43l7jQsyQ)
+  - **Do with Claude:** an AI feature with cost tracking, per-user limits and a kill switch.
+  - **Do alone (no AI):** answer the three questions: what can one user cost, all users, and what happens at the limit.
+  - **Done when:** no "unlimited" answers left.
+> 🔁 **Ongoing rhythm:** 15 minutes a week for flashcards + a "what am I getting wrong" review of your learning log. Once a month: /doctor, prune `CLAUDE.md` and skills, and check if a new model changes anything.

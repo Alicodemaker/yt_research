@@ -1,0 +1,39 @@
+# 💸 **14 · Models & cost**
+
+> 🎯 **Goal:** the right model for the job, and no surprise bills.
+- Use a subscription, not the pay-per-use API, for your own coding. Start on Max $100.
+- **Routing:** strongest Claude model for planning, design, writing and most coding · top model at max effort, or a second model like Codex, for the nastiest bugs · Sonnet for subagents, research and worker tasks (it can match Opus on clearly specified work); Haiku only for trivial searches, since its mistakes come back as extra fix rounds. Compare total usage, not price per token.
+- **Effort:** the model's default (`medium` on Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; levels: low, medium, high, xhigh, max) for most work, high/extra-high for big or hard jobs. Max burns usage and tends to overthink. A strong setup (tests, browser checks) matters more than effort. Higher effort pays off when Claude verifies its own work, debugs or researches the web, not when it explores the codebase (toggle 16).
+- **Fable 5.2:** not any plan's default, and its usage can bill to usage credits instead of your plan's included limits. It needs Claude Code v2.1.321 or newer. A bigger plan doesn't simply buy more Fable. Creators use it for big architecture plans, rewrites and visual work (motion-graphics explainers, 3D, games) and keep Opus as the daily driver; Fable is slower and, per Ras Mic, about twice the price per token.
+- **Switching models costs a cold cache:** each model has its own prompt cache, and a switch (`/model`, or `opusplan` flipping from plan to build) recomputes the whole request. Pick the model at session start. Use `/model opus` as a deliberate fresh session for merge and fix work. Need a cheap model for one small job? Hand it to a subagent (its own context and cache) instead of switching.
+- **Save tokens:** short `CLAUDE.md` · CLI instead of MCP · /clear between tasks · concise output style · specific prompts · plan before building.
+- Agent teams cost about 7× the tokens. A 15-minute security audit with a team cost one creator about $80.
+- **Cache lifetime** (prompt-caching docs): 1 hour on a subscription within included usage. 5 minutes with an API key, on usage credits, over the limit, and for subagents. Fable on usage credits therefore means a 5-minute cache, so don't leave Fable sessions idle. Coming back after the cache expires re-pays for the whole context, so start fresh with a handoff instead.
+- Don't `/compact` a long chat after its cache has expired: compacting rereads the whole chat at full price. Write a handoff and /clear instead.
+- A /loop, /goal or scheduled task re-sends the whole chat each time it fires, so run them in small sessions.
+- Asking for a subagent: say exactly what it returns ("run the tests, report only the failing ones with their errors"). Every subagent spends the same limit.
+- Name the file and function in the prompt ("the bug is in checkout.js, totalPrice") so Claude reads one file, not dozens.
+- Check /usage to see what is eating your limit.
+- **Notion through MCP is token-heavy:** pages come back with a lot of markup (the Build with AI page is ~380k characters). Fetch a big page once, save it to a scratch file and search that; keep a code project's task list in `docs/ROADMAP.md`, not Notion.
+- **Fewer tokens:** check `/usage` for what eats your limit; set a default model for subagents (one task each) instead of inheriting the main model; lower the auto-compact threshold (`/autocompact`) on 1M-context models. Token-saver tools: RTK only pays off in sessions full of terminal output (big git diffs, long test runs; 76% in one git-heavy demo) and saved little or cost more in normal file-editing work; Caveman saved little. Try a plain "answer concisely" first.
+- **Built-in Explore helper may run on your main model.** Per the video it ran on Haiku until 1 July 2026 and now follows your main model (Opus), so file searches cost top rates. Ask: "Make me a custom explore agent that runs on Haiku"; an agent named `explore` overrides the built-in (Dooby; ⚠️ not checked in the docs).
+- **Cap your usage credits** (Settings → Usage). Past your plan limit Claude keeps going at per-token prices, so set a monthly cap; once you're on credits the cache is only 5 minutes (Dooby; matches the cache-lifetime rule above).
+- **Skip code-graph tools to save tokens** (Graphify test: 27 runs, one 2,100-file Python repo, creator's numbers). Claude Code doesn't load your code at session start (a fresh session was ~27k tokens, none of it your code); it searches and opens files when needed. Plain, a `/init` `CLAUDE.md` and Graphify cost about the same per question (~116k, 126k, 124k tokens, mostly cache hits) and Graphify was slower. Its "9× fewer tokens" compares against pasting every file. What helps: name the file or function in the prompt, and a short `CLAUDE.md`. A code index may help on a far bigger repo (Dynamis AI Mastery channel).
+- Rankings change every few months. Re-test when a new model drops; keep your workflow.
+- **Keep your work portable:** skills, prompts and notes live in your repo or Drive, not only inside one app's projects, so you can move if a plan's limits or prices change (Ryan Doser and Aaron McAuliffe).
+- ▸ 🎥 Learn more from these videos
+  - [Which AI Subscription is worth the cost?](https://www.youtube.com/watch?v=63p9hdRRXkM)
+  - [Lets talk about Codex (why i switched)](https://www.youtube.com/watch?v=lSjzGHPpzic) — model routing, second opinions
+  - [Every AI tool you need to be using in August 2026](https://www.youtube.com/watch?v=u0_5qgc3k0Y)
+  - [Every Claude 2.0 Concept Explained for Normal People](https://www.youtube.com/watch?v=tcb5q_6jwvY) — plans, effort levels, newer commands
+  - [5 Claude Myths Even "Pros" Fall For](https://www.youtube.com/watch?v=v9YVQoeSp-I) — Sonnet vs Haiku, plugins, plan mode
+  - [How to Actually Code with AI (ft. Matt Pocock)](https://www.youtube.com/watch?v=mU8WKII1gpk) — effort, merge danger, deterministic checks
+  - [My Fable 5.2 Workflow](https://www.youtube.com/watch?v=fTJ6YLUDrQc) — when Fable, when Opus
+  - [Stop Hitting Claude's Token Limit](https://www.youtube.com/watch?v=0RF9ml43ups) — cache, one task per session, subagents
+  - [Claude Pros Don't Pay for Max](https://www.youtube.com/watch?v=ZRKAw472Nmk) — /compact cost, loops, /usage
+  - [Unfortunately, Never Hitting Your Claude Limit is Too Easy](https://www.youtube.com/watch?v=H2nWsau3ItE) — fewer tokens, plain instruction
+  - [This AI Coding Workflow Is a GAME CHANGER](https://www.youtube.com/watch?v=QbLKCTEN-yA) — Notion MCP overhead, plan/implement/review profiles
+  - [I Cut My Claude Token Usage By 94.6%](https://www.youtube.com/watch?v=Uw-SRQbI8HU) — Explore on Haiku, credit cap
+  - [I Tested 27 Claude Code Runs: Does Graphify Actually Save Tokens?](https://www.youtube.com/watch?v=R8r5Or0Xajg) — graph tool didn't save tokens
+  - [Give Me 14 Mins and I'll Save You Millions of Claude Tokens](https://www.youtube.com/watch?v=peZyP4UC88U) — cache, compact, defaults
+  - [Claude Code + RTK : Saves 90% Tokens](https://www.youtube.com/watch?v=CncyYt9ozAQ) — RTK: 76% in a git-heavy demo

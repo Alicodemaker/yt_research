@@ -1,0 +1,31 @@
+# 🟢 **Phase 0–1 · Foundations** (about week 1)
+
+- ▸ **L0 · Where are you now?** · 30 min
+  - **Goal:** find your real starting point so we skip what you already know.
+  - **Guide toggles:** all
+  - **Watch:** —
+  - **Do with Claude:** I interview you about each of the 17 guide toggles and give you a short quiz from easy to hard.
+  - **Do alone (no AI):** write 3 sentences: what you want to be able to do in 3 months.
+  - **Done when:** you have a personal focus list in your learning log.
+- ▸ **L1 · Set up your workshop** · 1–2 h
+  - **Goal:** a safe, fast Claude Code setup that can test in a real browser.
+  - **Guide toggles:** 1
+  - **Watch:** [Every Claude Code Concept Explained (permissions + settings parts)](https://www.youtube.com/watch?v=ZlDnsf_DOzg) · [How I Build Apps So Fast (first half)](https://www.youtube.com/watch?v=9vPyxCucxqI)
+  - **Do with Claude:** go through the setup checklist in guide toggle 1: /config, permissions allow + deny list, Concise output, Chrome extension, Wispr Flow, GitHub + Greptile.
+  - **Do alone (no AI):** explain out loud why each permission you allowed is safe and each one you blocked is risky.
+  - **Done when:** /doctor shows no problems, and Claude opens a website in Chrome, takes a screenshot and reads the console.
+- ▸ **L2 · Memory & context** · 1–2 h
+  - **Goal:** every session knows your project without wasting context.
+  - **Guide toggles:** 2, 17
+  - **Watch:** [How AI agents & Claude skills work](https://www.youtube.com/watch?v=S_oN3vlzpMw) · [Give your AI agent a memory with 2 Markdown files](https://www.youtube.com/watch?v=LRzsOyLuPKQ)
+  - **Do with Claude:** make a practice repo with the starter `CLAUDE.md` and the docs/ files; install Ras Mic's and Greptile's skills; try /context and a handoff + /clear.
+  - **Do alone (no AI):** write the `CLAUDE.md` for your first real project yourself. I grade it, then optimize it into the final version and show what changed and why.
+  - **Done when:** a brand-new session can tell you what the project is and what to do next using only the files.
+- ▸ **L3 · How the web works** · 2–3 h
+  - **Goal:** understand how frontend, backend, database and hosting fit together — the most important thing to learn before any framework.
+  - **Guide toggles:** 6
+  - **Watch:** [If you're building with AI, watch this (System Design Overview)](https://www.youtube.com/watch?v=4jy0T98dYoI)
+  - **Read:** [The 10 fundamentals still worth learning when AI writes the code](https://flaviocopes.com/fundamentals-ai-era/) (Flavio Copes): HTTP, Git, SQL, the terminal, how the browser renders, async JavaScript, security basics, DNS, debugging, testing. Use it as a checklist across L3–L10.
+  - **Do with Claude:** Claude draws a diagram of a typical web app and I ask you Socratic questions: what runs in the browser vs the server, what an API is, what env vars are, what happens when you type a URL.
+  - **Do alone (no AI):** draw the diagram for the Client Operating System app on paper from memory and explain it by voice.
+  - **Done when:** you pass the examiner quiz without help.

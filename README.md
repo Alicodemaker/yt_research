@@ -74,17 +74,25 @@ uv run scripts/video_info.py https://youtu.be/dQw4w9WgXcQ --lang da,en
 
 Without `uv`, run `pip install -U yt-dlp youtube-transcript-api` once, then use `python scripts/...`. All options and error codes are in [`yt-research/SKILL.md`](yt-research/SKILL.md).
 
-## Notion sync (guide and New videos as local files)
+## The "Build with AI" guide and videos
 
-The **Notion sync** Action copies the "Build with AI" page to `docs/guide.md` and every 🎬 YT videos row with Status `New` to `inbox/<video id>.txt`, every night (about 03:00 Copenhagen time) and whenever you tap **Actions → Notion sync → Run workflow** in the GitHub app. It commits to `main` only when something changed. Sessions read these files instead of fetching Notion, which saves a lot of tokens.
+The guide lives in [`guide/`](guide/README.md), one Markdown file per topic (it moved here from Notion in December 2026). Videos are in [`videos/`](videos/), one file per video with its status and transcript. Read them in the GitHub app: open the repo and tap `guide/README.md`.
+
+### Saving videos from your PC (`yt_inbox.py`)
+
+`yt_inbox.py` watches the clipboard. Copy a video with the "Copy YouTube Transcript" Chrome extension, and it is saved as `videos/<id>.md` with `status: New`, straight to GitHub (no git needed).
 
 One-time setup:
 
-1. GitHub → this repo → **Settings → Secrets and variables → Actions → New repository secret**: name `NOTION_TOKEN`, value: the same Notion integration secret `yt_notion.py` uses.
-2. In Notion, share the **Build with AI** page with that integration (page ⋯ → Connections), like 🎬 YT videos already is.
-3. Tap **Run workflow** once and check that a commit with `docs/guide.md` and `inbox/` appears.
+1. GitHub → your picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**. Repository access: **Only select repositories → yt_research**. Permissions: **Contents: Read and write**. Pick an expiry (up to a year) and copy the token.
+2. In Command Prompt: `setx YT_GITHUB_TOKEN "github_pat_…"`, then open a new Command Prompt.
+3. Save `yt_inbox.py` on the Desktop and double-click it, or run:
 
-The scripts are `tools/guide_snapshot.py` and `tools/yt_export.py` (standard library, read-only). They also run on a PC: set `NOTION_TOKEN`, then `python tools/guide_snapshot.py`.
+```
+python "%USERPROFILE%\Desktop\yt_inbox.py"
+```
+
+When the token expires, make a new one and run step 2 again. The old `NOTION_TOKEN` is no longer needed: remove it with `reg delete HKCU\Environment /v NOTION_TOKEN /f`.
 
 ## Development
 
