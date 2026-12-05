@@ -2,7 +2,9 @@
 
 Ideas and recipes kept out of [toggle 5](../workflow/05-design-ui.md) so it stays short. Use them as inspiration when a page needs a wow factor; they are creators' tips, not tested here. Toggle 5 holds the rules.
 
-## Paper shader presets ([Chip](https://madebychip.com/five-shaders-zero-code.html))
+## Paper shader presets (Chip)
+
+Source: [Chip, five shaders zero code](https://madebychip.com/five-shaders-zero-code.html).
 
 - **Liquid Metal** (logos, glows): tune Repetition, Contour, Distortion, Softness, Angle, Red and Blue Shift, Speed and Scale. Tuned values transfer: the logo settings worked almost unchanged as a button's glow, so save good values for reuse.
 - **Gem Smoke** (logo or wordmark): set three colours from the brand palette (his example: white, light green, dark green). On a wordmark: outer distortion 100%, inner distortion 67%, inner glow 61.
