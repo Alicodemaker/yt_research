@@ -2,7 +2,7 @@
 
 > 🎯 Turn [connectric.dk](https://www.connectric.dk/), an electrician in Ishøj, into a professional, lead-generating site for Copenhagen and the surrounding area. Stack: **Astro + Cloudflare Workers + Pages CMS**. Homepage first.
 
-**Guide synced:** 2026-12-04
+**Guide synced:** 2026-12-05
 
 **Status**
 - ✅ Homepage demo built (one HTML file), checked on desktop and mobile
