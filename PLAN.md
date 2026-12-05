@@ -11,7 +11,7 @@ The guide, the 🎬 YT videos database and the 📚 Docs database move out of No
 3. ✅ `yt_inbox.py` (replaces `yt_notion.py`) + tests: same clipboard flow and window, but writes `videos/<id>.md` with `status: New` through the GitHub contents API, using a `YT_GITHUB_TOKEN` env var (not `GITHUB_TOKEN`, which other tools such as `gh` also read) (fine-grained token: this repo only, Contents read/write). It skips videos already in the repo. Standard library only.
 4. ✅ Remove the Notion parts: `.github/workflows/notion-sync.yml`, `tools/notion_api.py`, `tools/guide_snapshot.py`, `tools/yt_export.py`, `yt_notion.py`, their tests, `docs/guide.md`, `inbox/` and the Notion permissions in `.claude/settings.json`.
 5. ✅ Rewrite the Notion rules in `AGENTS.md` for files: filing = edit `status`/`note` in the video file + a row in `guide/00-changelog.md`; `Remove` files are deleted in the same commit (git keeps them); Sonnet workers get file paths. Update README (setup for the GitHub token, how to read the guide in the GitHub app).
-6. Freeze Notion: one last MCP edit puts a "Moved to GitHub, read-only" note at the top of the "Build with AI" page. You point the Connectric claude.ai project at this repo (I'll give the steps).
+6. ✅ Freeze Notion: one last MCP edit puts a "Moved to GitHub, read-only" note at the top of the "Build with AI" page. You point the Connectric claude.ai project at this repo (I'll give the steps).
 
 ## What we're NOT doing
 
