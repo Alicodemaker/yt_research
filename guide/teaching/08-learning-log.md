@@ -1,7 +1,9 @@
 # 📓 **Learning log**
 
-| Date | Lesson | What I built | What I got wrong | Next |
-| --- | --- | --- | --- | --- |
+Rows before 2026-12-05 use the old format: Date | Lesson | What I built | What I got wrong | Next.
+
+| Date | What we did together | What went well | What went wrong → fix | Feedback | Next |
+| --- | --- | --- | --- | --- | --- |
 | 2026-11-06 | L0 | Baseline assessment of the 17 guide toggles + 3-month goals + focus list | Didn't know the loop and setup steps; "files before code" read as HTML/CSS (the question was vague); proof skipped behaviour checks (sticky header, tel: link, console) | L1: set up the workshop on the Connectric repo, including automatic model/effort per task |
 | 2026-11-09 | L1 | Claude Code installed (Windows PATH fix), VS Code + official extension, user settings (`opusplan`, auto mode, Orca hooks removed), token-based status line, project permissions incl. `.dev.vars`, git repo, Edge connected, before-screenshot + console check of [connectric.dk](http://connectric.dk/) | Installed a third-party extension instead of the official one; skipped `git init`; first do-alone answer had no reasons; mixed up dev vs. production secrets; explain-back too short | L2: memory & context: `CLAUDE.md`, `docs/`, design system for Connectric |
 | 2026-11-10 | L1 leftover + L2 | GitHub (account switch, private repo, `.gitignore`, noreply email, settings) · `docs/` (brain, SPEC, ROADMAP, project-log, design-system, references) · `AGENTS.md`  • `CLAUDE.md` with `@` import · fresh-session test passed | Diagnosis without the exact line/file (Q3) · `CLAUDE.md` draft vague ("fact check info", "report everything") · explain-back missed the *why* (token cost, `AGENTS.md` vs `CLAUDE.md`) | L3 · How the web works, then the Astro scaffold in its own worktree (L4) |

@@ -7,6 +7,5 @@
 5. **Do it alone** — the "do alone" task, without AI. Stuck? Ask me to explain *just that part*, then redo the whole step from scratch without help. Then I grade your version and rewrite it into the best possible output, with a short "what changed and why" list. Your draft is the learning record; the optimized version is what ships.
 6. **Quiz** — I ask "why" questions and harder questions until you hit your limit. I don't give you the answers; I help you find them.
 7. **Explain it back** — dictate a 1-minute explanation; I grade it and tell you exactly what you missed.
-8. **Flashcards** — add 2–3 new cards to the deck below.
-9. **Log it** — one row in the learning log: what you built, what you got wrong, what's next.
+8. **Log it** — one row in the learning log: what we did together, what went well, what went wrong → fix, feedback, what's next.
 > 💡 **Why this way:** in the studies cited by Nick Saraev, people who reread a text 4× remembered about 40% after a week; people who read it once and tested themselves 3× remembered about 61%. Watching and reading *feel* like learning. Producing is what actually works.
