@@ -10,7 +10,7 @@
 - **Post-merge QA agent:** every merged PR gets tested in a browser with screenshots, and problems come back as a fix PR. A scheduled design-drift check compares pages to the design system and opens issues.
 - **Agent teams** for deep audits, with two "devil's advocate" agents debating findings.
 - **Sandboxes** (e.g. Sandcastle) for agents running unattended.
-- **Hand agents a responsibility, not a task:** one row per responsibility: goal, scope and what it may not do, how often it runs, the number that shows it works, when to ask you, an end date.
+- **Hand agents a responsibility, not a task:** one row per responsibility: goal, scope and what it may not do, how often it runs, the number that shows it works, when to ask you and where (urgent only by text, the rest in the normal chat), an end date, a status (proposed, active, paused) so you can pause it. Start with 1–2 and add about 2 a week up to 10–12; make the agent confirm things like document access in a logged-out browser. To find gaps, ask the agent: "what are you keeping an eye on for me? When do you check and when will I hear from you? Flag anything we discussed but never set up."
 - **Two numbers for an automated pipeline** (Cole Medin): time from ticket to PR, and how often you reject the result when you review it. Slow → it loops between build and review too often; bad results → make the review skill stricter. In his experience the usual problem is slowness, not bad code.
 - **One record per task, not per session:** each task (e.g. its GitHub issue) holds the decisions, your answers and the review rounds, and every fresh session reads it first. A crash or rate limit then only restarts that step (Cole Medin: the change that made his pipeline reliable).
 - **Builder + reviewer agent:** one agent builds, a second reviews against a written review skill and sends fixes back; you finish the last part. Only once you have a design system, references and a saved skill.
@@ -24,6 +24,7 @@
   - [CLAUDE CODE FULL COURSE 4 HOURS](https://www.youtube.com/watch?v=QoQBzR1NIqI) — reference: subagents, agent teams, worktrees
   - [How I Use Claude Code to QA Every Pull Request](https://www.youtube.com/watch?v=-ByhhmeKG_A) — automated QA agent
   - [How Smart People Use AI in 2027 (9 Insane Use Cases)](https://www.youtube.com/watch?v=bkPkPmwCaU0) — responsibilities, not tasks
+  - [How to Give ChatGPT Dots Real Jobs (Steal My Setup)](https://www.youtube.com/watch?v=djB-2L5STiA) — the ROCKETS responsibility template (responsibility, operations, cadence, key result, engagement, term, status)
   - [She Designs Real Apps With AI (No Coding Required)](https://www.youtube.com/watch?v=3iFwjyyVNCA) — builder plus reviewer agent
   - [I don't use my macbook anymore](https://www.youtube.com/watch?v=a1Vfvx9RIqE)
   - [Watch My AI Software Factory Ship Your Ideas LIVE](https://www.youtube.com/watch?v=IsWEWB-Ownk) — Cole Medin, 2.5 h livestream (lessons in the second half): two pipeline numbers, one record per task

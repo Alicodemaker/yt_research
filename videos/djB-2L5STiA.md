@@ -1,8 +1,8 @@
 ---
 title: "How to Give ChatGPT Dots Real Jobs (Steal My Setup)"
 link: https://www.youtube.com/watch?v=djB-2L5STiA
-status: New
-note: ""
+status: Filed
+note: "Toggle 15: extended the responsibility bullet (engagement channel, status/pause, start small, access check, what-are-you-tracking prompt) + Learn more."
 added: 2026-12-04
 ---
 
