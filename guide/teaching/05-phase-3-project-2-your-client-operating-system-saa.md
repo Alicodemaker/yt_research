@@ -1,6 +1,6 @@
 # 🟣 **Phase 3 · Project 2: your Client Operating System (SaaS)** (about weeks 4–8)
 
-> 🧩 **Project:** the Client Operating System (*text → workflow: client operating system*), in Next.js + Convex. You'll run your freelance business from it, and it teaches every part of a real SaaS.
+> 🧩 **Project:** the Client Operating System (*text → workflow: client operating system*; starting prompt: [`resources/03-client-os-starting-prompt.md`](../resources/03-client-os-starting-prompt.md)), in Next.js + Convex. You'll run your freelance business from it, and it teaches every part of a real SaaS.
 - ▸ **L8 · Plan like a pro** · 2–3 h
   - **Goal:** a spec good enough that the build goes smoothly.
   - **Guide toggles:** 4

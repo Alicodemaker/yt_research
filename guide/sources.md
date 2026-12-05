@@ -39,7 +39,7 @@ Official sources behind the guide. They outrank YouTube. A source last checked m
 - SSL/TLS: "Cloudflare strongly recommends using Full or Full (strict)". ([SSL modes](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/))
 - API: the Global API key is "legacy": "When possible, use API tokens instead". ([keys](https://developers.cloudflare.com/fundamentals/api/get-started/keys/))
 - Access: a Zero Trust Free plan exists. The setup docs don't state its user limit. ([setup](https://developers.cloudflare.com/cloudflare-one/setup/))
-- Web Analytics: "free, privacy-first" and "does not collect or use your visitors' personal data". ([about](https://developers.cloudflare.com/web-analytics/about/))
+- Web Analytics: "free, privacy-first". What it says about cookies and personal data: see the row "Cloudflare Web Analytics: cookies & IP". ([about](https://developers.cloudflare.com/web-analytics/about/))
 
 ## Astro: Actions & set:html
 
@@ -119,8 +119,7 @@ Official sources behind the guide. They outrank YouTube. A source last checked m
 - The exception is technically necessary purposes, e.g. security. Cookies that track visitors for **statistics** or **targeted marketing** need consent.
 - Both the data protection rules (GDPR) and the Danish cookie order (cookiebekendtgørelsen) apply.
 - Cookie walls: consent must be voluntary, and Datatilsynet questions "pay or consent" set-ups.
-- ⚠️ Not stated: whether analytics that sets no cookies needs consent. Cloudflare Web Analytics says it collects no personal data.
-- Cloudflare says Web Analytics "does not use any client-side state, such as cookies or localStorage, to collect usage metrics" and does not "fingerprint" individuals via their IP address or User Agent ([product page](https://www.cloudflare.com/web-analytics/)). ⚠️ An older independent review found the beacon setting a cookie ([ctrl.blog](https://www.ctrl.blog/entry/review-cloudflare-analytics/)). Check the live site in DevTools → Application before launch. See the row "Cloudflare Web Analytics: cookies & IP".
+- ⚠️ Not stated: whether analytics that sets no cookies needs consent. For what Cloudflare Web Analytics does and doesn't collect, and the DevTools check before launch, see the row "Cloudflare Web Analytics: cookies & IP".
 - The fuller rules are in the row "Datatilsynet: transfers to the US (Data Privacy Framework)". That row covers the joint cookie guidance from Datatilsynet and Digitaliseringsstyrelsen (May 2025): consent also covers "lignende teknologier" (similar technologies), third-party maps, video players and fonts, and IP addresses count as personal data.
 
 ## Astro: security config (checkOrigin, CSP)
@@ -213,14 +212,11 @@ export async function onRequest(context, next) {
 - **Version:** Free plan
 
 - DNSSEC: turn it on under DNS > Settings > "Enable DNSSEC", then "Add the **DS** record to your registrar." If the registrar doesn't list Algorithm 13, "it may also be called *ECDSA Curve P-256 with SHA-256*." ([DNSSEC](https://developers.cloudflare.com/dns/dnssec/))
-- Cloudflare Registrar: "Cloudflare automatically adds **DS** records for domains using Cloudflare Registrar" (this can take one to two days). ([DNSSEC](https://developers.cloudflare.com/dns/dnssec/))
-- Moving a domain: "if you change your nameservers without disabling DNSSEC, DNSSEC will prevent Cloudflare's DNS records from resolving properly." Turn DNSSEC off at the old provider/registrar first, and wait for the old DS TTL to expire, or validating resolvers "will return SERVFAIL". ([DNSSEC](https://developers.cloudflare.com/dns/dnssec/))
+- Cloudflare Registrar: "Cloudflare automatically adds **DS** records for domains using Cloudflare Registrar" (this can take one to two days).
+- Moving a domain: "if you change your nameservers without disabling DNSSEC, DNSSEC will prevent Cloudflare's DNS records from resolving properly." Turn DNSSEC off at the old provider/registrar first, and wait for the old DS TTL to expire, or validating resolvers "will return SERVFAIL".
 - CAA: it "specifies which certificate authorities (CAs) are allowed to issue certificates for a domain" and "reduces the chance of unauthorized certificate issuance". ([CAA](https://developers.cloudflare.com/ssl/edge-certificates/caa-records/))
 - With Universal SSL, "Cloudflare adds CAA records automatically when you … add any CAA records", so its own certificates keep working (not for Advanced Certificate Manager). The auto-added records are hidden in the dashboard; check them with `dig`. ([CAA](https://developers.cloudflare.com/ssl/edge-certificates/caa-records/))
-- **Plan check (2026-11-27): both work on the Free plan.**
-  - The pricing page ([cloudflare.com/plans](https://www.cloudflare.com/plans/), PDF saved by the user 2026-11-27) includes "Fast, Easy-to-use DNS" and "Universal SSL Certificate" in the **Free** column. DNSSEC isn't listed as its own line there.
-  - CAA: Cloudflare DNS is "Available on all plans" ([DNS](https://developers.cloudflare.com/dns/)), and CAA is one of its standard record types ([record types](https://developers.cloudflare.com/dns/manage-dns-records/reference/dns-record-types/#caa)).
-  - DNSSEC: Cloudflare launched it "bringing DNSSEC to millions of websites, for free" ([Universal DNSSEC, 2015](https://blog.cloudflare.com/introducing-universal-dnssec/)) and "We made it free for all users" ([one-click DNSSEC, 2019](https://blog.cloudflare.com/one-click-dnssec-with-cloudflare-registrar/)). The developer docs list no plan limit.
+- **Plan check (2026-11-27): both work on the Free plan.** The pricing page ([cloudflare.com/plans](https://www.cloudflare.com/plans/), PDF saved by the user 2026-11-27) lists "Fast, Easy-to-use DNS" and "Universal SSL Certificate" in the **Free** column (DNSSEC has no line of its own). CAA: Cloudflare DNS is "Available on all plans" ([DNS](https://developers.cloudflare.com/dns/)). DNSSEC: "We made it free for all users" ([one-click DNSSEC, 2019](https://blog.cloudflare.com/one-click-dnssec-with-cloudflare-registrar/)); the developer docs list no plan limit.
 
 ## MDN: Subresource Integrity (SRI)
 
@@ -312,13 +308,15 @@ Canonical: https://example.dk/.well-known/security.txt
 - **Status:** Verified
 - **Version:** GitHub Docs
 
-- "**Pin actions to a full-length commit SHA**": an attacker would then "would need to generate a SHA-1 collision". Check the SHA "is from the action's repository and not a repository fork." ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
+Unless another link is shown, the bullets below come from [secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions).
+
+- "**Pin actions to a full-length commit SHA**": an attacker would then "would need to generate a SHA-1 collision". Check the SHA "is from the action's repository and not a repository fork."
 - Least privilege: "Any user with write access to your repository has read access to all secrets". Make sure "actions only have the minimum access they require by limiting the permissions" of `GITHUB_TOKEN` (e.g. a `permissions:` block with `contents: read`). ([GITHUB_TOKEN](https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication))
-- Script injection: "the preferred approach to handling untrusted input is to set the value of the expression to an intermediate environment variable" (e.g. `github.event.pull_request.title`), not `${{ }}` inside `run:`. ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
-- "Avoid using the `pull_request_target` workflow trigger if it's not necessary." Such workflows "must not explicitly check out untrusted code, including from pull request forks". ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
-- "**Never use structured data as a secret**" (JSON, XML, YAML): it "can cause secret redaction within logs to fail". ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
-- Cloud deploys: with OpenID Connect (OIDC) you can "stop storing these credentials as long-lived secrets" and use "short-lived, well-scoped access tokens". ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
-- Extra: the page recommends the OpenSSF Scorecards action and workflow template to follow best security practices, to flag "risky supply chain practices". ([secure use](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions))
+- Script injection: "the preferred approach to handling untrusted input is to set the value of the expression to an intermediate environment variable" (e.g. `github.event.pull_request.title`), not `${{ }}` inside `run:`.
+- "Avoid using the `pull_request_target` workflow trigger if it's not necessary." Such workflows "must not explicitly check out untrusted code, including from pull request forks".
+- "**Never use structured data as a secret**" (JSON, XML, YAML): it "can cause secret redaction within logs to fail".
+- Cloud deploys: with OpenID Connect (OIDC) you can "stop storing these credentials as long-lived secrets" and use "short-lived, well-scoped access tokens".
+- Extra: the page recommends the OpenSSF Scorecards action and workflow template to follow best security practices, to flag "risky supply chain practices".
 
 ## Datatilsynet: transfers to the US (Data Privacy Framework)
 
@@ -330,27 +328,21 @@ Canonical: https://example.dk/.well-known/security.txt
 - **Version:** EU-U.S. DPF (10 July 2023)
 
 - This matters for third-party services on a site (analytics, embeds, fonts, forms) that send visitor data to US companies.
-- "Den 10. juli 2023 vedtog Europa-Kommissionen en tilstrækkelighedsafgørelse" (on 10 July 2023 the Commission adopted an adequacy decision for the US). ([andre overførselsgrundlag](https://www.datatilsynet.dk/internationalt/overfoersler-til-usa/andre-overfoerselsgrundlag-til-usa))
+- "Den 10. juli 2023 vedtog Europa-Kommissionen en tilstrækkelighedsafgørelse" (on 10 July 2023 the Commission adopted an adequacy decision for the US). ([andre overførselsgrundlag](https://www.datatilsynet.dk/internationalt/overfoersler-til-usa/andre-overfoerselsgrundlag-til-usa)) The EU Commission page (checked 2026-11-27) confirms it: "personal data can flow freely from the EU to companies in the United States that participate in the Data Privacy Framework" ([EU-US data transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)); it shows no update date or court ruling.
 - It only covers certified companies: it can only be used "når man overfører personoplysninger til organisationer, der har certificeret sig" (when transferring to organisations that have certified). ([overførsler til USA](https://www.datatilsynet.dk/internationalt/overfoersler-til-usa))
 - "Optræder en virksomhed ikke på listen over certificerede virksomheder, kan du ikke anvende tilstrækkelighedsafgørelsen" (if a company isn't on the list, you can't use the decision). Check the [DPF participant list](https://www.dataprivacyframework.gov/s/participant-search) before adding a US service. ([andre overførselsgrundlag](https://www.datatilsynet.dk/internationalt/overfoersler-til-usa/andre-overfoerselsgrundlag-til-usa))
 - For a non-certified recipient you need another basis (e.g. SCCs) and must "forud for overførslen foretage en såkaldt transfer impact assessment (TIA)". Simplest rule for a small site: prefer EU-hosted or DPF-certified services. ([tredjelandsoverførsler](https://www.datatilsynet.dk/internationalt/tredjelandsoverfoersler))
 - "Du bør derfor jævnligt kontrollere, om en specifik tilstrækkelighedsafgørelse fortsat er gældende" (check regularly that the decision still applies). The DPF could be challenged in court like its predecessors. ([tredjelandsoverførsler](https://www.datatilsynet.dk/internationalt/tredjelandsoverfoersler))
 - Consent rules also cover pixels and similar tech, not only cookies: the list of technologies is "ikke … en udtømmende liste". See the cookie row. ([cookies](https://www.datatilsynet.dk/regler-og-vejledning/cookies-og-lignende-teknologier))
 - **Google Analytics:** "Datatilsynet har dog ikke taget stilling til, om Google Analytics er lovligt" (Datatilsynet has not decided whether GA is lawful). A legal US transfer isn't enough: GDPR's other requirements still apply, e.g. legal basis and a data processing agreement. ([news 31-07-2023](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2023/jul/brug-af-google-analytics-kraever-ikke-kun-lovlige-overfoersler-til-usa))
-- **Statistics need consent:** "Du skal derfor indhente samtykke, hvis du anvender cookies og lignende teknologier til f.eks. at generere besøgsstatistik" (you need consent for visitor statistics via cookies or similar). ([gode råd](https://www.datatilsynet.dk/regler-og-vejledning/cookies-og-lignende-teknologier/gode-raad-ved-brug-af-cookies-og-lignende-teknologier))
-- **Data without a name is still personal data:** the rules apply "selvom du hverken kender navn eller identitet på den person" (even if you know neither the person's name nor identity). ([gode råd](https://www.datatilsynet.dk/regler-og-vejledning/cookies-og-lignende-teknologier/gode-raad-ved-brug-af-cookies-og-lignende-teknologier))
-- **Embeds (YouTube, fonts, maps) are your responsibility:** "det er dig, der ultimativt bestemmer, hvilket indhold der integreres på din tjeneste" (you decide what content is embedded on your service, so consent is your job). Prefer tools that only process data on your behalf. ([gode råd](https://www.datatilsynet.dk/regler-og-vejledning/cookies-og-lignende-teknologier/gode-raad-ved-brug-af-cookies-og-lignende-teknologier))
 - Erhvervsstyrelsen no longer prioritises supervision of simple statistics cookies, but GDPR "(fortsat) gælder" (still applies). ([news 26-10-2021](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2021/okt/ingen-tilsyn-med-statistikcookies))
 **From the joint cookie guidance (Datatilsynet + Digitaliseringsstyrelsen, May 2025)** ([PDF](https://cdn.datatilsynet.dk/datatilsynet/Media/638829899950476628/F%C3%A6llesvejledning%20med%20DIGST%20-%20Cookie%20og%20lignende%20teknologier.pdf))
-- **Third-party content needs consent too:** consent applies "også, hvor tredjeparter gennem cookies og lignende teknologier indsamler oplysninger om brugerne på din tjeneste – også selvom du ikke selv får adgang" (also where third parties collect data on your service, even if you never see it). It names "skrifttyper, billedmateriale, korttjenester, statistikprogrammer" (fonts, images, maps, analytics) and "videoafspillere" (video players).
+- **Third-party content needs consent too (embeds like YouTube, fonts and maps are your responsibility):** "det er dig, der ultimativt bestemmer, hvilket indhold der integreres på din tjeneste" (you decide what content is embedded on your service, so consent is your job; prefer tools that only process data on your behalf). Consent applies "også, hvor tredjeparter gennem cookies og lignende teknologier indsamler oplysninger om brugerne på din tjeneste – også selvom du ikke selv får adgang" (also where third parties collect data on your service, even if you never see it). It names "skrifttyper, billedmateriale, korttjenester, statistikprogrammer" (fonts, images, maps, analytics) and "videoafspillere" (video players).
 - **Fonts (e.g. Google Fonts):** fonts from third parties can count as technically necessary, but only if the data "kun bruges til at levere skrifttyperne og ikke f.eks. anvendes til at spore brugeren" (is used only to deliver the fonts, not to track the user). Practical rule: **self-host fonts**, so no third party is involved.
 - **Video (e.g. YouTube):** an embedded video player is third-party content, so load it only after consent. Practical rule: show a thumbnail with "click to play", and load the player on click. The click-to-load method is my advice; the guidance only sets the consent requirement.
 - **Name them:** "Integrerer du indhold fra tredjeparter på din tjeneste, skal du også identificere og informere om disse (navngivne) tredjeparter." (If you embed third-party content, you must name those third parties.)
-- **IP addresses are listed as personal data:** "MAC-adresser, reklame ID’er, pixel tags, identifikationsnumre, IP-adresser". Even self-hosted analytics collecting IPs makes the site owner the data controller (Example 8).
+- **Identifiers and IP addresses are personal data, even without a name** (the rules apply "selvom du hverken kender navn eller identitet på den person", [gode råd](https://www.datatilsynet.dk/regler-og-vejledning/cookies-og-lignende-teknologier/gode-raad-ved-brug-af-cookies-og-lignende-teknologier)). The joint guidance lists "MAC-adresser, reklame ID’er, pixel tags, identifikationsnumre, IP-adresser"; even self-hosted analytics collecting IPs makes the site owner the data controller (Example 8). GDPR recital 30: people "may be associated with online identifiers … such as internet protocol addresses, cookie identifiers", which "may be used to create profiles of the natural persons and identify them." ([GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)) CJEU Breyer (C-582/14, 2016): "a dynamic IP address registered by an online media services provider when a person accesses a website … constitutes personal data" when the provider has legal means to identify the person with the ISP's data. ([judgment](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0582))
 - **Analytics vendor:** if a vendor runs statistics for you, you stay responsible, usually with a data processing agreement (databehandleraftale).
-**EU law on IP addresses** (PDFs supplied by the user, 2026-11-27)
-- GDPR recital 30: people "may be associated with online identifiers … such as internet protocol addresses, cookie identifiers", which "may be used to create profiles of the natural persons and identify them." ([GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679))
-- CJEU Breyer (C-582/14, 2016): "a dynamic IP address registered by an online media services provider when a person accesses a website … constitutes personal data" when the provider has legal means to identify the person with the ISP's data. ([judgment](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0582)) The EU Commission page (checked 2026-11-27) confirms the decision: "personal data can flow freely from the EU to companies in the United States that participate in the Data Privacy Framework" ([EU-US data transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)). It shows no update date or court ruling.
 
 ## Simply.com: domain, DNS, email & account security
 
@@ -561,9 +553,9 @@ Canonical: https://example.dk/.well-known/security.txt
 - **Status:** Search-checked
 - **Version:** Cloudflare blog / product page
 
-- Cloudflare says it "does not use any client-side state, such as cookies or localStorage, to collect usage metrics" and does not "fingerprint" individuals via IP or User Agent. ([product page](https://www.cloudflare.com/web-analytics/))
+- Developer docs ("about" page): Web Analytics is "free, privacy-first" and "does not collect or use your visitors' personal data". ([about](https://developers.cloudflare.com/web-analytics/about/)) This is a general statement: the docs do not mention cookies, localStorage or IP addresses specifically.
+- The specific statements come from the product page: Cloudflare "does not use any client-side state, such as cookies or localStorage, to collect usage metrics" and does not "fingerprint" individuals via IP or User Agent. ([product page](https://www.cloudflare.com/web-analytics/))
 - ⚠️ An older independent review found the beacon setting a cookie. ([ctrl.blog](https://www.ctrl.blog/entry/review-cloudflare-analytics/))
-- ⚠️ The developer docs don't say anything about cookies or IP addresses.
 - To do before launch: open the preview, check DevTools → Application for cookies and localStorage, and name Cloudflare in the privacy policy. See the cookie and US-transfer rows (consent covers "cookies og lignende teknologier").
 
 ## Google: spam policies (doorway abuse)
@@ -716,19 +708,18 @@ Canonical: https://example.dk/.well-known/security.txt
 - A CMS that saves content as files in your project: "It can save data locally, directly to Github, or both." ([introduction](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/introduction.mdoc))
 - Astro's docs: "an open source, headless content-management system that allows you to structure your content and sync it with GitHub." ([Astro: Keystatic](https://docs.astro.build/en/guides/cms/keystatic/))
 - Still a 0.x version (`@keystatic/core` 0.6.10).
-**Three storage modes**
-- **local:** changes are saved to your own file system. For trying it out and prototypes. ([introduction](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/introduction.mdoc))
-- **github:** the project must be in a GitHub repo, and "Collaborators will need `write` access to this repository". Visiting `/keystatic` asks you to log in with GitHub. ([GitHub mode](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/github-mode.mdoc))
-- **cloud:** Keystatic Cloud "skips the more complicated process of setting up GitHub mode, while also allowing team members to edit content without needing a GitHub account". ([Cloud](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/cloud.mdoc))
+**Three storage modes** ([introduction](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/introduction.mdoc), [GitHub mode](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/github-mode.mdoc), [Cloud](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/cloud.mdoc))
+- **local:** changes are saved to your own file system. For trying it out and prototypes.
+- **github:** the project must be in a GitHub repo, and "Collaborators will need `write` access to this repository". Visiting `/keystatic` asks you to log in with GitHub.
+- **cloud:** Keystatic Cloud "skips the more complicated process of setting up GitHub mode, while also allowing team members to edit content without needing a GitHub account".
 **Keystatic Cloud cost** ([Cloud](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/cloud.mdoc))
 - Free: "up to 3 users per team", as many teams and projects as you need.
 - Pro "starts at $10/month", plus $5/month per user beyond 3. Pro also adds Cloud Images.
 - Access is per team: "every user in team will have access to all projects within that team". Use one team per client.
 **Astro setup**
-- `npx astro add react markdoc`, then `npm install @keystatic/core @keystatic/astro`, add `keystatic()` to `integrations`, and create `keystatic.config.ts`. ([Astro install](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/installation-astro.mdoc))
-- "Because Keystatic needs to run serverside code and use Node.js APIs, you will need to add an Astro adapter to deploy your project." So the site is not fully static. ([Astro install](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/installation-astro.mdoc))
+- Install is the Astro integration plus a `keystatic.config.ts` ([Astro install](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/installation-astro.mdoc)). "Because Keystatic needs to run serverside code and use Node.js APIs, you will need to add an Astro adapter to deploy your project." So the site is not fully static.
 **Security**
-- GitHub mode creates a GitHub App and writes `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET` and `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG` into `.env`. Keep the first three as secrets and out of git. ([GitHub mode](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/github-mode.mdoc))
+- GitHub mode creates a GitHub App and writes its client ID, client secret, `KEYSTATIC_SECRET` and app slug into `.env`. Keep the first three as secrets and out of git. ([GitHub mode](https://github.com/Thinkmill/keystatic/blob/main/docs/src/content/pages/github-mode.mdoc))
 **Where it fits (house view, not from the docs)**
 - Git-based like Pages CMS, but runs inside your Astro site, which then needs an adapter. On Cloudflare Workers, check the Node.js API part before choosing it.
 Read from Keystatic's docs source on GitHub ([keystatic.com](http://keystatic.com/) was blocked in this session). Its Astro page still says "Astro v2"; the install commands match Astro's own Keystatic page.
@@ -748,34 +739,23 @@ Read from Keystatic's docs source on GitHub ([keystatic.com](http://keystatic.co
 - Licence MIT. Out of beta since 26 Nov 2026: "The first stable release is version 5.0. We skipped versions 1.x through 4.x." ([announcement](https://github.com/sveltia/sveltia-cms/discussions/1194))
 - Coming from Decap: it's built "as a drop-in replacement for Netlify CMS", but removed deprecated options "will now result in configuration errors". ([announcement](https://github.com/sveltia/sveltia-cms/discussions/1194))
 **How editors sign in**
-- With the GitHub App sign-in, "Anyone with write access to the repository can then sign into the CMS", so each editor needs a GitHub account with write access. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- Recommended now: **Sveltia CMS Additions**. It "runs on Cloudflare Workers for free", its setup wizard registers the GitHub App for you, and it offers "sign-in without a GitHub account". To switch: add `auth_type: additions` under `backend` and point `base_url` at the new Worker. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- Other options: a personal access token per user (each user creates and manages their own), or GitLab sign-in. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- The authenticator "is not offered as SaaS and you have to install it yourself". ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
+- With the GitHub App sign-in, "Anyone with write access to the repository can then sign into the CMS", so each editor needs a GitHub account with write access.
+- Recommended now: **Sveltia CMS Additions**. It "runs on Cloudflare Workers for free", its setup wizard registers the GitHub App for you, and it offers "sign-in without a GitHub account". To switch: add `auth_type: additions` under `backend` and point `base_url` at the new Worker.
+- Other options: a personal access token per user (each user creates and manages their own), or GitLab sign-in.
+- The authenticator "is not offered as SaaS and you have to install it yourself".
 **Security**
-- A GitHub App "only gets access to the repositories it's installed on", unlike an OAuth app. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- Set `ALLOWED_DOMAINS` on the auth Worker: it's "both an anti-abuse and a security measure, so setting it is strongly recommended". No port number in it. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- Tokens: a user token expires after 8 hours and is refreshed with a refresh token valid for 6 months, so "a refresh token should be kept as secret as the access token". ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
-- `GITHUB_CLIENT_SECRET` goes in the Worker as a Secret, not a plain variable. ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth))
+- A GitHub App "only gets access to the repositories it's installed on", unlike an OAuth app.
+- Set `ALLOWED_DOMAINS` on the auth Worker: it's "both an anti-abuse and a security measure, so setting it is strongly recommended". No port number in it.
+- Tokens: a user token expires after 8 hours and is refreshed with a refresh token valid for 6 months, so "a refresh token should be kept as secret as the access token".
+- `GITHUB_CLIENT_SECRET` goes in the Worker as a Secret, not a plain variable.
 **Where it fits (house view, not from the docs)**
 - The free Git-based alternative to Pages CMS for Astro sites. Same model (content in the client's repo), but you host the sign-in Worker yourself.
-**Setup: the admin page** ([start guide](https://sveltiacms.app/docs/start))
-- In Astro, create `public/admin/index.html` and `public/admin/config.yml`. The HTML is one script tag: `<script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>`, plus `<meta name="robots" content="noindex" />`.
-- Common AI mistakes the docs call out: **no** CSS `<link>` (styles are bundled), **no** `type="module"`, and **don't pin a version** in the script URL ("increases maintenance burden and security risks").
-- `config.yml` holds `backend` (`name: github`, `repo: owner/repo`), `media_folder` / `public_folder` and at least one collection with its fields.
-- If the site has a Content Security Policy, add the CMS's directives (the docs have a CSP builder).
-- Invite editors by giving them write access to the repo and sharing the `/admin/` URL. For people without GitHub, or for roles, use Additions (below).
-**Astro specifics** ([Astro guide](https://sveltiacms.app/docs/frameworks/astro))
-- Never load the CMS from an Astro page (`src/pages/admin.astro`): the dev server reloads it on every file change, which can leave a file empty mid-save. Use the static HTML file in `public`.
-- In `astro dev`, open `/admin/index.html` (the dev server doesn't serve `/admin/`). With `<ClientRouter />`, add `data-astro-reload` to links to the admin.
-- Point each collection's `folder` at the content collection's `base` folder (e.g. `src/content/blog`). For images that Astro optimises, use `path: '{{slug}}/index'` with entry-relative `media_folder: ''`; images in `public/` aren't optimised.
-- Set `output: omit_empty_optional_fields: true`, or empty optional fields break the Zod schema ("data does not match collection schema").
+**Setup and Astro notes** ([start guide](https://sveltiacms.app/docs/start), [Astro guide](https://sveltiacms.app/docs/frameworks/astro))
+- Put the CMS in static files `public/admin/index.html` and `public/admin/config.yml` (never an Astro page: the dev server reloads it and can leave a file empty mid-save). The HTML is one `<script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js">` tag plus `<meta name="robots" content="noindex" />`. Docs-called-out AI mistakes: no CSS `<link>`, no `type="module"`, don't pin a version ("increases maintenance burden and security risks").
+- `config.yml`: `backend` (`name: github`, `repo: owner/repo`), `media_folder` / `public_folder`, collections whose `folder` matches the content collection's `base`. Set `output: omit_empty_optional_fields: true`, or empty optional fields break the Zod schema. In `astro dev` open `/admin/index.html`; with `<ClientRouter />` add `data-astro-reload` to admin links. If the site has a CSP, add the CMS's directives.
 **Sveltia CMS Additions** ([overview](https://sveltiacms.app/docs/additions), [setup](https://sveltiacms.app/docs/additions/setup))
-- A free, MIT-licensed service on your own Cloudflare account (Workers Free plan): admin / editor / viewer roles, username + password sign-in so editors need no GitHub account, entry locks and comments. It's a separate project from sveltia-cms-auth.
-- Setup: Deploy button → enter an `ADMIN_SECRET` (`openssl rand -base64 32`, at least 32 characters, kept in a password manager) → turn on the Worker's Production URL under Domains → in `config.yml` add `auth_type: additions` and `base_url: <Worker URL>` → open the CMS, choose **Use Admin Secret** and run the wizard (first admin + GitHub App on **Only select repositories**).
-- Editors get a short-lived GitHub token limited to the site's repo; demoting or disabling someone revokes their tokens at once. Roles cover the whole repo (no per-file limits).
-- Security checklist: 2FA on Cloudflare and GitHub; the GitHub App on the site's repo only; a repo ruleset that blocks force pushes and deletions on the default branch and tags (app not on the bypass list); deploy secrets as environment secrets on protected branches; exact host names in allowed domains; a CSP on the CMS page with the Worker in `connect-src` as both `https://` and `wss://`; update when the Administration page says so.
-- Add `localhost` to allowed domains to try it locally.
+- A free, MIT-licensed service on your own Cloudflare account (Workers Free): admin / editor / viewer roles, username + password sign-in so editors need no GitHub account, entry locks and comments. Separate from sveltia-cms-auth. Setup: Deploy button, an `ADMIN_SECRET` (at least 32 characters, in a password manager), then `auth_type: additions` and `base_url: <Worker URL>` in `config.yml` and the wizard (GitHub App on **Only select repositories**).
+- Editors get a short-lived token limited to the site's repo; roles cover the whole repo. Security checklist: 2FA on Cloudflare and GitHub, the app on the site's repo only, a ruleset blocking force pushes and deletions, exact host names in allowed domains, a CSP with the Worker in `connect-src` (`https://` and `wss://`).
 
 ## Sanity: hosted CMS, Studio & Astro integration
 
@@ -801,7 +781,7 @@ Read from Keystatic's docs source on GitHub ([keystatic.com](http://keystatic.co
 **Where it fits (house view, not from the docs)**
 - For bigger or structured content sites where the client wants a polished editor and you accept a hosted service with paid tiers later. For small client sites, Pages CMS stays the default.
 **Plans and limits** ([pricing](https://www.sanity.io/pricing), checked 29 Nov 2026)
-- **Free** ($0): up to 20 seats, 2 roles (Administrator and Viewer only), 2 datasets, **public only**, 10k documents, 250k API requests and 1M API CDN requests a month, 100 GB assets, 100 GB bandwidth a month. No overage: you can't go past the Free limits.
+- **Free** ($0): up to 20 seats, 2 roles (Administrator and Viewer only), **public datasets only**, with fixed document, API and bandwidth quotas. No overage: you can't go past the Free limits.
 - **Growth** ($15 per seat a month): up to 50 seats, 5 roles (adds Editor, Developer, Contributor), 2 datasets that can be **private**, 25k documents, pay-as-you-go above the quotas (e.g. $1 per 25k API requests, $0.30 per GB bandwidth).
 - "A seat is consumed by all user types except the ones with the Viewer role, which are free."
 **Roles and invites** ([roles](https://www.sanity.io/docs/user-guides/roles))
@@ -838,7 +818,7 @@ House rule from this: on Free, put nothing in Sanity that may not be public (no 
 - Types: Read-only, Full access or Custom. "Prefer read-only tokens for public access, scope tokens to only what you need, rotate long-lived tokens, and store them in a secrets manager."
 - Read-only tokens "can only access the `find` and `findOne` functions". Changing `API_TOKEN_SALT` "invalidates all the existing API tokens".
 **Secrets** ([environment](https://github.com/strapi/documentation/blob/main/docusaurus/docs/cms/configurations/environment.md))
-- `APP_KEYS`, `API_TOKEN_SALT`, `ADMIN_JWT_SECRET`, `JWT_SECRET`, `TRANSFER_TOKEN_SALT`. All are secrets: set them on the server, never in git.
+- The app keys, token salts and JWT secrets (`APP_KEYS`, `API_TOKEN_SALT`, …) are all secrets: set them on the server, never in git.
 **With Astro** ([Astro: Strapi](https://docs.astro.build/en/guides/cms/strapi/))
 - Astro fetches `STRAPI_URL/api/…` at build time. A static site needs "a webhook to trigger a new build when your content changes".
 **Where it fits (house view, not from the docs)**
@@ -859,8 +839,8 @@ Read from Strapi's docs source on GitHub ([docs.strapi.io](http://docs.strapi.io
 - Content lives in your own database, not in the repo. Official adapters: MongoDB, Postgres and SQLite. ([database](https://payloadcms.com/docs/v3/database/overview))
 - Licence MIT. Stable is **3.x** (3.94.2 on 29 Nov 2026); 4.0 is in beta, with its own docs. Match the docs to the installed major version. ([docs index](https://payloadcms.com/llms.txt))
 **What it needs to run**
-- Node.js `^22.23.5 || ^24.22.3 || >=26.13.1`, a supported Next.js range (`15.2.9`–`15.2.x`, `15.3.9`–`15.3.x`, `15.4.11`–`15.4.x`, or `16.4.5`+ below 17) and a database. "Not all Next.js 15/16 releases are compatible." ([installation](https://payloadcms.com/docs/v3/getting-started/installation))
-- It "can be deployed anywhere that Next.js can run", and the docs have guides for Cloudflare Workers and Vercel. But "most Payload projects will also need a database, file storage, an email provider, and a CDN". ([deployment](https://payloadcms.com/docs/v3/production/deployment))
+- A supported Node.js and Next.js version (check the installation page: "Not all Next.js 15/16 releases are compatible") and a database. ([installation](https://payloadcms.com/docs/v3/getting-started/installation))
+- It "can be deployed anywhere that Next.js can run". But "most Payload projects will also need a database, file storage, an email provider, and a CDN". ([deployment](https://payloadcms.com/docs/v3/production/deployment))
 - Uploads: on hosts with an ephemeral filesystem, uploaded files get deleted. Use persistent storage or an official cloud storage adapter (S3, Vercel Blob, Google Cloud Storage, …). ([deployment](https://payloadcms.com/docs/v3/production/deployment))
 **Payload Cloud and price**
 - Payload has joined Figma. On Payload Cloud, "deployment of new projects is currently paused"; existing projects keep running. So for a new project you self-host: "Anywhere you can run a Next.js app, you can run Payload." ([Payload Cloud update](https://payloadcms.com/cloud-pricing))
