@@ -1,6 +1,6 @@
 # 📝 Guide changelog
 
-**Rule:** every guide edit (toggle text, flashcards, learning log, Docs rules) gets its changelog row in the same step, before the step is reported done. Videos are set to Filed only after that row exists. New rows go at the top of the table (newest first). Rows older than 14 days move to [changelog-archive.md](changelog-archive.md).
+**Rule:** every guide edit (toggle text, learning log, Docs rules) gets its changelog row in the same step, before the step is reported done. Videos are set to Filed only after that row exists. New rows go at the top of the table (newest first). Rows older than 14 days move to [changelog-archive.md](changelog-archive.md).
 
 | Date | What came in | Guide changes | Lessons affected |
 | --- | --- | --- | --- |
