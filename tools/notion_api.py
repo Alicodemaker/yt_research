@@ -62,7 +62,7 @@ def children(block_id, call=api):
 
 def query(database_id, filter_, call=api):
     """Every row of a database that matches the filter."""
-    out, body = [], {"filter": filter_, "page_size": 100}
+    out, body = [], {"page_size": 100, **({"filter": filter_} if filter_ else {})}
     while True:
         reply = call("POST", f"/databases/{database_id}/query", body)
         out += reply["results"]
