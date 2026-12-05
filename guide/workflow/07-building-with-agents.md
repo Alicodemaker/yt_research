@@ -41,6 +41,7 @@
   ```
 - ▸ ⚠️ Pitfalls
   - Leaving a script that generates committed files (e.g. processed images) in the scratchpad. The scratchpad gets wiped: commit it to `scripts/` with a `--check` mode that reproduces the committed output.
+  - Two agents in the same folder or branch overwrite each other's files. This is why worktrees exist: one agent, one worktree.
   - Parallel tasks that touch the same files conflict at merge, even in separate worktrees. Run those one after another.
   - Worktrees still share the database and dev-server ports: give parallel sessions different ports (e.g. 4321, 4322).
   - **Windows:** remove a worktree from the main repo folder, never from inside it. Windows locks a folder that's a program's working directory, so `git worktree remove` fails with "Permission denied".
