@@ -57,7 +57,24 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 
 - **Scope:** building websites and web apps with AI, and web design itself. A video about one tool (Framer, Webflow, WordPress) still counts when its technique carries over: file the technique, not the tool.
 - **Videos:** one file each in [`videos/`](../videos/); `status`: No transcript → New → On hold (reason in `note`) or Filed (guide updated + changelog row). Videos with nothing to keep are deleted, with the reason in the changelog.
-- **Articles:** [text](resources/01-text.md) → guides, one entry per article with a bullet list (situation → what to do).
+- **Articles:** [text](resources/01-text.md) → guides, one entry per article, newest at the top, in the format below.
+
+### Article entry format
+
+Every article gets this treatment, whoever adds it:
+
+```markdown
+  - ▸ [**Article title**](https://link-to-the-article)
+    - Situation or question: **what the article says to do**, with its numbers and examples.
+    - Another situation: **what to do**. Why, in a few words, if the article says why.
+    - Not a fit for / before you ship: the article's own limits or checklist, if it has one.
+```
+
+- One bullet per situation, 4 to 10 bullets. No intro line, no "this article explains".
+- The action is **bold**. Keep the article's concrete numbers, tool names and examples.
+- Only what the article says: no own opinions, no guessing. A dead or unreadable link gets a note instead of a summary.
+- If it changes a rule in the guide, also make the smallest edit in that toggle and add the link under its Learn more.
+- Add a row at the top of the [changelog](changelog.md).
 - **Workflows:** [text](resources/01-text.md) → workflows, one entry per workflow.
 - **Skills:** [AI tools](resources/02-ai-tools.md) → AI Skills. Plugins, MCPs and connectors: AI tools → AI Plugins. Apps that run or wrap coding agents (T3 Code, Orca, bb, Herdr): AI tools → AI Harness.
 - **Text sources** (blogs, newsletters, repos worth reading): [text](resources/01-text.md) → sources.
