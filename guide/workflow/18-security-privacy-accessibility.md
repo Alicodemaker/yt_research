@@ -14,16 +14,16 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 10. Core Web Vitals: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1.
 **Build & deploy**
 - [ ] Pages are static by default; render on demand only where needed (forms, login)
-- [ ] Deploy on Cloudflare Workers with static assets, not Pages ([why](https://app.notion.com/p/4250409facda814da781eb8d21838be6))
-**Secrets** ([Astro](https://app.notion.com/p/4250409facda81258d7fee9131d1ff10) · [Cloudflare](https://app.notion.com/p/4250409facda814da781eb8d21838be6))
+- [ ] Deploy on Cloudflare Workers with static assets, not Pages ([why](../sources.md#cloudflare-workers-headers--secrets))
+**Secrets** ([Astro](../sources.md#astro-environment-variables--secrets) · [Cloudflare](../sources.md#cloudflare-workers-headers--secrets))
 - [ ] Secrets set with `wrangler secret put`; local ones in `.dev.vars` / `.env`, both git-ignored
 - [ ] Astro: `context: "server", access: "secret"`; nothing secret in `PUBLIC_` variables
 - [ ] ⚠️ Secret scan before every push (gitleaks); rotate any key that was ever committed
 - [ ] Spend limit on every AI API key; after a host incident report, rotate all keys stored there
-- [ ] Dependabot alerts + security updates on. Public repos: secret scanning is free. Private personal repos get none, so rely on gitleaks there ([GitHub](https://app.notion.com/p/4250409facda817d9b11f281197124f0))
-**Pipeline** ([Actions](https://app.notion.com/p/4250409facda81c0b3a6c027a1c723f2))
+- [ ] Dependabot alerts + security updates on. Public repos: secret scanning is free. Private personal repos get none, so rely on gitleaks there ([GitHub](../sources.md#github-dependabot--secret-scanning-push-protection))
+**Pipeline** ([Actions](../sources.md#github-actions-security-hardening))
 - [ ] Actions pinned to a full-length commit SHA; top-level `permissions: contents: read`; no `${{ }}` of PR titles/branch names inside `run:`
-**Client has no domain, hosting or email yet** ([Punktum dk](https://app.notion.com/p/4250409facda81c3b2a2eee49dc93a66) · [Simply.com](https://app.notion.com/p/4250409facda815bb00ef5c98d66b95b) · [Hostinger](https://app.notion.com/p/4250409facda81a4981aff0960f3e150))
+**Client has no domain, hosting or email yet** ([Punktum dk](../sources.md#punktum-dk-dk-ownership-mitid--resellers-from-1-july-2026) · [Simply.com](../sources.md#simplycom-domain-dns-email--account-security) · [Hostinger](../sources.md#hostinger-domain-dns-email--account-security))
 - [ ] The client creates the account, pays with their own card, and is the registrant (their CVR/MitID). You get invited: Simply role **Udvikler**, Hostinger role **Collaborator**. Never shared logins
 - [ ] Client completes Punktum's .dk activation + MitID check straight away (Hostinger deletes an unactivated .dk after 4 days)
 - [ ] .dk: always [Simply.com](http://simply.com/), never Hostinger (decision 2026-11-27). Since 1 July 2026 .dk domains are only managed via a reseller
@@ -32,44 +32,44 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Email: SPF + DKIM + DMARC from the provider. DMARC ends at `p=reject` (Simply default; Hostinger starts at `p=none`)
 - [ ] Moving DNS to Cloudflare: copy MX, SPF, DKIM and DMARC first, then switch nameservers, then add Cloudflare's DS record at the registrar
 - [ ] Handover: remove your access when done (Simply: change FTP/DB passwords too)
-- [ ] Client email: a real mailbox (Simply) added as a separate account in the Gmail app / Outlook / Apple Mail. No external forwarding (Simply advises against it), and no Gmail "Send as" (ends January 2027) ([Gmail](https://app.notion.com/p/4250409facda81bab669db8be9caf11c))
-- [ ] Cloudflare Email Routing only for receive-only addresses (e.g. a form address → the client's inbox). It's not a mailbox and can't send normal email ([Email Routing](https://app.notion.com/p/4250409facda81dfb3eddcaae4e96996))
-**Pages CMS** ([details](https://app.notion.com/p/4250409facda8191b74dccfad7c85246))
+- [ ] Client email: a real mailbox (Simply) added as a separate account in the Gmail app / Outlook / Apple Mail. No external forwarding (Simply advises against it), and no Gmail "Send as" (ends January 2027) ([Gmail](../sources.md#gmail-third-party-accounts-pop-gmailify-send-as-ending))
+- [ ] Cloudflare Email Routing only for receive-only addresses (e.g. a form address → the client's inbox). It's not a mailbox and can't send normal email ([Email Routing](../sources.md#cloudflare-email-routing-forwarding--email-sending))
+**Pages CMS** ([details](../sources.md#pages-cms-safe-setup-for-client-editing))
 - [ ] GitHub App installed with "Only select repositories" → only the site repo; uninstall or suspend when the project ends
 - [ ] Client invited as a collaborator by email (can edit content and media, not `.pages.yml`); `settings.commit.identity: user`
 - [ ] `delete`/`rename` turned off where the client shouldn't remove pages; media limited by `extensions` + `rename: safe`
 - [ ] Rich-text HTML only from trusted editors if rendered with `set:html`
 - [ ] A save removes keys the form doesn't describe (`settings.content.merge` is off by default): keep flags and credits in hidden or readonly fields, or in a file the client never edits, and add a test that fails on stray keys
-**Cloudflare Workers deploy** ([details](https://app.notion.com/p/4250409facda81968a49c49dc53e0f83))
+**Cloudflare Workers deploy** ([details](../sources.md#cloudflare-workers-deploys-previews--custom-domains))
 - [ ] Production on a Custom Domain; `"workers_dev": false`
 - [ ] Preview URLs behind Cloudflare Access (they're public by default); preview secrets set by command
 - [ ] Cloudflare GitHub app installed on the site repo only
-**Domain & DNS** ([DNSSEC + CAA](https://app.notion.com/p/4250409facda811da0dbcdb37aae7ac8) · [email](https://app.notion.com/p/4250409facda8171af75d9cb034f07dc))
+**Domain & DNS** ([DNSSEC + CAA](../sources.md#cloudflare-dnssec--caa-records) · [email](../sources.md#cloudflare-email-anti-spoofing-spf-dkim-dmarc))
 - [ ] DNSSEC on, DS record at the registrar (automatic with Cloudflare Registrar); turn it off before ever moving nameservers
 - [ ] CAA record added (Cloudflare adds its own CAs automatically with Universal SSL)
 - [ ] SPF, DKIM, DMARC set via DMARC Management. Domain that sends no email: `v=spf1 -all` · `v=DMARC1; p=reject; sp=reject` · `*._domainkey` → `v=DKIM1; p=` · null MX `0 .`
-- [ ] `/.well-known/security.txt` with Contact + Expires (< 1 year) ([RFC 9116](https://app.notion.com/p/4250409facda818d860eff37ddcb0339))
-**Forms & input** ([Actions](https://app.notion.com/p/4250409facda8147a376c2aeac8a9177) · [checkOrigin](https://app.notion.com/p/4250409facda81dbbdacf0696c2efa60) · [Turnstile](https://app.notion.com/p/4250409facda8125ab8af6abbc3d499e))
+- [ ] `/.well-known/security.txt` with Contact + Expires (< 1 year) ([RFC 9116](../sources.md#rfc-9116-securitytxt))
+**Forms & input** ([Actions](../sources.md#astro-actions--sethtml) · [checkOrigin](../sources.md#astro-security-config-checkorigin-csp) · [Turnstile](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Validate on the server with Astro Actions (Zod)
 - [ ] Turnstile on public forms, verified server-side with Siteverify
 - [ ] Rate-limit form and login paths (Free plan: path-based rules)
 - [ ] Public form endpoint hardened: a body-size limit (about 2 KB), only the exact fields you expect, a second rate limit per (hashed) email address, the same neutral "request received" reply for new and known addresses, cheap checks first so only clean requests reach the database and email ([Flavio Copes](https://flaviocopes.com/harden-public-form-endpoint/))
 - [ ] `security.checkOrigin` stays on; JSON endpoints get their own origin check
-**Output & headers** ([Astro](https://app.notion.com/p/4250409facda81dbbdacf0696c2efa60) · [Cloudflare](https://app.notion.com/p/4250409facda814da781eb8d21838be6) · [OWASP](https://app.notion.com/p/4250409facda8185b344f79d8a061b63))
+**Output & headers** ([Astro](../sources.md#astro-security-config-checkorigin-csp) · [Cloudflare](../sources.md#cloudflare-workers-headers--secrets) · [OWASP](../sources.md#owasp-top-102025--http-headers))
 - [ ] Nothing untrusted goes into `set:html`
 - [ ] `security.csp: true` in the Astro config
-- [ ] Static files: headers in `_headers`. Server-rendered pages: the same headers in Astro middleware ([how](https://app.notion.com/p/4250409facda81768a4bc222ed4ab473))
+- [ ] Static files: headers in `_headers`. Server-rendered pages: the same headers in Astro middleware ([how](../sources.md#astro-middleware-headers-for-server-rendered-pages))
 - [ ] `nosniff` · `strict-origin-when-cross-origin` · HSTS · CSP `frame-ancestors` · no `X-XSS-Protection`
 - [ ] HSTS: start with a short max-age; add preload last
-- [ ] Every CDN `&lt;script&gt;`/`&lt;link&gt;` has `integrity="sha384-…"` + `crossorigin="anonymous"`, or is self-hosted ([SRI](https://app.notion.com/p/4250409facda8158ae30fb95e455714e))
-- [ ] MDN HTTP Observatory grade A (90+) or better on the live site ([Observatory](https://app.notion.com/p/4250409facda81029d55e92e0ce0b5e4))
-**Cloudflare account** ([details](https://app.notion.com/p/4250409facda8125ab8af6abbc3d499e))
+- [ ] Every CDN `&lt;script&gt;`/`&lt;link&gt;` has `integrity="sha384-…"` + `crossorigin="anonymous"`, or is self-hosted ([SRI](../sources.md#mdn-subresource-integrity-sri))
+- [ ] MDN HTTP Observatory grade A (90+) or better on the live site ([Observatory](../sources.md#mdn-http-observatory-header-scanner))
+**Cloudflare account** ([details](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Free Managed Ruleset (WAF) turned on
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
 **Dependencies** (OWASP A03:2025, Software Supply Chain)
 - [ ] Every package the AI adds is real and correctly spelled; lockfile committed; `npm audit` clean
-- [ ] CI/deploy uses `npm ci` + `npm audit --audit-level=high` ([npm](https://app.notion.com/p/4250409facda81168a16fd607cba4d70))
-**Accessibility, privacy & legal** ([WCAG + EAA](https://app.notion.com/p/4250409facda816ca5eee59c9e4efb96) · [cookies](https://app.notion.com/p/4250409facda818b91bbf6fcae86bb14))
+- [ ] CI/deploy uses `npm ci` + `npm audit --audit-level=high` ([npm](../sources.md#npm-audit-ci--lockfiles))
+**Accessibility, privacy & legal** ([WCAG + EAA](../sources.md#wcag-22--eu-accessibility-act) · [cookies](../sources.md#danish-cookie-rules-datatilsynet))
 - [ ] WCAG 2.2 AA; check with axe
 - [ ] Auto-motion over 5 s has a pause control, or is a decorative marquee with hover/focus pause + reduced-motion static row
 - [ ] Dropdown menus open on click, tap or focus, not hover only (or the menu is flat)
@@ -80,6 +80,6 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - **A custom CRM or email tool is your responsibility:** there's no SOC 2 behind it. Email-code login, a DNS check, consent recorded per contact, unsubscribe in every mail.
 - **Make the product match the privacy policy:** strip personal data in the browser before upload, say plainly what isn't stored, warn before closing the tab loses the chat.
 - [ ] Apps with accounts: users can delete their account and data themselves (GDPR right to erasure). Agents rarely add this unless asked.
-- [ ] Fonts self-hosted (no Google Fonts CDN); YouTube/maps/video load only after consent (click to load; `youtube-nocookie.com` is no exception, which follows from the joint guidance that you answer for third-party content you embed; use a click-to-load facade or a compressed self-hosted video; maps: static image; footer social feeds are embeds too, use a static image grid that links to the profile); embedded third parties named in the cookie/privacy text ([guidance](https://app.notion.com/p/4250409facda81e4ba5bce025e4667ab)) ([transfers](https://app.notion.com/p/4250409facda81e4ba5bce025e4667ab))
-**Performance** ([web.dev](https://app.notion.com/p/4250409facda816ea531dec021477db6))
+- [ ] Fonts self-hosted (no Google Fonts CDN); YouTube/maps/video load only after consent (click to load; `youtube-nocookie.com` is no exception, which follows from the joint guidance that you answer for third-party content you embed; use a click-to-load facade or a compressed self-hosted video; maps: static image; footer social feeds are embeds too, use a static image grid that links to the profile); embedded third parties named in the cookie/privacy text ([guidance](../sources.md#datatilsynet-transfers-to-the-us-data-privacy-framework)) ([transfers](../sources.md#datatilsynet-transfers-to-the-us-data-privacy-framework))
+**Performance** ([web.dev](../sources.md#webdev-core-web-vitals))
 - [ ] LCP ≤ 2.5 s · INP ≤ 200 ms · CLS ≤ 0.1 (check with Lighthouse)

@@ -1,8 +1,10 @@
 # 📝 Guide changelog
 
 **Rule:** every guide edit (toggle text, flashcards, learning log, Docs rules) gets its changelog row in the same step, before the step is reported done. Videos are set to Filed only after that row exists. New rows go at the top of the table (newest first).
+
 | Date | What came in | Guide changes | Lessons affected |
 | --- | --- | --- | --- |
+| 2026-12-05 | Guide moved from Notion to the yt_research repo (no new resources) | One file per toggle in `guide/`, 📚 Docs in `guide/sources.md`, 536 🎬 YT videos rows in `videos/`. The 4 Remove videos were deleted (4d6OK7IGdBU, GruN1EOV1Pw, H_U_TlJShZE, xXS83RALMtc; reasons were in their Notes: already covered in toggles 2, 3, 5 and 14, or nothing for building sites). Notion links now point to repo files. The Notion page is frozen. | — |
 | 2026-12-04 | Re-read at your request: Claude Code Made Me Less Productive (W03_VhsqWDI), was Remove | Toggle 3: Pitfalls — new prototype feels like work; Learn more | None |
 | 2026-12-04 | 2 On hold videos re-read at your request: Vite+ (J37YeB63LVI), Testcontainers (sFD1hJiiNCc). Not checked (left out): Vite+ speed claims, its maturity beyond the GitHub page, [testcontainers.com](http://testcontainers.com/) details, the "50% more reliable" figure (the creator says he made it up), the Testcontainers history and acquisition story | AI tools: Vite+ toggle, Testcontainers toggle; toggle 8 pointer | None |
 | 2026-12-04 | Re-read of 3 Pi videos (were On hold, then Remove) at your request. Not checked (left out): benchmark scores and cost per task (Pi vs DeepSeek Harness), the "Pi wins 3–2" ranking, DeepSeek privacy/data-storage and Pi analytics claims, tokens-per-second and one-run cost figures, GPT 5.5 on low reasoning as the best model for Pi, whether a Claude subscription works in Pi, Pi Durable and the hosted classifier (experimental/paid, demo only) | AI Harness: Pi bullet → Pi toggle with the top tips + Learn more | None |

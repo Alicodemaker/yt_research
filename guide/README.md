@@ -53,15 +53,13 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 
 ## How this guide works
 
-
-> 🤖 **How this page works** (for you and for Claude)
-  - **Scope:** building websites and web apps with AI, *and* web design itself. A video about one tool (Framer, Webflow, WordPress, Elementor) still counts when its technique carries over, e.g. shaders for a wow factor. File the technique, not the tool.
-  - **Videos:** one row each in 🎬 YT videos (inside *yt vids*). Status: No transcript → New → On hold (read, not used yet; the reason is in Note) → Filed (guide updated + changelog row). Remove: read, nothing to keep; Claude never deletes rows, you delete Remove rows yourself.
-  - **Articles:** *text → guides*, one toggle per article with a bullet list (situation → what to do).
-  - **Workflows:** *Text → workflows*, one toggle per workflow.
-  - **Skills:** *AI tools → AI Skills*. Plugins, MCPs and connectors: *AI tools → AI Plugins*. Apps that run or wrap coding agents (T3 Code, Orca, bb, Herdr): *AI tools → AI Harness*.
-  - **Text sources** (blogs, newsletters, repos worth reading): *Text → sources*.
-  - **Official sources:** 📚 docs (inside *text*). Docs outrank YouTube.
-  - **Every guide edit** gets a row in the guide changelog, **newest row at the top**.
-  - **Top lists** (toggles 1, 2, 5, 13 and 18) summarise their toggle. When a rule changes, update its top-list line in the same edit.
-  - **Who does what:** new videos, articles and channels are filed in the yt_research Claude Code session. In the Connectric project, "continue" means catch up: read the changelog rows added since the last session, apply what changes Connectric, and list rows whose *Lessons affected* include a lesson marked done, as refreshers.
+- **Scope:** building websites and web apps with AI, *and* web design itself. A video about one tool (Framer, Webflow, WordPress, Elementor) still counts when its technique carries over, e.g. shaders for a wow factor. File the technique, not the tool.
+- **Videos:** one file each in [`videos/`](../videos/), with `status` in the front matter: No transcript → New → On hold (read, not used yet; the reason is in `note`) → Filed (guide updated + changelog row). Videos with nothing to keep are deleted when filed (the reason goes in the changelog).
+- **Articles:** [text](resources/01-text.md) → guides, one entry per article with a bullet list (situation → what to do).
+- **Workflows:** [text](resources/01-text.md) → workflows, one entry per workflow.
+- **Skills:** [AI tools](resources/02-ai-tools.md) → AI Skills. Plugins, MCPs and connectors: AI tools → AI Plugins. Apps that run or wrap coding agents (T3 Code, Orca, bb, Herdr): AI tools → AI Harness.
+- **Text sources** (blogs, newsletters, repos worth reading): [text](resources/01-text.md) → sources.
+- **Official sources:** [sources.md](sources.md). Docs outrank YouTube.
+- **Every guide edit** gets a row in the [changelog](changelog.md), **newest row at the top**.
+- **Top lists** (toggles 1, 2, 5, 13 and 18) summarise their toggle. When a rule changes, update its top-list line in the same edit.
+- **Who does what:** new videos, articles and channels are filed in the yt_research Claude Code sessions. In the Connectric project, "continue" means catch up: read the changelog rows added since the last session, apply what changes Connectric, and list rows whose *Lessons affected* include a lesson marked done, as refreshers.
