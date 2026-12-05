@@ -41,10 +41,8 @@
   ```
 - ▸ ⚠️ Pitfalls
   - Leaving a script that generates committed files (e.g. processed images) in the scratchpad. The scratchpad gets wiped: commit it to `scripts/` with a `--check` mode that reproduces the committed output.
-  - Two agents in the same folder/branch. They overwrite each other's files.
   - Parallel tasks that touch the same files conflict at merge, even in separate worktrees. Run those one after another.
-  - Worktrees still share the database and dev-server ports.
+  - Worktrees still share the database and dev-server ports: give parallel sessions different ports (e.g. 4321, 4322).
   - **Windows:** remove a worktree from the main repo folder, never from inside it. Windows locks a folder that's a program's working directory, so `git worktree remove` fails with "Permission denied".
   - **Close the session before merging or cleaning up** its worktree (end its `claude.exe` if needed). An open session locks the folder and can keep committing.
-  - Parallel sessions need different dev-server ports (e.g. 4321, 4322).
   - Giant autonomous tasks: hard to review, easy to go off the rails from one wrong early assumption.

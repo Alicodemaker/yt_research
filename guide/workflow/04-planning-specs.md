@@ -14,9 +14,9 @@
 **Plan mode or plan files?**
 - **Plan mode (Shift+Tab):** fine for a task that fits in one session.
 - **Plan files:** for anything multi-session or multi-agent. This is where most creators moved.
-- **How much to plan depends on the work:** front-end features are too stateful to spec fully, so stay in the loop and review as it builds. Back-end features: plan, then tests first. Refactors and migrations: plan in full, tests first, then let it run. "5 minutes of planning saves 30 minutes of reviewing." Size the process to the task too: a one-line fix needs one test, not a spec.
-- **OpenSpec** (spec-driven tool: explore → propose → apply → archive): adopt it later for bigger client projects. Its specs become living documentation.
-- **GitHub Spec Kit** (same idea, works in any agent: constitution → specify → clarify → plan → tasks → implement). Worth copying even without the tool: write the *what* (business rules) before the *how* (stack), number the tasks (T001…) so you can say "implement phase 1", and commit + clear the chat after each step.
+- **How much to plan depends on the work:** front-end features are too stateful to spec fully, so review as it builds. Back-end: plan, then tests first. Refactors and migrations: plan in full, tests first, then let it run. A one-line fix needs one test, not a spec.
+- **OpenSpec** (explore → propose → apply → archive): adopt it later for bigger client projects; its specs become living documentation.
+- **GitHub Spec Kit** (any agent: constitution → specify → clarify → plan → tasks → implement). Worth copying without the tool: write the *what* before the *how*, number the tasks (T001…), and commit + clear the chat after each step.
 **Ticket format** (for bugs and features)
 - Summary · steps to reproduce · **expected vs actual** · impact.
 - "Expected vs actual" becomes the agent's finish line.

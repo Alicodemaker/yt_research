@@ -3,13 +3,12 @@
 > 🎯 **Goal:** proof, not promises. Agents confidently say "done" even when they're not, so verification is built into every task.
 **Every task**
 - Claude checks its own work in the real browser (`claude --chrome`): clicks the flow, screenshots desktop + mobile, reads the console.
-- **Don't accept "tested on mobile" or "reviewed all files" as claims:** ask for screenshots at 320–375 px (menu button fully on screen) and for the list of files actually read.
+- **Don't accept "tested on mobile" or "reviewed all files" as claims:** ask for screenshots at 320–375 px (menu button fully on screen) and for the list of files actually read. "I didn't re-read everything" means not done.
 - **Break the UI on purpose:** have Claude try weird input in every form (very long unbroken email, long names, right-to-left text, empty) and show screenshots.
 - **Design QA pass:** screenshot key pages on desktop, tablet and mobile in light and dark, have Claude score them against your design principles and list only the top 3 systemic problems. Fix, re-run; mark accepted ones as deliberate.
 - Claude runs typecheck, lint and tests, and reports exactly what **passed, failed or wasn't run**. Fast checks inside the loop (typecheck and lint after each edit, about a second); the full test suite before calling it done.
 - Proof includes the Network tab: no API key or secret visible in any request or the page source.
 - **Let the agent sign in.** An agent can't click "Sign in with Google". Give the dev or preview build an email-and-password login (or a test login) so it can register, log in, test end to end and attach screenshots to the PR. Decide before launch whether that login stays (the video left it on) (Leon van Zyl).
-- Check the agent's report against the done when: "I didn't re-read everything" means not done.
 - PRs include proof: before/after screenshots or a short recording (put it in `AGENTS.md` so the agent adds a screenshot to every design PR itself; the PR then doubles as a visual history if you need to roll back). For non-visual work, numbers (e.g. "page load 850 ms → 60 ms"). Measured numbers beat screenshots.
 - **Test in the real runtime.** Node tests passed while the Worker failed with "Illegal invocation" (a detached `fetch`). Run server code in workerd (`wrangler dev` or a preview) and check the logs/traces before calling it done.
 **Bugs**
@@ -37,13 +36,11 @@
 - **Make it try to break in instead of asking "is it secure?"** Launch three subagents logged in as user A, user B and an admin. User A tries to read user B's data and reach admin pages. Each hole needs proof; fix them all, then re-run (Nate Herk).
 - **Deep security audit with Cloudflare's skill** (Cloudflare; walkthrough by the video's creator): see AI Skills → security-audit. Ideas worth copying into any audit prompt: a finding counts only with a source trace and a result someone observed; a hunch goes to "needs validation", not "critical" (open that list first); a fresh agent that never saw the hunt tries to disprove each finding; never treat one clean run as a clean codebase, run it twice on the part that worries you. It only runs the target's code inside an OS sandbox and refuses without one. It never edits your code: review its suggested fixes as feature changes too. Use it as an occasional sweep (hours, real cost), not on every PR; keep `npm audit` for dependencies, its sandbox has no network.
 - **Your QA walk:** after a batch of work, Claude writes a step-by-step QA plan; you walk it and log every defect as its own task for an agent to fix while you keep testing.
-- Full-app QA: Claude writes a test plan for every page and feature, runs it, and reports.
 - **Find the hidden states.** Prompt: "Find all the implicit state machines in my app (loading, halfway through checkout, error, signed out), then improve them for users, developers and agents without breaking anything." Bugs hide in modes nobody planned (Nate Herk; the "over a million views" claim not checked).
 **You still**
 - Click through every feature yourself before merging.
 - **Watch five real people use it:** hand your phone or laptop to someone who has never seen the app, say nothing, don't ask them to explain (they will say it's great), and note where they hesitate or get stuck. Fix, then run it again with new people. You know too much about your own product to see these problems yourself. Before designing, write down the one number you want to move and test two versions against it instead of voting. (Brutally Honest Advice About App Design in 18 Minutes)
 - Use the product for real. Real use finds edge cases tests miss.
-- **Reproduce before you fix:** prove the bug exists (a failing sample, a screenshot, a number), fix the cause, then run the same check again to prove it's gone.
 - **Comparing speed (Lighthouse):** clean builds of main and the branch, runs interleaved in the same sitting, compare medians. Numbers drift about 0.1 s between sittings, so isolate variants before chasing a small difference.
 **Definition of done**
 - [ ] Acceptance criteria from the plan are met

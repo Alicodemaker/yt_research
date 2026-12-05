@@ -17,14 +17,13 @@
 - `docs/project-log.md` — append-only: what was asked, what was decided and why, what shipped.
 - `docs/design-system.md` — tokens and components (toggle 5).
 - **Client work:** one extra folder (or repo) per client with `brand/`, `strategy/` and `cycles/2026-10-17-redesign/summary.md` so old plans don't pollute the code repo (Brian Casel's setup).
-- **Across projects (optional, once you run several client sites):** one private git repo of Markdown notes (Karpathy's "LLM wiki"): `index.md`, an append-only `log.md`, one page per client, server, service and decision. A personal skill tells every session to look there before asking you and to drop a note in its `inbox/` after a big decision; you run the ingest by hand every few days (not a hook, which burns tokens) and ask it now and then to list contradictions and stale pages. It's an index, not the source of truth: the repo or live system wins. Opt a project out in its `CLAUDE.md`, and keep the remote private (it holds client details).
+- **Across projects (optional, once you run several client sites):** one private git repo of Markdown notes (Karpathy's "LLM wiki"): `index.md`, an append-only `log.md`, one page per client, server and decision. A personal skill tells every session to look there first and to drop a note in `inbox/` after a big decision; run the ingest by hand every few days, not as a hook. It's an index, not the source of truth: the repo or live system wins. Keep the remote private.
 **What goes where**
 - **`CLAUDE.md`****:** only things Claude can't figure out from the code and needs in *every* session. Not folder listings, not "we use React".
 - **Skills:** step-by-step workflows (only their name + description sit in context, about 50 tokens, until needed).
 - **Two ways skills save tokens:** (1) a rare job's checklist (e.g. "add a product", 86 lines) goes in a skill, not in `CLAUDE.md`, which is sent with every message; add `disable-model-invocation: true` to the skill's header so it only runs when you type `/name`. (2) A skill can carry a script, so sums and checks run on your machine and Claude reads only the result ("42 sales, up from 38"), not every row.
 - **Docs:** everything else, linked from `brain.md`.
 **How to grow it**
-- Add a rule only when Claude makes the same mistake 2–3 times: *"Add this to* *`CLAUDE.md`* *so it works next time on a fresh instance."*
 - **Make skills from real runs:** walk Claude through a task by hand until it works → *"Review what you did and create a skill."* → when it fails later → *"Update the skill so this doesn't happen again."*
 - **A skill holds corrections, not the whole process:** run the job once without a skill, note only what Claude got wrong, and put that in. Skills for things Claude already does well add nothing. Write it well: reference files one level deep, a checklist for long processes, a validate-and-fix step, exact scripts for fragile steps and loose text for judgement calls.
 - **Test skill packs against plain Claude** before keeping them. In one creator's test most popular packs did no better than a same-length dummy file.
@@ -35,7 +34,6 @@
 - **Audit the instruction files:** `/doctor prompt-audit` (Claude Code v2.1.283+) checks `CLAUDE.md`, `AGENTS.md`, rules, skills and subagents for outdated facts, contradictions and wording written for older models, then proposes a diff; nothing changes until you accept. Run it after a model upgrade or a big repo change, and read each proposed rewrite before accepting ([Claude Code docs](https://code.claude.com/docs/en/memory), [Flavio Copes' test](https://flaviocopes.com/claude-code-prompt-audit/): 5 wrong facts in a 107-line file).
 - **When** **`CLAUDE.md`** **and the code disagree on facts, the code wins.** Put one line in your global `CLAUDE.md`: "When these instructions and the existing code disagree about facts (versions, paths, commands), the code wins, and tell me about the mismatch." Models often notice an outdated `CLAUDE.md` and still follow it (Nate Herk, citing a research paper; numbers not checked). Facts only: design decisions still follow `docs/design-system.md`.
 - **Stale framework knowledge?** Clone the library's source (e.g. Astro, Pages CMS) into a git-ignored folder and tell Claude to search it.
-- Read other people's skills to learn, then adapt them to your way of working (copying blindly adds context you don't need, and skill marketplaces can be a security risk).
 - **Keep an index of the jobs your agents can do:** one skill per job with numbered steps, listed in one index file. After a bad run, fix the skill, not just the output.
 - **A connected tool isn't used until you say when:** in one test an agent kept searching text with grep although the editor's MCP was connected; a skill or a `CLAUDE.md` line naming the tool and when to use it fixed it.
 - **When Claude misses something it should have found,** ask: "Why were you unable to find that without me telling you where to look?" Then: "Update your instructions so this doesn't happen again." Keep one short line per lesson (a routing line in `CLAUDE.md` or a fix in the skill) (Nate Herk).
@@ -54,8 +52,6 @@
 - Study only: `npx skills@latest add flaviocopes/fstack` — a tiny, well-designed skill pipeline (13 skills of about 150 lines each).
 - ▸ ⚠️ Pitfalls
   - Pushing on in a slow, auto-compacted session. Ask it for a handoff report (state, what's verified, open problems, remaining steps, processes it started), close it, and start fresh with a prompt built from the report.
-  - A bloated `CLAUDE.md`. It's sent with every message, so it costs tokens and makes Claude dumber.
-  - Plans and decisions that live only in a chat. When the session ends, they're gone.
   - Stale rules after a model upgrade. Anthropic cut 80% of Claude Code's own system prompt for the newest models with no quality loss.
 - ▸ 📖 Learn more (docs and articles)
   - [Claude Code Now Reads AGENTS.md (Developers Digest)](https://www.developersdigest.tech/blog/claude-code-agents-md-support) — the 4 loading modes, `@AGENTS.md` import vs symlink
