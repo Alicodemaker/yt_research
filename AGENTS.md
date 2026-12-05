@@ -37,6 +37,7 @@ This is the only rules file for this repo. `CLAUDE.md` points here, and rules mu
 - **Blocked sites: tell the user.** When a site or host is blocked by the cloud environment's network rules, say so and name the exact hosts, so the user can allow them in the environment. Don't stop at a workaround (raw GitHub files, video descriptions, another source) without naming what was blocked.
 - **Secrets.** Never commit API keys. They come from `YT_API_KEY`, `SUPADATA_API_KEY` and optionally `YT_PROXY`.
 - **Tests run offline.** `pytest` uses saved sample responses and never touches the network.
+- **Always merge.** When work on a session branch is done and `pytest` passes, merge it into `main` and push `main` without asking. The user has asked for this for every session.
 - **Small commits.** Make one logical change per commit, with a plain one-line message. Push often.
 - **Keep it simple.** Add no dependency, abstraction or feature that the current plan doesn't need. When in doubt, leave it out.
 - **Watch pull requests.** After opening a pull request, follow it through: fix failing CI (`.github/workflows/ci.yml` runs `pytest` on every pull request) and address review comments, and push until CI is green.
