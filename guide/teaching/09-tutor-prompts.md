@@ -21,6 +21,3 @@ Here's my work: [...]. Find what's wrong or missing and tell me if there was a f
 ```javascript
 I'll explain [X] in my own words. Grade it and tell me exactly what I missed.
 ```
-```javascript
-Turn my notes from today into 3 flashcards: question on one side, short answer on the other.
-```

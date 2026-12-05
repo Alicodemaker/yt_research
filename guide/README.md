@@ -40,7 +40,6 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 - [Phase 2 · Project 1: your own website in Astro](teaching/04-phase-2-project-1-your-own-website-in-astro.md)
 - [Phase 3 · Project 2: your Client Operating System (SaaS)](teaching/05-phase-3-project-2-your-client-operating-system-saa.md)
 - [Phase 4 · Project 3: your own product](teaching/06-phase-4-project-3-your-own-product.md)
-- [Flashcards](teaching/07-flashcards.md)
 - [Learning log](teaching/08-learning-log.md)
 - [Tutor prompts](teaching/09-tutor-prompts.md)
 

@@ -28,4 +28,4 @@
   - **Do with Claude:** an AI feature with cost tracking, per-user limits and a kill switch.
   - **Do alone (no AI):** answer the three questions: what can one user cost, all users, and what happens at the limit.
   - **Done when:** no "unlimited" answers left.
-> 🔁 **Ongoing rhythm:** 15 minutes a week for flashcards + a "what am I getting wrong" review of your learning log. Once a month: /doctor, prune `CLAUDE.md` and skills, and check if a new model changes anything.
+> 🔁 **Ongoing rhythm:** 15 minutes a week for a "what am I getting wrong" review of your learning log. Once a month: /doctor, prune `CLAUDE.md` and skills, and check if a new model changes anything.
