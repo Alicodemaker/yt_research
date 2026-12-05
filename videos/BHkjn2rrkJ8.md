@@ -2,7 +2,7 @@
 title: "Hallmark vs Impeccable vs unslop vs Taste Skill: Who Actually Fixes AI Slop?"
 link: https://www.youtube.com/watch?v=BHkjn2rrkJ8
 status: Filed
-note: "Filed: toggle 5 bullet \"One-run test of four design skills\", unslop (Demir's) AI Skills line + Learn more; scores are author-written linters, one run."
+note: "Filed: toggle 5 bullet \"One-run test of four design skills\", unslop (Demir's) AI Skills line + Learn more; scores are author-written linters, one run; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

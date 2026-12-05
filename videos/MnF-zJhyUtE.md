@@ -2,7 +2,7 @@
 title: "Things I ALWAYS Do Before Launching New Apps (4 Apps, 100% Profitable)"
 link: https://www.youtube.com/watch?v=MnF-zJhyUtE
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring"
 added: 2026-11-24
 ---
 

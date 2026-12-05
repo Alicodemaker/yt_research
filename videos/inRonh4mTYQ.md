@@ -2,7 +2,7 @@
 title: "Fable 5 VS Web Designer: Who Designs a Better Website?"
 link: https://www.youtube.com/watch?v=inRonh4mTYQ
 status: Filed
-note: "2026-11-29: T5 visual tell (default artisan look) + Learn more. Kept: AI images of the real founder need disclosure (T13, AI Act)."
+note: "2026-11-29: T5 visual tell (default artisan look) + Learn more. Kept: AI images of the real founder need disclosure (T13, AI Act); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

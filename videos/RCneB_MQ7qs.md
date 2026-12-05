@@ -2,7 +2,7 @@
 title: "The one thing vibe coding CAN’T fix about your website"
 link: https://www.youtube.com/watch?v=RCneB_MQ7qs
 status: Filed
-note: "2026-11-29: T5 Page anatomy (identity vs wireframe, show the visitor's world), T16 references row."
+note: "2026-11-29: T5 Page anatomy (identity vs wireframe, show the visitor's world), T16 references row; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

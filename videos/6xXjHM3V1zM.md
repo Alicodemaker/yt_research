@@ -2,7 +2,7 @@
 title: "How I Turned Pi Into the Ultimate Coding Agent"
 link: https://www.youtube.com/watch?v=6xXjHM3V1zM
 status: Filed
-note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle."
+note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle; Guide: 02-ai-tools"
 added: 2026-12-04
 ---
 

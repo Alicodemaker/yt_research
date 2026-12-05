@@ -2,7 +2,7 @@
 title: "Breaking Down a Real Client Website Design (SuperGamingParties)"
 link: https://www.youtube.com/watch?v=m3ICYGr-H60
 status: Filed
-note: "2026-11-29: T5 Page anatomy (home order, footer, pricing, contact). WordPress theme part skipped (tool-specific)."
+note: "2026-11-29: T5 Page anatomy (home order, footer, pricing, contact). WordPress theme part skipped (tool-specific); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

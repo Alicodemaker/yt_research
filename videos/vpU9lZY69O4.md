@@ -2,7 +2,7 @@
 title: "Building beautiful UI using AI (My design workflow)"
 link: https://www.youtube.com/watch?v=vpU9lZY69O4
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — Ras Mic, design tokens + Claude Design"
 added: 2026-11-24
 ---
 

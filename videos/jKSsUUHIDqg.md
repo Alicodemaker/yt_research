@@ -2,7 +2,7 @@
 title: "I've changed how I build software"
 link: https://www.youtube.com/watch?v=jKSsUUHIDqg
 status: Filed
-note: ""
+note: "Guide: 09-code-review — the forgotten-auth story, cross-model plan check"
 added: 2026-11-24
 ---
 

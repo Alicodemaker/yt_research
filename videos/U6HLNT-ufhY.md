@@ -2,7 +2,7 @@
 title: "Claude Code Can Wipe Your Drive (6 Levels of Agent Safety)"
 link: https://www.youtube.com/watch?v=U6HLNT-ufhY
 status: Filed
-note: "Filed: toggle 1 bullet + toggle 16 row \"Skip permissions?\", AI Plugins and AI Skills lines for DCG; Windows-sandbox claim left out (not checked)."
+note: "Filed: toggle 1 bullet + toggle 16 row \"Skip permissions?\", AI Plugins and AI Skills lines for DCG; Windows-sandbox claim left out (not checked); Guide: 01-setup-environment"
 added: 2026-12-04
 ---
 

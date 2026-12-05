@@ -2,7 +2,7 @@
 title: "The Formula Behind Truly Captivating UI Sections"
 link: https://www.youtube.com/watch?v=tNMAFjzapOk
 status: Filed
-note: "Toggle 5 page anatomy: 5-second test, motion that shows the product + Learn more"
+note: "Toggle 5 page anatomy: 5-second test, motion that shows the product + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

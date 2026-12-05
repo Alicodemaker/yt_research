@@ -2,7 +2,7 @@
 title: "Everything You Know About Skills IS OUTDATED"
 link: https://www.youtube.com/watch?v=e7TY56-yIvM
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — skill-writing rules"
 added: 2026-11-24
 ---
 

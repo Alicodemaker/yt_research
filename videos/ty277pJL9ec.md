@@ -2,7 +2,7 @@
 title: "Google Just Fixed AI Slop - At Least For Web Devs"
 link: https://www.youtube.com/watch?v=ty277pJL9ec
 status: Filed
-note: "Filed: toggle 5 (modern-web-guidance bullet, merged with the Top 10 repos video's points), Learn more, AI Skills line."
+note: "Filed: toggle 5 (modern-web-guidance bullet, merged with the Top 10 repos video's points), Learn more, AI Skills line; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

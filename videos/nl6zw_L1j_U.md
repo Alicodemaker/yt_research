@@ -2,7 +2,7 @@
 title: "Copying other website's Design.MD File. Is it stealing?"
 link: https://www.youtube.com/watch?v=nl6zw_L1j_U
 status: Filed
-note: "2026-11-29: T5 step 1, a borrowed DESIGN.md is a starting point only; make it yours."
+note: "2026-11-29: T5 step 1, a borrowed DESIGN.md is a starting point only; make it yours; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

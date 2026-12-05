@@ -2,7 +2,7 @@
 title: "39 Essential Claude Code Tricks in Just 17 Minutes"
 link: https://www.youtube.com/watch?v=hdFfDdPXRVk
 status: Filed
-note: "Filed: toggle 2 (3 bullets), toggle 1 (session history), toggle 7 (ownership line), toggle 8 (2 bullets); rest already in guide; many claims not checked."
+note: "Filed: toggle 2 (3 bullets), toggle 1 (session history), toggle 7 (ownership line), toggle 8 (2 bullets); rest already in guide; many claims not checked; Guide: 01-setup-environment, 02-project-memory-context, 07-building-with-agents, 08-testing-verification"
 added: 2026-12-04
 ---
 

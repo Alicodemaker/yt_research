@@ -2,7 +2,7 @@
 title: "I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)"
 link: https://www.youtube.com/watch?v=T8IReVFl-lM
 status: Filed
-note: "T13 checkable milestones; T8 mobile claim"
+note: "T13 checkable milestones; T8 mobile claim; Guide: 08-testing-verification, 13-client-website-playbook"
 added: 2026-12-04
 ---
 

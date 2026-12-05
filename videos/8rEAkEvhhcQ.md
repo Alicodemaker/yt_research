@@ -2,7 +2,7 @@
 title: "The 4-Step Agentic Engineering Workflow I Use to Ship Real Apps"
 link: https://www.youtube.com/watch?v=8rEAkEvhhcQ
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents, 09-code-review — Ras Mic — must watch"
 added: 2026-11-24
 ---
 

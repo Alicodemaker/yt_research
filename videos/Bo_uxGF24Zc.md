@@ -2,7 +2,7 @@
 title: "New app? How I prove it’s going to be a hit before I build it (short)"
 link: https://www.youtube.com/watch?v=Bo_uxGF24Zc
 status: Filed
-note: ""
+note: "Guide: 03-idea-validation — short"
 added: 2026-11-24
 ---
 

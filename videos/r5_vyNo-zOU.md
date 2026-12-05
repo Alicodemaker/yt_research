@@ -2,7 +2,7 @@
 title: "How I build complete client websites in minutes with AI (ready for launch)"
 link: https://www.youtube.com/watch?v=r5_vyNo-zOU
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — location-page CMS pattern"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "I Moved My Entire Design System from Figma to Claude (Here's How)"
 link: https://www.youtube.com/watch?v=rYbqXNSIYcM
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — Omar, coded component library"
 added: 2026-11-24
 ---
 

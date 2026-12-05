@@ -2,7 +2,7 @@
 title: "The Weird Way Tech Steals From The Real World"
 link: https://www.youtube.com/watch?v=gdP8OBDBnLM
 status: Filed
-note: "T5 decision points, IKEA effect"
+note: "T5 decision points, IKEA effect; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

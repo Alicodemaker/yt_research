@@ -2,7 +2,7 @@
 title: "Designing With AI Agents: The New Design-to-Code Workflow"
 link: https://www.youtube.com/watch?v=-7eDA1WQ7p8
 status: Filed
-note: "T5 borrow then rebrand; T8 break the UI"
+note: "T5 borrow then rebrand; T8 break the UI; Guide: 05-design-ui, 08-testing-verification"
 added: 2026-12-01
 ---
 

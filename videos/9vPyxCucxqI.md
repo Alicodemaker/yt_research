@@ -2,7 +2,7 @@
 title: "How I Build Apps So Fast (UPDATED AI coding workflow)"
 link: https://www.youtube.com/watch?v=9vPyxCucxqI
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment, 08-testing-verification — Raroque's full setup"
 added: 2026-11-24
 ---
 

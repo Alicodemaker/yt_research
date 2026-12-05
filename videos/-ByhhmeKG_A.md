@@ -2,7 +2,7 @@
 title: "How I Use Claude Code to QA Every Pull Request"
 link: https://www.youtube.com/watch?v=-ByhhmeKG_A
 status: Filed
-note: ""
+note: "Guide: 15-advanced-automation — automated QA agent"
 added: 2026-11-24
 ---
 

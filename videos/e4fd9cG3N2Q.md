@@ -2,7 +2,7 @@
 title: "Useful AI Skills That'll Clean Your Slop"
 link: https://www.youtube.com/watch?v=e4fd9cG3N2Q
 status: Filed
-note: "Toggle 8: strict lint config gate, create-verification skill, run cleanup skills in a separate conversation; Learn more"
+note: "Toggle 8: strict lint config gate, create-verification skill, run cleanup skills in a separate conversation; Learn more; Guide: 08-testing-verification"
 added: 2026-12-05
 ---
 

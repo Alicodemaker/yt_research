@@ -2,7 +2,7 @@
 title: "I Tested 27 Claude Code Runs: Does Graphify Actually Save Tokens?"
 link: https://www.youtube.com/watch?v=R8r5Or0Xajg
 status: Filed
-note: "Filed: toggle 14 (skip code-graph tools), toggle 16 row, AI tools and AI Skills lines for Graphify; figures are the creator's one-repo test, not checked."
+note: "Filed: toggle 14 (skip code-graph tools), toggle 16 row, AI tools and AI Skills lines for Graphify; figures are the creator's one-repo test, not checked; Guide: 14-models-cost"
 added: 2026-12-04
 ---
 

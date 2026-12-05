@@ -2,7 +2,7 @@
 title: "My Agentic Engineering Workflow (step by step workflow)"
 link: https://www.youtube.com/watch?v=WIDIV8oDDC8
 status: Filed
-note: ""
+note: "Guide: 09-code-review — greploop live, splitting big PRs"
 added: 2026-11-24
 ---
 

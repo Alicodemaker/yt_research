@@ -2,7 +2,7 @@
 title: "Anthropic Engineers Just 10x'd Everyone's Claude Code"
 link: https://www.youtube.com/watch?v=oz2CwrPV2Rg
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment — /doctor and pruning"
 added: 2026-11-24
 ---
 

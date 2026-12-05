@@ -2,7 +2,7 @@
 title: "Which AI Subscription is worth the cost? (Codex vs Claude Code vs Cursor)"
 link: https://www.youtube.com/watch?v=63p9hdRRXkM
 status: Filed
-note: ""
+note: "Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

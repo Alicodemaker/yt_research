@@ -2,7 +2,7 @@
 title: "How To Use GitHub Repositories For Beginners"
 link: https://www.youtube.com/watch?v=0IkPdwGrpCc
 status: Filed
-note: "Re-read in full 2026-12-04. Toggle 10: *.log added to the .gitignore list (logs can contain keys) + Learn more. Rest already in T1/T9/T10."
+note: "Re-read in full 2026-12-04. Toggle 10: *.log added to the .gitignore list (logs can contain keys) + Learn more. Rest already in T1/T9/T10; Guide: 10-ship-deploy"
 added: 2026-12-04
 ---
 

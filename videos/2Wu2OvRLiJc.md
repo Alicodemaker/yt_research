@@ -2,7 +2,7 @@
 title: "This loop + skill fixes AI slop"
 link: https://www.youtube.com/watch?v=2Wu2OvRLiJc
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — source-code folder trick"
 added: 2026-11-24
 ---
 

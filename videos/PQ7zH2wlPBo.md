@@ -2,7 +2,7 @@
 title: "Local Business Website Marketing (Copy This To Blow Up Online)"
 link: https://www.youtube.com/watch?v=PQ7zH2wlPBo
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — quote form + follow-up, Google Business Profile, reviews by text, homepage FAQ"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Claude Code Cuts Token Usage by 94% | Here's Why"
 link: https://www.youtube.com/watch?v=UvVVATGIm7k
 status: Filed
-note: "Filed: Ponytail AI Skills line gets on-demand vs always-on use and the audit-then-plan flow; Learn more in toggle 7. 94% figure not added."
+note: "Filed: Ponytail AI Skills line gets on-demand vs always-on use and the audit-then-plan flow; Learn more in toggle 7. 94% figure not added; Guide: 07-building-with-agents"
 added: 2026-12-04
 ---
 

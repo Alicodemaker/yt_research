@@ -2,7 +2,7 @@
 title: "Can I Run An Entire Business using Grok Bot?"
 link: https://www.youtube.com/watch?v=x0m5Mw2uuwA
 status: Filed
-note: "T11 SEO scheduled agent"
+note: "T11 SEO scheduled agent; Guide: 11-launch-monitoring"
 added: 2026-12-04
 ---
 

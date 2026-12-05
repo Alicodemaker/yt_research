@@ -2,7 +2,7 @@
 title: "Can AI Finally Fix Design-to-Code Handoff? | Elyx.design in Practice"
 link: https://www.youtube.com/watch?v=CGvIXHglTfg
 status: Filed
-note: "T5 parent + variants, state combinations"
+note: "T5 parent + variants, state combinations; Guide: 05-design-ui"
 added: 2026-12-01
 ---
 

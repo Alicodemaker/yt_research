@@ -2,7 +2,7 @@
 title: "I Tested Claude Skills for Web Design"
 link: https://www.youtube.com/watch?v=jT5YdajTg6I
 status: Filed
-note: ""
+note: "Guide: 05-design-ui, 08-testing-verification — which design skills invent and which only audit"
 added: 2026-11-24
 ---
 

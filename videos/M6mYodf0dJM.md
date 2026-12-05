@@ -2,7 +2,7 @@
 title: "mattpocock/skills: A complete AI Coding workflow, end-to-end"
 link: https://www.youtube.com/watch?v=M6mYodf0dJM
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs — glossary, spec → tickets → build"
 added: 2026-11-24
 ---
 

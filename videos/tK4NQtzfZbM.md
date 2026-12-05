@@ -2,7 +2,7 @@
 title: "Vibe Coding Has A Security Problem (And How To Fix It)"
 link: https://www.youtube.com/watch?v=tK4NQtzfZbM
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack — RLS holes, public env vars, rate limits"
 added: 2026-11-24
 ---
 

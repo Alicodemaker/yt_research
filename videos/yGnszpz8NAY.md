@@ -2,7 +2,7 @@
 title: "How a Solo Founder Ships Her Entire Product and Catches AI Slop"
 link: https://www.youtube.com/watch?v=yGnszpz8NAY
 status: Filed
-note: "T5 component count, AI tell; T8 design QA pass"
+note: "T5 component count, AI tell; T8 design QA pass; Guide: 05-design-ui, 08-testing-verification"
 added: 2026-12-01
 ---
 

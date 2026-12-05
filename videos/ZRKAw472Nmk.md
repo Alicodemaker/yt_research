@@ -2,7 +2,7 @@
 title: "Claude Pros Don’t Pay for Max. They Do These 5 Things Instead."
 link: https://www.youtube.com/watch?v=ZRKAw472Nmk
 status: Filed
-note: "2026-11-29: T14 /compact after cache expiry, loops, subagent return format, /usage. Not added (unverified): subagent cache TTL variable."
+note: "2026-11-29: T14 /compact after cache expiry, loops, subagent return format, /usage. Not added (unverified): subagent cache TTL variable; Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

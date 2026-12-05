@@ -2,7 +2,7 @@
 title: "Building Beautiful Websites with Claude Code Is Too Easy"
 link: https://www.youtube.com/watch?v=86HM0RUWhCk
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — frontend-design skill, brand folder"
 added: 2026-11-24
 ---
 

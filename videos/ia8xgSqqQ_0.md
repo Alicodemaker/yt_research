@@ -2,7 +2,7 @@
 title: "Claude Skills for Designers (Ban AI Slop Forever)"
 link: https://www.youtube.com/watch?v=ia8xgSqqQ_0
 status: Filed
-note: "2026-11-29: T5 design-skills list (Taste, Impeccable, Mobbin, pick-ui-library, transitions.dev)."
+note: "2026-11-29: T5 design-skills list (Taste, Impeccable, Mobbin, pick-ui-library, transitions.dev); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

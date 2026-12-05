@@ -2,7 +2,7 @@
 title: "4 Open Source Tools That Feel Illegal To Be Free"
 link: https://www.youtube.com/watch?v=ZeXz1CHnCFg
 status: Filed
-note: "AI Skills: Ponytail. AI Harness: Ghostex (skip multi-account switching). Toggle 15: Social SDK (watch). Toggle 5 resources: interior.dev + Learn more"
+note: "AI Skills: Ponytail. AI Harness: Ghostex (skip multi-account switching). Toggle 15: Social SDK (watch). Toggle 5 resources: interior.dev + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

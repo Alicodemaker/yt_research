@@ -2,7 +2,7 @@
 title: "You’re Using AI for UI Completely Wrong"
 link: https://www.youtube.com/watch?v=7Nkx_Yh8FEY
 status: Filed
-note: "Toggle 5: library-first UI with shadcn (named section library line) + Learn more"
+note: "Toggle 5: library-first UI with shadcn (named section library line) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

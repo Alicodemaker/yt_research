@@ -2,7 +2,7 @@
 title: "Claude Fable 5 Web Design One-Shots (The Good & The Slop)"
 link: https://www.youtube.com/watch?v=-NgS2vzOeUQ
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — visual AI tells"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Multitasking With Agents: My 2026 Workflow"
 link: https://www.youtube.com/watch?v=eFf2NszosQo
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs — 90% spec, 10% review"
 added: 2026-11-24
 ---
 

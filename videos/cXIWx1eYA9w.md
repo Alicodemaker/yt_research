@@ -2,7 +2,7 @@
 title: "How To Build An App In 2026 (Complete Guide)"
 link: https://www.youtube.com/watch?v=cXIWx1eYA9w
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring — week-1 retention, getting first users"
 added: 2026-11-24
 ---
 

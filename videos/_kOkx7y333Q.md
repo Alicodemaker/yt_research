@@ -2,7 +2,7 @@
 title: "Orca Dev: The Workspace for All Your Coding Agents (It's VERY Powerful)"
 link: https://www.youtube.com/watch?v=_kOkx7y333Q
 status: Filed
-note: "Toggle 1: agent-workspace bullet (grant only needed permissions, no share-this-computer links) + Learn more"
+note: "Toggle 1: agent-workspace bullet (grant only needed permissions, no share-this-computer links) + Learn more; Guide: 01-setup-environment"
 added: 2026-11-29
 ---
 

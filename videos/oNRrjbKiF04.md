@@ -2,7 +2,7 @@
 title: "I Built An App (But Users KEEP dropping off)"
 link: https://www.youtube.com/watch?v=oNRrjbKiF04
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring"
 added: 2026-11-24
 ---
 

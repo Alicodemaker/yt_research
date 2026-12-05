@@ -2,7 +2,7 @@
 title: "Design trends that kill sales"
 link: https://www.youtube.com/watch?v=lpqTva43Bxo
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — hero visual must match the headline"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "How hard is it to REALLY make a no-code 3D animated website?"
 link: https://www.youtube.com/watch?v=A_Ozpb0XDuw
 status: Filed
-note: "Toggle 5 wow-factor block: 3D objects from an SVG in Spline or Blender, same rules as shaders + Learn more"
+note: "Toggle 5 wow-factor block: 3D objects from an SVG in Spline or Blender, same rules as shaders + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

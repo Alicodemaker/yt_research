@@ -2,7 +2,7 @@
 title: "Security Audit Skill - Cloudflare's Agent Auditor (Full Tutorial)"
 link: https://www.youtube.com/watch?v=gcP6NnH2pPE
 status: Filed
-note: "Filed: toggle 8 bullet + AI Skills line security-audit; Cloudflare stats and the Windows issues not checked."
+note: "Filed: toggle 8 bullet + AI Skills line security-audit; Cloudflare stats and the Windows issues not checked; Guide: 08-testing-verification"
 added: 2026-12-04
 ---
 

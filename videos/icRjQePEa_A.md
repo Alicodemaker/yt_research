@@ -2,7 +2,7 @@
 title: "Behind The Scenes Of Linear's INSANE Design (w. Linear Team)"
 link: https://www.youtube.com/watch?v=icRjQePEa_A
 status: Filed
-note: "Toggle 5 craft checklist: menus/pickers, tooltips, defaults and input sizes + Learn more"
+note: "Toggle 5 craft checklist: menus/pickers, tooltips, defaults and input sizes + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

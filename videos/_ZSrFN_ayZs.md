@@ -2,7 +2,7 @@
 title: "This Claude Skill Changed UI Design Forever! (i wish someone showed me this before)"
 link: https://www.youtube.com/watch?v=_ZSrFN_ayZs
 status: Filed
-note: "2026-11-29: source of the 2026-11-20 design-skills row; stacking order added to the T5 design-skills list."
+note: "2026-11-29: source of the 2026-11-20 design-skills row; stacking order added to the T5 design-skills list; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

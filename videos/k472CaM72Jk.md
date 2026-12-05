@@ -2,7 +2,7 @@
 title: "Making Vibe Designed Layouts Better"
 link: https://www.youtube.com/watch?v=k472CaM72Jk
 status: Filed
-note: "2026-11-29: T5 Learn more (hand-built composition + AI; A/B test the fancy hero)."
+note: "2026-11-29: T5 Learn more (hand-built composition + AI; A/B test the fancy hero); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

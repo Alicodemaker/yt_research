@@ -2,7 +2,7 @@
 title: "Brutally Honest Advice About App Design in 18 Minutes"
 link: https://www.youtube.com/watch?v=x68ZPO8lJ4E
 status: Filed
-note: "Filed: toggle 5 (one unique thing, familiar patterns, core before polish) and toggle 8 (watch five real people, one metric first) + Learn more in toggle 5. Study numbers not added."
+note: "Filed: toggle 5 (one unique thing, familiar patterns, core before polish) and toggle 8 (watch five real people, one metric first) + Learn more in toggle 5. Study numbers not added; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

@@ -2,7 +2,7 @@
 title: "Goodbye Elementor. I’m moving on."
 link: https://www.youtube.com/watch?v=Jsk95W0f3eU
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — HTML prototypes with client comments, clients edit content only"
 added: 2026-11-24
 ---
 

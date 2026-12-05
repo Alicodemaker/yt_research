@@ -2,7 +2,7 @@
 title: "FIXING Opus 5: PROOF that Prompt Engineering IS NOT DEAD"
 link: https://www.youtube.com/watch?v=S_QdQ1G4GlU
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — rules that cut verbosity"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "I Vibe Coded a Beautiful AI Orb With Claude Code and Shipped It to Production"
 link: https://www.youtube.com/watch?v=vT8lwtlcE8k
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — artifact → codebase"
 added: 2026-11-24
 ---
 

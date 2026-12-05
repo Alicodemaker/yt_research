@@ -2,7 +2,7 @@
 title: "The stupid simple way to learn UI/UX design in exactly 10 minutes"
 link: https://www.youtube.com/watch?v=9WVt1CelBfg
 status: Filed
-note: "Toggle 5: spacing groups (checklist), hero copy and image (page anatomy) + Learn more"
+note: "Toggle 5: spacing groups (checklist), hero copy and image (page anatomy) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

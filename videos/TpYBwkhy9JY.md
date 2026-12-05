@@ -2,7 +2,7 @@
 title: "You're Using AI Skills Wrong (I Was Too)"
 link: https://www.youtube.com/watch?v=TpYBwkhy9JY
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — skills fix bad habits"
 added: 2026-11-24
 ---
 

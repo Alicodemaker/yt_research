@@ -2,7 +2,7 @@
 title: "WebGL effects with no code 🤩"
 link: https://www.youtube.com/watch?v=e45q6FbAbDw
 status: Filed
-note: "2026-11-29: toggle 5, shaders and WebGL block (Unicorn Studio, static fallback)."
+note: "2026-11-29: toggle 5, shaders and WebGL block (Unicorn Studio, static fallback); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "The Psychology Behind Beautiful Web Design"
 link: https://www.youtube.com/watch?v=HAoSwjz9F7g
 status: Filed
-note: "T5 hero photo"
+note: "T5 hero photo; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

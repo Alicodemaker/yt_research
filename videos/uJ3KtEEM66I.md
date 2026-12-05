@@ -2,7 +2,7 @@
 title: "How to NOT design AI SLOP"
 link: https://www.youtube.com/watch?v=uJ3KtEEM66I
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — spotting slop, typography"
 added: 2026-11-24
 ---
 

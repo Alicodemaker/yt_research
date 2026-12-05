@@ -2,7 +2,7 @@
 title: "Easily Add Shaders to WordPress In Minutes (Claude Code)"
 link: https://www.youtube.com/watch?v=zLUwrhWNOIg
 status: Filed
-note: "2026-11-29: toggle 5, shaders and WebGL block (wider scope: technique, not WordPress)."
+note: "2026-11-29: toggle 5, shaders and WebGL block (wider scope: technique, not WordPress); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

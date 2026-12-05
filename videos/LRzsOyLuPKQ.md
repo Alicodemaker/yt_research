@@ -2,7 +2,7 @@
 title: "Give your AI agent a memory with 2 Markdown files (short)"
 link: https://www.youtube.com/watch?v=LRzsOyLuPKQ
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context"
 added: 2026-11-24
 ---
 

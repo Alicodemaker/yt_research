@@ -2,7 +2,7 @@
 title: "The Secret Behind Apps People Trust Instantly"
 link: https://www.youtube.com/watch?v=O42ZeNeon1A
 status: Filed
-note: "Filed: toggle 5 bullet \"Remove three doubts\"; client numbers left out (unverified)."
+note: "Filed: toggle 5 bullet \"Remove three doubts\"; client numbers left out (unverified); Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

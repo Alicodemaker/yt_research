@@ -2,7 +2,7 @@
 title: "I ship more than you"
 link: https://www.youtube.com/watch?v=Ju81iK_5OD8
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — loops done right"
 added: 2026-11-24
 ---
 

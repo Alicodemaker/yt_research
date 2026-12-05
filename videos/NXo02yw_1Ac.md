@@ -2,7 +2,7 @@
 title: "The Claude Design Workflow Nobody Is Showing Yet"
 link: https://www.youtube.com/watch?v=NXo02yw_1Ac
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — design system from an existing site, handoff to Claude Code"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "9 Insane Claude Mods I Already Can't live Without"
 link: https://www.youtube.com/watch?v=bTqizdva04g
 status: Filed
-note: "Filed: toggle 1 Mods bullet (what mods are, display-only vs model-calling, never install a zip unread) + Learn more."
+note: "Filed: toggle 1 Mods bullet (what mods are, display-only vs model-calling, never install a zip unread) + Learn more; Guide: 01-setup-environment"
 added: 2026-12-04
 ---
 

@@ -2,7 +2,7 @@
 title: "How I designed my new app with Claude & Paper"
 link: https://www.youtube.com/watch?v=pGhRBJZRMvk
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — locked-UI page, updating every mockup"
 added: 2026-11-24
 ---
 

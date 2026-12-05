@@ -2,7 +2,7 @@
 title: "If you're building with AI, watch this (System Design Overview)"
 link: https://www.youtube.com/watch?v=4jy0T98dYoI
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack — Ras Mic — must watch"
 added: 2026-11-24
 ---
 

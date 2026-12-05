@@ -2,7 +2,7 @@
 title: "Claude Code Clearly Explained (and how to use it)"
 link: https://www.youtube.com/watch?v=zxMjOqM7DFs
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs — features + the interview prompt"
 added: 2026-11-24
 ---
 

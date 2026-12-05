@@ -2,7 +2,7 @@
 title: "Master the 3 Types of CRAZY Mobile UI Swipe Interactions"
 link: https://www.youtube.com/watch?v=14h1VnkQvIc
 status: Filed
-note: "Toggle 5 App screens mobile: every swipe has a button, slide-to-confirm for irreversible actions + Learn more"
+note: "Toggle 5 App screens mobile: every swipe has a button, slide-to-confirm for irreversible actions + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

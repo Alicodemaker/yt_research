@@ -24,10 +24,5 @@
   ```javascript
   Answer in three parts: 1. Confirmed behavior, with file and function references. 2. Assumptions you could not verify. 3. The smallest commands or tests that would resolve those assumptions.
   ```
-- ▸ 🎥 Learn more from these videos
-  - [The 4-Step Agentic Engineering Workflow I Use to Ship Real Apps](https://www.youtube.com/watch?v=8rEAkEvhhcQ) — greploop
-  - [How My App Is Doing (Kind of Stuck)](https://www.youtube.com/watch?v=kLEM58wpbmo) — Raroque's Greptile setup
-  - [I've changed how I build software](https://www.youtube.com/watch?v=jKSsUUHIDqg) — the forgotten-auth story, cross-model plan check
-  - [My Agentic Engineering Workflow (step by step workflow)](https://www.youtube.com/watch?v=WIDIV8oDDC8) — greploop live, splitting big PRs
+- ▸ 📖 Learn more (docs and articles)
   - [Subagents (docs)](https://code.claude.com/docs/en/sub-agents) — the fresh pr-review subagent
-  - [Watch My AI Software Factory Ship Your Ideas LIVE](https://www.youtube.com/watch?v=IsWEWB-Ownk) — Cole Medin: review split by angle

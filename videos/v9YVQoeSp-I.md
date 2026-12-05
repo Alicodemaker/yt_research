@@ -2,7 +2,7 @@
 title: "5 Claude Myths Even “Pros” Fall For"
 link: https://www.youtube.com/watch?v=v9YVQoeSp-I
 status: Filed
-note: ""
+note: "Guide: 14-models-cost — Sonnet vs Haiku, plugins, plan mode"
 added: 2026-11-24
 ---
 

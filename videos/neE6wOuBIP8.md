@@ -2,7 +2,7 @@
 title: "The secret behind weirdly perfect UI designs"
 link: https://www.youtube.com/watch?v=neE6wOuBIP8
 status: Filed
-note: "Toggle 5 checklist: edges, telling dense content apart, emphasis by contrast, no cards in cards + Learn more"
+note: "Toggle 5 checklist: edges, telling dense content apart, emphasis by contrast, no cards in cards + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

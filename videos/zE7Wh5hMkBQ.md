@@ -2,7 +2,7 @@
 title: "Stop reading your agent's plans. Make it show you instead (short)"
 link: https://www.youtube.com/watch?v=zE7Wh5hMkBQ
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — HTML mockup trick, short"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Every Claude Code Concept Explained for Normal People"
 link: https://www.youtube.com/watch?v=ZlDnsf_DOzg
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment — best single reference for commands and settings"
 added: 2026-11-24
 ---
 

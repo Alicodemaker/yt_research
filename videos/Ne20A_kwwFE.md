@@ -2,7 +2,7 @@
 title: "Relume MCP Gives Claude Super Powers (with 1000+ Components)"
 link: https://www.youtube.com/watch?v=Ne20A_kwwFE
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — named section library"
 added: 2026-11-24
 ---
 

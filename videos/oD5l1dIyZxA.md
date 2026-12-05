@@ -2,7 +2,7 @@
 title: "Shadcn Just Fixed Markdown"
 link: https://www.youtube.com/watch?v=oD5l1dIyZxA
 status: Filed
-note: "Toggle 5 resource list: shadcn Typeset for rendered Markdown + Learn more"
+note: "Toggle 5 resource list: shadcn Typeset for rendered Markdown + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

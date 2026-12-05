@@ -2,7 +2,7 @@
 title: "Agentic Engineering Operating Level: WHERE to FOCUS your AGENTS?"
 link: https://www.youtube.com/watch?v=rPWCYB62wvI
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack, 15-advanced-automation — which layers you must understand"
 added: 2026-11-24
 ---
 

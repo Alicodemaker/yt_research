@@ -2,7 +2,7 @@
 title: "Stop Burning Tokens - Use Shadcn Blocks Instead"
 link: https://www.youtube.com/watch?v=BU1UYqAZW4Y
 status: Filed
-note: "Toggle 5: shadcn preset → blocks → restyle with one init (named section library line) + Learn more. Sponsored by shadcn blocks"
+note: "Toggle 5: shadcn preset → blocks → restyle with one init (named section library line) + Learn more. Sponsored by shadcn blocks; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

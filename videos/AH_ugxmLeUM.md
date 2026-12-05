@@ -2,7 +2,7 @@
 title: "7 UI/UX mistakes that SCREAM you’re a beginner"
 link: https://www.youtube.com/watch?v=AH_ugxmLeUM
 status: Filed
-note: "Toggle 5 checklist: every choice screen has a way out; charts line; its mixed-icon-styles advice not taken (one icon set stays) + Learn more"
+note: "Toggle 5 checklist: every choice screen has a way out; charts line; its mixed-icon-styles advice not taken (one icon set stays) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

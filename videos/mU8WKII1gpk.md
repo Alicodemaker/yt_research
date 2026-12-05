@@ -2,7 +2,7 @@
 title: "How to Actually Code with AI (ft. Matt Pocock)"
 link: https://www.youtube.com/watch?v=mU8WKII1gpk
 status: Filed
-note: "2026-11-29: T9 merge danger, T8 deterministic checks + interface tests, T14/T16 effort."
+note: "2026-11-29: T9 merge danger, T8 deterministic checks + interface tests, T14/T16 effort; Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

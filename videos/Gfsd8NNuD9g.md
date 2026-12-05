@@ -2,7 +2,7 @@
 title: "Everything you need to know about Mobile App UI’s in 8 minutes (beginner friendly)"
 link: https://www.youtube.com/watch?v=Gfsd8NNuD9g
 status: Filed
-note: "Toggle 5 App screens: mobile line (bottom bar, 44 px, one direction per section, bottom sheets, empty states) + Learn more"
+note: "Toggle 5 App screens: mobile line (bottom bar, 44 px, one direction per section, bottom sheets, empty states) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

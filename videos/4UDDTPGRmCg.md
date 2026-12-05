@@ -2,7 +2,7 @@
 title: "T3 Code After a Month: My Honest Review"
 link: https://www.youtube.com/watch?v=4UDDTPGRmCg
 status: Filed
-note: "Toggle 1: agent-workspace bullet (worth it with several plans; one plan = desktop app) + Learn more"
+note: "Toggle 1: agent-workspace bullet (worth it with several plans; one plan = desktop app) + Learn more; Guide: 01-setup-environment"
 added: 2026-11-29
 ---
 

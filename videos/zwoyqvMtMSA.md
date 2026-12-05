@@ -2,7 +2,7 @@
 title: "My Actual AI Stack Right Now"
 link: https://www.youtube.com/watch?v=zwoyqvMtMSA
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — agency owner: Framer + MCP, client ops"
 added: 2026-11-24
 ---
 

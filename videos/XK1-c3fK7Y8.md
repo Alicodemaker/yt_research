@@ -2,7 +2,7 @@
 title: "These 5 Open Source Tools Shouldn't Be Free"
 link: https://www.youtube.com/watch?v=XK1-c3fK7Y8
 status: Filed
-note: "Toggle 5: state in the URL (nuqs) in App screens; resources: Font Trio (next to Fontjoy), TypeUI. Toggle 6: Better-T-Stack. Learn more"
+note: "Toggle 5: state in the URL (nuqs) in App screens; resources: Font Trio (next to Fontjoy), TypeUI. Toggle 6: Better-T-Stack. Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

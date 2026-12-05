@@ -2,7 +2,7 @@
 title: "Agentic Prompt Engineering with Claude Code (For you, your team, and your AGENTS)"
 link: https://www.youtube.com/watch?v=luqKnexhpFs
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — reusable prompt format"
 added: 2026-11-24
 ---
 

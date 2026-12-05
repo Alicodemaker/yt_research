@@ -2,7 +2,7 @@
 title: "My Agentic Development Stack (important)"
 link: https://www.youtube.com/watch?v=T1dQhQAm8Tc
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack — Ras Mic's full stack"
 added: 2026-11-24
 ---
 

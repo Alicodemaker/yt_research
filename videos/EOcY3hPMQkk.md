@@ -2,7 +2,7 @@
 title: "The 7 Color Mistakes that RUIN your UI Designs"
 link: https://www.youtube.com/watch?v=EOcY3hPMQkk
 status: Filed
-note: "Toggle 5 App screens colour: neutral icons, adapting brand colours, red for destructive, element states + Learn more"
+note: "Toggle 5 App screens colour: neutral icons, adapting brand colours, red for destructive, element states + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

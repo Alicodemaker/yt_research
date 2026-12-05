@@ -2,7 +2,7 @@
 title: "Claude Code Made Me Less Productive and I Didn't Even Know It"
 link: https://www.youtube.com/watch?v=W03_VhsqWDI
 status: Filed
-note: "Filed 2026-12-04: toggle 3 Pitfalls + Learn more."
+note: "Filed 2026-12-04: toggle 3 Pitfalls + Learn more; Guide: 03-idea-validation"
 added: 2026-12-04
 ---
 

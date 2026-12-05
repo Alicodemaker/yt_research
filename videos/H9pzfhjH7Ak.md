@@ -2,7 +2,7 @@
 title: "Top 10 GitHub Repos This Week | Nov 23 – Nov 29 | The Agent Skills That Stuck"
 link: https://www.youtube.com/watch?v=H9pzfhjH7Ak
 status: Filed
-note: "Filed: toggle 5 modern-web-guidance bullet (merged with the Google Just Fixed AI Slop video), AI Skills lines for modern-web-guidance and Stitch Skills; the other 8 repos not relevant."
+note: "Filed: toggle 5 modern-web-guidance bullet (merged with the Google Just Fixed AI Slop video), AI Skills lines for modern-web-guidance and Stitch Skills; the other 8 repos not relevant; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

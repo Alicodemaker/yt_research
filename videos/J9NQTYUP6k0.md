@@ -2,7 +2,7 @@
 title: "How the Top 1% Use Claude Code Differently"
 link: https://www.youtube.com/watch?v=J9NQTYUP6k0
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — /goal wording, short briefs"
 added: 2026-11-24
 ---
 

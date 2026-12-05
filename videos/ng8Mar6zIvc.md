@@ -2,7 +2,7 @@
 title: "5 Open Source Tools That Feel Illegal To Be Free"
 link: https://www.youtube.com/watch?v=ng8Mar6zIvc
 status: Filed
-note: "Toggle 5 resources: icons0 (search within your one icon set) + Learn more. DitherKit, AI Stack, scraper, Evil Buttons not added"
+note: "Toggle 5 resources: icons0 (search within your one icon set) + Learn more. DitherKit, AI Stack, scraper, Evil Buttons not added; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

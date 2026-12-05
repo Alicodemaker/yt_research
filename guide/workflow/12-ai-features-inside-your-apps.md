@@ -15,10 +15,4 @@
 - **When the AI can't help:** say what it can't do and why, what it can do instead, and where to go (links or chips). Run your 50 hardest prompts before and after launch.
 - **Starter prompts from real data:** write them from your 20 most common real questions (search logs, support tickets) in the asker's own words. Show sources with a last-updated date, a skip button for animated answers, and a handoff to a person that carries the context.
 - **Measure quality:** define what "good" means, collect examples, and for subjective quality use an AI judge you've checked against about 100 of your own good/bad labels.
-- ▸ 🎥 Learn more from these videos
-  - [So... Shipping AI Apps Is Hard](https://www.youtube.com/watch?v=IM43l7jQsyQ) — Raroque — cost and abuse checklist
-  - [How I'm Rebuilding My App for the AI Era](https://www.youtube.com/watch?v=Et45hFGwSqQ) — API + MCP so agents can use your app
-  - [How to Actually Build & Sell Software with AI as a Non-Techie](https://www.youtube.com/watch?v=l8ywUsEJ2XQ) — evals and AI judges
-  - [The 7 UI Components to Design Like Unicorn AI Startups](https://www.youtube.com/watch?v=If7iCPDy2vk) — prompt box, history, memory, inline edits, visible steps
-  - [I tried America.gov's new AI (4 lessons + ideas for designers)](https://www.youtube.com/watch?v=ndDhl1gszi8) — out-of-scope answers, starter prompts
 Article on this page: *How to safely add paid AI features to a desktop app* (Flavio Copes) — the three layers of limits.

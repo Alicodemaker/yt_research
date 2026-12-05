@@ -2,7 +2,7 @@
 title: "A Practical Guide To Website Page Layouts (3/3)"
 link: https://www.youtube.com/watch?v=vLOhb8cifI8
 status: Filed
-note: "2026-11-29: T5 Page anatomy (section headings, layouts by item count, walls of text, CTA on every page)."
+note: "2026-11-29: T5 Page anatomy (section headings, layouts by item count, walls of text, CTA on every page); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

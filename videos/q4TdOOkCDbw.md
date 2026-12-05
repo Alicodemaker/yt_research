@@ -2,7 +2,7 @@
 title: "These 12 Mistakes Make Your App Feel CHEAP"
 link: https://www.youtube.com/watch?v=q4TdOOkCDbw
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — quick polish checklist"
 added: 2026-11-24
 ---
 

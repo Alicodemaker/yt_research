@@ -2,7 +2,7 @@
 title: "I Replaced WooCommerce with Claude (Full Store + Admin Backend)"
 link: https://www.youtube.com/watch?v=o27nDC4P-EQ
 status: Filed
-note: "T6 embedded Stripe checkout; T13 shop admin"
+note: "T6 embedded Stripe checkout; T13 shop admin; Guide: 06-architecture-your-default-stack, 13-client-website-playbook"
 added: 2026-11-30
 ---
 

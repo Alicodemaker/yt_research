@@ -2,7 +2,7 @@
 title: "I don't use my macbook anymore"
 link: https://www.youtube.com/watch?v=a1Vfvx9RIqE
 status: Filed
-note: ""
+note: "Guide: 10-ship-deploy, 15-advanced-automation — worktree per feature, auto-deploy"
 added: 2026-11-24
 ---
 

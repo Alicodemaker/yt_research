@@ -2,7 +2,7 @@
 title: "STOP Wasting Claude Usage: Master Harness Engineering in 14 Mins"
 link: https://www.youtube.com/watch?v=jz9mcLTkeUc
 status: Filed
-note: "Filed: toggle 2 (rare checklists as call-only skills, merged into the \"Two ways skills save tokens\" bullet) + Learn more. Everything else already in toggles 2, 7, 14, 15. RTK/Graphify and the ETH Zurich claim not added."
+note: "Filed: toggle 2 (rare checklists as call-only skills, merged into the \"Two ways skills save tokens\" bullet) + Learn more. Everything else already in toggles 2, 7, 14, 15. RTK/Graphify and the ETH Zurich claim not added; Guide: 02-project-memory-context"
 added: 2026-12-04
 ---
 

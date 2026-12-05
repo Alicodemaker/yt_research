@@ -2,7 +2,7 @@
 title: "New way to prompt Fable 5 to design amazing websites"
 link: https://www.youtube.com/watch?v=eiz7FwVSBNk
 status: Filed
-note: "2026-11-29: T5 step 6, what goes in the design folder Claude Code reads."
+note: "2026-11-29: T5 step 6, what goes in the design folder Claude Code reads; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

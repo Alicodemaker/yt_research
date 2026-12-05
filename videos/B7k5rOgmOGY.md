@@ -2,7 +2,7 @@
 title: "EVERYTHING you need to know to build a Dashboard UI in 8 minutes (beginner friendly)"
 link: https://www.youtube.com/watch?v=B7k5rOgmOGY
 status: Filed
-note: "Toggle 5 App screens: sidebar, popover vs modal vs page, tables, charts + Learn more"
+note: "Toggle 5 App screens: sidebar, popover vs modal vs page, tables, charts + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

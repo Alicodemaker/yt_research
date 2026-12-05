@@ -2,7 +2,7 @@
 title: "I stopped using plan mode."
 link: https://www.youtube.com/watch?v=krhkmockjCM
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context, 04-planning-specs, 13-client-website-playbook — plans as files, cycle folders"
 added: 2026-11-24
 ---
 

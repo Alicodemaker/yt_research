@@ -2,7 +2,7 @@
 title: "Everything About Above The Folds"
 link: https://www.youtube.com/watch?v=b8pS6p5GScw
 status: Filed
-note: "2026-11-29: T5 Page anatomy (hero three questions, 80-90% height, backgrounds, sub-page title bars, breadcrumbs)."
+note: "2026-11-29: T5 Page anatomy (hero three questions, 80-90% height, backgrounds, sub-page title bars, breadcrumbs); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

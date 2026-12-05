@@ -2,7 +2,7 @@
 title: "No One Talks Enough About Security for AI Coding. Here's How I Do It in My Workflows"
 link: https://www.youtube.com/watch?v=SGodxQHnVxc
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification — scripted security gate (sponsored; take the idea)"
 added: 2026-11-24
 ---
 

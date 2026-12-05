@@ -2,7 +2,7 @@
 title: "I spent a week gamifying apps. This is what I built"
 link: https://www.youtube.com/watch?v=jSxxAFxjxbU
 status: Filed
-note: "Toggle 5 conversion psychology: visible progress, rewards tied to real goals + Learn more"
+note: "Toggle 5 conversion psychology: visible progress, rewards tied to real goals + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "How to Actually Build & Sell Software with AI as a Non-Techie"
 link: https://www.youtube.com/watch?v=l8ywUsEJ2XQ
 status: Filed
-note: ""
+note: "Guide: 03-idea-validation, 06-architecture-your-default-stack, 12-ai-features-inside-your-apps — the risk ladder"
 added: 2026-11-24
 ---
 

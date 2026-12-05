@@ -2,7 +2,7 @@
 title: "This AI Coding Workflow Is a GAME CHANGER"
 link: https://www.youtube.com/watch?v=QbLKCTEN-yA
 status: Filed
-note: "Re-read in full 2026-12-04. Toggle 14: Notion through MCP is token-heavy (fetch once, save, search; tasks in docs/ROADMAP.md) + Learn more. Tool is private."
+note: "Re-read in full 2026-12-04. Toggle 14: Notion through MCP is token-heavy (fetch once, save, search; tasks in docs/ROADMAP.md) + Learn more. Tool is private; Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Stop Making Pretty UIs. Think Like a Product Designer"
 link: https://www.youtube.com/watch?v=ADaQuZS04Rc
 status: Filed
-note: "Toggle 5 App screens: flows, not screens (next step with Skip, every state) + Learn more"
+note: "Toggle 5 App screens: flows, not screens (next step with Skip, every state) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

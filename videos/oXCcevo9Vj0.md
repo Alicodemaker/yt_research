@@ -2,7 +2,7 @@
 title: "Claude Code Course For Product Designers"
 link: https://www.youtube.com/watch?v=oXCcevo9Vj0
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — preview pane, select + annotate"
 added: 2026-11-24
 ---
 

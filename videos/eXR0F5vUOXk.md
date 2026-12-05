@@ -2,7 +2,7 @@
 title: "Claude Design Pt2: Building a Carousel Post"
 link: https://www.youtube.com/watch?v=eXR0F5vUOXk
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — comment, edit, tweak and draw tools"
 added: 2026-11-24
 ---
 

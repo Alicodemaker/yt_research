@@ -2,7 +2,7 @@
 title: "I Told Claude to \"Make it better\" 100 Times (It Went Too Far)"
 link: https://www.youtube.com/watch?v=DByAR5Su1Yw
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — why loops without a finish line fail"
 added: 2026-11-24
 ---
 

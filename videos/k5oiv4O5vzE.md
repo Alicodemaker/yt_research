@@ -2,7 +2,7 @@
 title: "Boss + Worker Agents Cut My Claude Bill by 80%"
 link: https://www.youtube.com/watch?v=k5oiv4O5vzE
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — Omar"
 added: 2026-11-24
 ---
 

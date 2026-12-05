@@ -2,7 +2,7 @@
 title: "5 Open Source Tools That Feel Illegal To Be Free"
 link: https://www.youtube.com/watch?v=ZF3XcIyUsAM
 status: Filed
-note: "AI tools: Handy (dictation). Toggle 5 resources: Shoogle + Learn more. NativeWind, ShieldCN, Backlit charts not added (not our stack). Sponsored by shadcn space"
+note: "AI tools: Handy (dictation). Toggle 5 resources: Shoogle + Learn more. NativeWind, ShieldCN, Backlit charts not added (not our stack). Sponsored by shadcn space; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

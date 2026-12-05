@@ -2,7 +2,7 @@
 title: "Creator Of The Best Design Skill Just Unveiled His AI Design Workflow"
 link: https://www.youtube.com/watch?v=-bv2xKQzZio
 status: Filed
-note: "2026-11-29: T5 prompting (references, static first, separate judge, describe-back), T16 references row."
+note: "2026-11-29: T5 prompting (references, static first, separate judge, describe-back), T16 references row; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

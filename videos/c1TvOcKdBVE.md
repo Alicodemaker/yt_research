@@ -2,7 +2,7 @@
 title: "The 8 UI/UX Cheat Codes for INSTANTLY Better Designs"
 link: https://www.youtube.com/watch?v=c1TvOcKdBVE
 status: Filed
-note: "Toggle 5 checklist: letter-spacing on large headings, nested radii, 4/8 px grid + Learn more"
+note: "Toggle 5 checklist: letter-spacing on large headings, nested radii, 4/8 px grid + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

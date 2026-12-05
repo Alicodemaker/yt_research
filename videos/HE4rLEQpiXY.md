@@ -2,7 +2,7 @@
 title: "How to think like a GENIUS UI/UX designer"
 link: https://www.youtube.com/watch?v=HE4rLEQpiXY
 status: Filed
-note: "Toggle 5 checklist: messy real content, load more instead of infinite scroll + Learn more"
+note: "Toggle 5 checklist: messy real content, load more instead of infinite scroll + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "How I Design Apps 10x Better (Free Course)"
 link: https://www.youtube.com/watch?v=jSWuepkuFrU
 status: Filed
-note: ""
+note: "Guide: 03-idea-validation — concept video as validation"
 added: 2026-11-24
 ---
 

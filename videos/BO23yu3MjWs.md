@@ -2,7 +2,7 @@
 title: "Anthropic Just Rewrote the Claude Rulebook"
 link: https://www.youtube.com/watch?v=BO23yu3MjWs
 status: Filed
-note: "T1 hook exit code 2, deny what you can't undo"
+note: "T1 hook exit code 2, deny what you can't undo; Guide: 01-setup-environment"
 added: 2026-12-04
 ---
 

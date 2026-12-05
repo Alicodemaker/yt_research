@@ -2,7 +2,7 @@
 title: "Every AI tool you need to be using in August 2026"
 link: https://www.youtube.com/watch?v=u0_5qgc3k0Y
 status: Filed
-note: ""
+note: "Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

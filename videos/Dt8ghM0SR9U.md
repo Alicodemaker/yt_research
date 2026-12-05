@@ -2,7 +2,7 @@
 title: "How To Use GitHub Pull Requests For Beginners"
 link: https://www.youtube.com/watch?v=Dt8ghM0SR9U
 status: Filed
-note: "Toggle 10: pull main after merge, delete merged branches; toggle 8: PR screenshot as a standing rule; Learn more in both"
+note: "Toggle 10: pull main after merge, delete merged branches; toggle 8: PR screenshot as a standing rule; Learn more in both; Guide: 08-testing-verification, 10-ship-deploy"
 added: 2026-12-05
 ---
 

@@ -2,7 +2,7 @@
 title: "OpenSpec Will Change How You Vibe Code Forever"
 link: https://www.youtube.com/watch?v=nFq4POtqom4
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs"
 added: 2026-11-24
 ---
 

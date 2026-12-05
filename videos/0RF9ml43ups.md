@@ -2,7 +2,7 @@
 title: "Anthropic Engineer Explains: How to Stop Hitting Claude's Token Limit"
 link: https://www.youtube.com/watch?v=0RF9ml43ups
 status: Filed
-note: "2026-11-29: T14 subagent instead of /model, name the file. Not added (unverified): adding a tool mid-session breaks the cache."
+note: "2026-11-29: T14 subagent instead of /model, name the file. Not added (unverified): adding a tool mid-session breaks the cache; Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

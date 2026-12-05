@@ -2,7 +2,7 @@
 title: "I Replaced WordPress with this Stack for a Real Client Website"
 link: https://www.youtube.com/watch?v=Iz-TC0uP6Gc
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — Astro + CMS + Cloudflare, client questionnaire, FAQ from objections"
 added: 2026-11-24
 ---
 

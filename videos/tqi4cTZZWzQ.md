@@ -2,7 +2,7 @@
 title: "Your AI App Isn't Finished Until You Do This"
 link: https://www.youtube.com/watch?v=tqi4cTZZWzQ
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack, 10-ship-deploy — Leon's production defaults"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Claude Code + RTK : Saves 90% Tokens"
 link: https://www.youtube.com/watch?v=CncyYt9ozAQ
 status: Filed
-note: "Filed: toggle 14 token-saver sentence sharpened (RTK pays off only in terminal-output-heavy sessions; 76% in a git-heavy demo) + toggle 16 Caveman row + Learn more. RTK's own figures not checked."
+note: "Filed: toggle 14 token-saver sentence sharpened (RTK pays off only in terminal-output-heavy sessions; 76% in a git-heavy demo) + toggle 16 Caveman row + Learn more. RTK's own figures not checked; Guide: 14-models-cost"
 added: 2026-12-04
 ---
 

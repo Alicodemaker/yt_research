@@ -2,7 +2,7 @@
 title: "My app launch checklist and how I monitor the launch (short)"
 link: https://www.youtube.com/watch?v=wFx1qYD8OsI
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring — short"
 added: 2026-11-24
 ---
 

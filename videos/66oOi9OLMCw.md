@@ -2,7 +2,7 @@
 title: "Why the 60-30-10 Rule is RUINING Your UI Designs"
 link: https://www.youtube.com/watch?v=66oOi9OLMCw
 status: Filed
-note: "Toggle 5 App screens: product colour (60-30-10 only for marketing pages), dark mode, OKLCH chart colours + Learn more"
+note: "Toggle 5 App screens: product colour (60-30-10 only for marketing pages), dark mode, OKLCH chart colours + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

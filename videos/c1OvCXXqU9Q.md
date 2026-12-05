@@ -2,7 +2,7 @@
 title: "How I Build Websites in 2027 (70+ Sites, No WordPress)"
 link: https://www.youtube.com/watch?v=c1OvCXXqU9Q
 status: Filed
-note: "T13 client folders, WP migration; T10 live = main, www redirect; T16 row"
+note: "T13 client folders, WP migration; T10 live = main, www redirect; T16 row; Guide: 10-ship-deploy, 13-client-website-playbook"
 added: 2026-11-30
 ---
 

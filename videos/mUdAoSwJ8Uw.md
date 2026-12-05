@@ -2,7 +2,7 @@
 title: "CSS Is Killing JavaScript - 16 New CSS Features"
 link: https://www.youtube.com/watch?v=mUdAoSwJ8Uw
 status: Filed
-note: "T5 Inspiration: modern CSS"
+note: "T5 Inspiration: modern CSS; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

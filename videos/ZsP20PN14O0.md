@@ -2,7 +2,7 @@
 title: "5 Trendy Animations to Steal for Your Next Web Design"
 link: https://www.youtube.com/watch?v=ZsP20PN14O0
 status: Filed
-note: "Toggle 5 motion with a job: short preloaders, slow loops, touch fallback for mouse effects + Learn more"
+note: "Toggle 5 motion with a job: short preloaders, slow loops, touch fallback for mouse effects + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

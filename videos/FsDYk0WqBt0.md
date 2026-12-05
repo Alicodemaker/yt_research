@@ -2,7 +2,7 @@
 title: "Do you really need Skills"
 link: https://www.youtube.com/watch?v=FsDYk0WqBt0
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — skills vs MCP"
 added: 2026-11-24
 ---
 

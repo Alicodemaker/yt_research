@@ -2,7 +2,7 @@
 title: "Your AI Prompts Should Feel a Little Delusional (Apparently)"
 link: https://www.youtube.com/watch?v=KNaiEGPfzhc
 status: Filed
-note: "T7 size a big goal; T8 claims"
+note: "T7 size a big goal; T8 claims; Guide: 07-building-with-agents, 08-testing-verification"
 added: 2026-12-04
 ---
 

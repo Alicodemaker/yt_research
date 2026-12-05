@@ -2,7 +2,7 @@
 title: "Awful To AMAZING Web Designs Easily"
 link: https://www.youtube.com/watch?v=ulSOdTgoGeY
 status: Filed
-note: "Toggle 5 page anatomy: vary the rhythm, break the box + Learn more"
+note: "Toggle 5 page anatomy: vary the rhythm, break the box + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

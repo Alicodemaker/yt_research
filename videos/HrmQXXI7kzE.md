@@ -2,7 +2,7 @@
 title: "The design of a fun Quit-Drinking App | App Breakdown #95"
 link: https://www.youtube.com/watch?v=HrmQXXI7kzE
 status: Filed
-note: "T5 badges, share loop, permission asks"
+note: "T5 badges, share loop, permission asks; Guide: 05-design-ui"
 added: 2026-12-01
 ---
 

@@ -2,7 +2,7 @@
 title: "Why the best software must LIE to you"
 link: https://www.youtube.com/watch?v=S8DcTJm8pYM
 status: Filed
-note: "Toggle 5 checklist: undo toast instead of confirm dialog (confirm only for irreversible), autosave + version history + Learn more"
+note: "Toggle 5 checklist: undo toast instead of confirm dialog (confirm only for irreversible), autosave + version history + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

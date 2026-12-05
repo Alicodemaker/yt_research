@@ -2,7 +2,7 @@
 title: "My NEW Claude Code Setup For Coding (2027 tutorial / newest model)"
 link: https://www.youtube.com/watch?v=mVnosH9KemU
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment"
 added: 2026-11-24
 ---
 

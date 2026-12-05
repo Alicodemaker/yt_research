@@ -2,7 +2,7 @@
 title: "My Agentic Workflow with GPT 6 Astra"
 link: https://www.youtube.com/watch?v=F98hTo4Yx5E
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification — performance + security audits"
 added: 2026-11-24
 ---
 

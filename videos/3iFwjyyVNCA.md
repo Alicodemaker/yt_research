@@ -2,7 +2,7 @@
 title: "She Designs Real Apps With AI (No Coding Required)"
 link: https://www.youtube.com/watch?v=3iFwjyyVNCA
 status: Filed
-note: "T5 states in real components; T15 builder + reviewer"
+note: "T5 states in real components; T15 builder + reviewer; Guide: 05-design-ui, 15-advanced-automation"
 added: 2026-12-01
 ---
 

@@ -2,7 +2,7 @@
 title: "Everyone’s Reverse Engineering the Wrong Thing With Claude Code"
 link: https://www.youtube.com/watch?v=xTTSg5qeJ6w
 status: Filed
-note: "T3 build vs buy, study distribution"
+note: "T3 build vs buy, study distribution; Guide: 03-idea-validation"
 added: 2026-12-04
 ---
 

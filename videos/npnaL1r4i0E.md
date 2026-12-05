@@ -2,7 +2,7 @@
 title: "The Best Free Local AI Coding Setup Right Now"
 link: https://www.youtube.com/watch?v=npnaL1r4i0E
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification — \"read the code that comes out, not the summary\""
 added: 2026-11-24
 ---
 

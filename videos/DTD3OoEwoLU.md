@@ -2,7 +2,7 @@
 title: "4 UI Libraries You've Never Heard Of"
 link: https://www.youtube.com/watch?v=DTD3OoEwoLU
 status: Filed
-note: "Toggle 5 resource list: Shark tour component + Learn more (Neon Blade, dot-matrix loaders: tiny projects, not added)"
+note: "Toggle 5 resource list: Shark tour component + Learn more (Neon Blade, dot-matrix loaders: tiny projects, not added); Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

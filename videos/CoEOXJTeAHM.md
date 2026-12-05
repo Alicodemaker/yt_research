@@ -2,7 +2,7 @@
 title: "Master These Five Copywriting Principles"
 link: https://www.youtube.com/watch?v=CoEOXJTeAHM
 status: Filed
-note: "Filed: toggle 5 \"so what?\" test for homepage copy + Learn more. Outcome-not-features and concrete-beats-vague were already there. 337-word promo clip."
+note: "Filed: toggle 5 \"so what?\" test for homepage copy + Learn more. Outcome-not-features and concrete-beats-vague were already there. 337-word promo clip; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

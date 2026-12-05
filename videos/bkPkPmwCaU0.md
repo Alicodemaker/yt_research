@@ -2,7 +2,7 @@
 title: "How Smart People Use AI in 2027 (9 Insane Use Cases)"
 link: https://www.youtube.com/watch?v=bkPkPmwCaU0
 status: Filed
-note: "T15 responsibility, not task"
+note: "T15 responsibility, not task; Guide: 15-advanced-automation"
 added: 2026-12-04
 ---
 

@@ -2,7 +2,7 @@
 title: "Wait… Pi Can Do WHAT?!"
 link: https://www.youtube.com/watch?v=3giACfGjwpE
 status: Filed
-note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle."
+note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle; Guide: 02-ai-tools"
 added: 2026-12-04
 ---
 

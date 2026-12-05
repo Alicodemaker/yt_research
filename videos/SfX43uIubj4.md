@@ -2,7 +2,7 @@
 title: "4 UI Design Hacks to KILL boring designs"
 link: https://www.youtube.com/watch?v=SfX43uIubj4
 status: Filed
-note: "Toggle 5 page anatomy: personality without clutter, fun 404; its animated hero text kept below the first screen + Learn more"
+note: "Toggle 5 page anatomy: personality without clutter, fun 404; its animated hero text kept below the first screen + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

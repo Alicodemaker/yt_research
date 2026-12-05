@@ -2,7 +2,7 @@
 title: "Claude Code Mods Are Game Changers. Set Up These 5 NOW."
 link: https://www.youtube.com/watch?v=9hetShMMp2s
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment — collision guard, cache keeper"
 added: 2026-11-24
 ---
 

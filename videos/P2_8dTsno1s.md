@@ -2,7 +2,7 @@
 title: "These Mobile mistakes drop conversion"
 link: https://www.youtube.com/watch?v=P2_8dTsno1s
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — mobile hero checks, stock icons that read as AI"
 added: 2026-11-24
 ---
 

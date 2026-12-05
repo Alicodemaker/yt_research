@@ -2,7 +2,7 @@
 title: "Why Every AI Website Looks the Same (and the Free Fix)"
 link: https://www.youtube.com/watch?v=4kaKydsZW1U
 status: Filed
-note: "Filed: toggle 5 (Hallmark in full), Learn more, AI Skills hallmark line extended."
+note: "Filed: toggle 5 (Hallmark in full), Learn more, AI Skills hallmark line extended; Guide: 05-design-ui"
 added: 2026-12-04
 ---
 

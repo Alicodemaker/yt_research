@@ -2,7 +2,7 @@
 title: "How I Make Apps FEEL 10x Better (5 Design Secrets)"
 link: https://www.youtube.com/watch?v=8mMH6Pq8qnE
 status: Filed
-note: ""
+note: "Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "I Redesigned Bitwarden's Onboarding. Then AI Did It Too."
 link: https://www.youtube.com/watch?v=DSTfLZmpkb4
 status: Filed
-note: "Re-read in full 2026-12-04. Toggle 5 onboarding bullet: pick up where they left off after another tab, plain choice cards (US/EU region), tailor to what they already use + Learn more."
+note: "Re-read in full 2026-12-04. Toggle 5 onboarding bullet: pick up where they left off after another tab, plain choice cards (US/EU region), tailor to what they already use + Learn more; Guide: 05-design-ui"
 added: 2026-12-01
 ---
 

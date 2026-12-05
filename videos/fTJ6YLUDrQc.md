@@ -2,7 +2,7 @@
 title: "My Fable 5.2 Workflow"
 link: https://www.youtube.com/watch?v=fTJ6YLUDrQc
 status: Filed
-note: "2026-11-29: T14 Fable use, T16 effort row (his high/xhigh vs docs default medium; docs win)."
+note: "2026-11-29: T14 Fable use, T16 effort row (his high/xhigh vs docs default medium; docs win); Guide: 14-models-cost"
 added: 2026-11-24
 ---
 

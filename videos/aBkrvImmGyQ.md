@@ -2,7 +2,7 @@
 title: "How I get my apps to fix themselves overnight (short)"
 link: https://www.youtube.com/watch?v=aBkrvImmGyQ
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring — short"
 added: 2026-11-24
 ---
 

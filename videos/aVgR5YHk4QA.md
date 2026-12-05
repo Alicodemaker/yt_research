@@ -2,7 +2,7 @@
 title: "The Biggest Web UI Breakthrough in Years"
 link: https://www.youtube.com/watch?v=aVgR5YHk4QA
 status: Filed
-note: "Toggle 5 wow-factor: HTML in Canvas / Canvas UI (watch; check browser support, fallback) + Learn more"
+note: "Toggle 5 wow-factor: HTML in Canvas / Canvas UI (watch; check browser support, fallback) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "/handoff is my new favourite skill"
 link: https://www.youtube.com/watch?v=dtAJ2dOd3ko
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — good handoffs, the \"smart zone\""
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "What CMS should you use for Astro websites? Four choices compared"
 link: https://www.youtube.com/watch?v=12CLQ5YGxFI
 status: Filed
-note: "Toggle 13 CMS: Git-based vs hosted, choose before building collections; Pages CMS stays default + Learn more"
+note: "Toggle 13 CMS: Git-based vs hosted, choose before building collections; Pages CMS stays default + Learn more; Guide: 13-client-website-playbook"
 added: 2026-11-29
 ---
 

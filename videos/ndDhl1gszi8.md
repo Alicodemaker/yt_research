@@ -2,7 +2,7 @@
 title: "I tried America.gov's new AI (4 lessons + ideas for designers)"
 link: https://www.youtube.com/watch?v=ndDhl1gszi8
 status: Filed
-note: "T12 out-of-scope answers, starter prompts; T18 privacy match"
+note: "T12 out-of-scope answers, starter prompts; T18 privacy match; Guide: 12-ai-features-inside-your-apps"
 added: 2026-12-01
 ---
 

@@ -2,7 +2,7 @@
 title: "Why everyone can tell you’re a vibe coder"
 link: https://www.youtube.com/watch?v=NHOCPS1G1xw
 status: Filed
-note: "Toggle 5: checklist (elements earn their place, Tesler's law, linked pages), onboarding that builds, opinion before prompting + Learn more"
+note: "Toggle 5: checklist (elements earn their place, Tesler's law, linked pages), onboarding that builds, opinion before prompting + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "Trust me, you're sleeping on Cloud Agents"
 link: https://www.youtube.com/watch?v=G1VRGryuAII
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification, 15-advanced-automation — reproduce first, full QA"
 added: 2026-11-24
 ---
 

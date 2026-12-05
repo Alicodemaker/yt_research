@@ -2,7 +2,7 @@
 title: "My Super Simple Software Factory (For Agentic Engineers)"
 link: https://www.youtube.com/watch?v=haUfb1ievTE
 status: Filed
-note: ""
+note: "Guide: 15-advanced-automation"
 added: 2026-11-24
 ---
 

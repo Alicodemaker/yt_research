@@ -2,7 +2,7 @@
 title: "How I Build Beautiful UIs with AI (My design workflow) (important)"
 link: https://www.youtube.com/watch?v=H1l66NhU-_8
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — Ras Mic, Paper — the main one"
 added: 2026-11-24
 ---
 

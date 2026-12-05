@@ -2,7 +2,7 @@
 title: "I Built A New App In 1 Week"
 link: https://www.youtube.com/watch?v=TsYgtI-b6n8
 status: Filed
-note: ""
+note: "Guide: 03-idea-validation — the killer-demo method"
 added: 2026-11-24
 ---
 

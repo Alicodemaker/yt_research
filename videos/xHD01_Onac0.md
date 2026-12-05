@@ -2,7 +2,7 @@
 title: "Vibe Coding a Pro UI in SECONDS With AI"
 link: https://www.youtube.com/watch?v=xHD01_Onac0
 status: Filed
-note: "Toggle 5 prompting tips: clean screenshots of real products over busy Dribbble shots + Learn more"
+note: "Toggle 5 prompting tips: clean screenshots of real products over busy Dribbble shots + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

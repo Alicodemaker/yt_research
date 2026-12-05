@@ -2,7 +2,7 @@
 title: "How I Run 6 Coding Agents at Once (My Actual Workflow)"
 link: https://www.youtube.com/watch?v=dDeoblrGRGM
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents — Raroque"
 added: 2026-11-24
 ---
 

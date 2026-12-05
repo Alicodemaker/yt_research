@@ -2,7 +2,7 @@
 title: "Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)"
 link: https://www.youtube.com/watch?v=0q0UbO4oqgQ
 status: Filed
-note: ""
+note: "Guide: 01-setup-environment — startup-hook attacks, secrets in chat history, key limits, audit skill"
 added: 2026-11-24
 ---
 

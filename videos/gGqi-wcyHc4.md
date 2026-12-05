@@ -2,7 +2,7 @@
 title: "DeepSeek Harness vs Pi: Which Free Coding Agent Wins"
 link: https://www.youtube.com/watch?v=gGqi-wcyHc4
 status: Filed
-note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle."
+note: "Filed 2026-12-04: tips in AI tools → AI Harness → Pi toggle; Guide: 02-ai-tools"
 added: 2026-12-04
 ---
 

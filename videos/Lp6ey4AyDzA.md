@@ -2,7 +2,7 @@
 title: "8 Web Design Hacks To ACTUALLY Make Your Designs Better"
 link: https://www.youtube.com/watch?v=Lp6ey4AyDzA
 status: Filed
-note: "Toggle 5 checklist: two weights and two text colours, shadow settings + Learn more"
+note: "Toggle 5 checklist: two weights and two text colours, shadow settings + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

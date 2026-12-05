@@ -2,7 +2,7 @@
 title: "Don't Waste Time, Here’s Which One You Should Choose (Herdr, Orca, Rex, T3 Code)"
 link: https://www.youtube.com/watch?v=LiF75cnpSKM
 status: Filed
-note: "Toggle 1: agent-workspace bullet (no best one; who each is for) + Learn more"
+note: "Toggle 1: agent-workspace bullet (no best one; who each is for) + Learn more; Guide: 01-setup-environment"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "AI Second brain in 15 minutes with no extra subscriptions"
 link: https://www.youtube.com/watch?v=9gI9kQN3ops
 status: Filed
-note: "Toggle 2: cross-project LLM wiki (index, log, inbox, ingest by hand, lint; index not source of truth) + Learn more"
+note: "Toggle 2: cross-project LLM wiki (index, log, inbox, ingest by hand, lint; index not source of truth) + Learn more; Guide: 02-project-memory-context"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "Unfortunately, Never Hitting Your Claude Limit is Too Easy"
 link: https://www.youtube.com/watch?v=H2nWsau3ItE
 status: Filed
-note: "T14 fewer tokens; T16 Caveman row"
+note: "T14 fewer tokens; T16 Caveman row; Guide: 14-models-cost"
 added: 2026-12-04
 ---
 

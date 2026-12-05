@@ -2,7 +2,7 @@
 title: "How My App Is Doing (Kind of Stuck)"
 link: https://www.youtube.com/watch?v=kLEM58wpbmo
 status: Filed
-note: ""
+note: "Guide: 09-code-review — Raroque's Greptile setup"
 added: 2026-11-24
 ---
 

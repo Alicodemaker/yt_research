@@ -2,7 +2,7 @@
 title: "How I Market My Apps as a SOLO Founder (10x profit / full guide / no wasted time)"
 link: https://www.youtube.com/watch?v=3HRra3y6C_8
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring — offer + ads"
 added: 2026-11-24
 ---
 

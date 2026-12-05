@@ -2,7 +2,7 @@
 title: "How I Make Apps FEEL Premium (5 examples)"
 link: https://www.youtube.com/watch?v=MXLF8b15GhQ
 status: Filed
-note: ""
+note: "Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

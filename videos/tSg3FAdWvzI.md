@@ -2,7 +2,7 @@
 title: "Claude Fable 5 UI/UX One-Shots - 5 Tests"
 link: https://www.youtube.com/watch?v=tSg3FAdWvzI
 status: Filed
-note: "2026-11-29: T5 prompting (video reference for motion, browser self-check at phone + desktop)."
+note: "2026-11-29: T5 prompting (video reference for motion, browser self-check at phone + desktop); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

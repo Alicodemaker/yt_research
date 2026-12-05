@@ -2,7 +2,7 @@
 title: "How I Built a Custom CRM & Email Marketing Platform"
 link: https://www.youtube.com/watch?v=CL2mxJ3_SSw
 status: Filed
-note: "T13 one system per client; T18 custom CRM"
+note: "T13 one system per client; T18 custom CRM; Guide: 13-client-website-playbook"
 added: 2026-11-30
 ---
 

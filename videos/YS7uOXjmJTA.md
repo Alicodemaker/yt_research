@@ -2,7 +2,7 @@
 title: "The Only Formula Behind Truly Great Apps"
 link: https://www.youtube.com/watch?v=YS7uOXjmJTA
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — taste and focused direction"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "The Ridiculous Engineering Of Figma (ft. Figma Team)"
 link: https://www.youtube.com/watch?v=5t8dh3DSdBk
 status: Filed
-note: "Toggle 5 checklist: progressive disclosure, new features reuse existing patterns + Learn more"
+note: "Toggle 5 checklist: progressive disclosure, new features reuse existing patterns + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

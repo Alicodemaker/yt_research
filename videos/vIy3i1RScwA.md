@@ -2,7 +2,7 @@
 title: "The Era of the Website Is Over. Here's What's Replacing It."
 link: https://www.youtube.com/watch?v=vIy3i1RScwA
 status: Filed
-note: "T13 landing page per offer, booking page, pages AI can quote"
+note: "T13 landing page per offer, booking page, pages AI can quote; Guide: 13-client-website-playbook"
 added: 2026-12-04
 ---
 

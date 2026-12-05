@@ -2,7 +2,7 @@
 title: "7 Modern UI Layouts from 50 Top Software Companies (+ Free Figma File)"
 link: https://www.youtube.com/watch?v=VPeTgU7la34
 status: Filed
-note: "Toggle 5 page anatomy: SaaS home sections (logos, tabbed features, bento, nav images) + Learn more"
+note: "Toggle 5 page anatomy: SaaS home sections (logos, tabbed features, bento, nav images) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

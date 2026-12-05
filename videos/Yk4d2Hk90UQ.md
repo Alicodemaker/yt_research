@@ -2,7 +2,7 @@
 title: "How to trust code that AI wrote"
 link: https://www.youtube.com/watch?v=Yk4d2Hk90UQ
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification — verification loops, browser CLI"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Psychology of a High Converting Website"
 link: https://www.youtube.com/watch?v=rAUFROXxuVU
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — first impression, fewer choices, proof next to the CTA, visual hierarchy"
 added: 2026-11-24
 ---
 

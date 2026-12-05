@@ -2,7 +2,7 @@
 title: "I Studied 10,000 AI Websites… Here’s what I learned"
 link: https://www.youtube.com/watch?v=mImbbszCjCI
 status: Filed
-note: "2026-11-29: T5 Page anatomy (mirror test, 60-30-10, depth, motion with a job, free sample)."
+note: "2026-11-29: T5 Page anatomy (mirror test, 60-30-10, depth, motion with a job, free sample); Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

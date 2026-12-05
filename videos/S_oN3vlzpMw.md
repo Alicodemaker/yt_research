@@ -2,7 +2,7 @@
 title: "How AI agents & Claude skills work (Clearly Explained)"
 link: https://www.youtube.com/watch?v=S_oN3vlzpMw
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — `CLAUDE.md` minimalism, building skills"
 added: 2026-11-24
 ---
 

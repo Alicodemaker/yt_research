@@ -2,7 +2,7 @@
 title: "How I build and test iOS apps with Claude Code (short)"
 link: https://www.youtube.com/watch?v=3V2NmlyX5s4
 status: Filed
-note: ""
+note: "Guide: 08-testing-verification — clear completion criteria + /goal, short"
 added: 2026-11-24
 ---
 

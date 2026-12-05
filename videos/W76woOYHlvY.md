@@ -2,7 +2,7 @@
 title: "Software Engineering Is Becoming Plan and Review — Louis Knight-Webb, Vibe Kanban"
 link: https://www.youtube.com/watch?v=W76woOYHlvY
 status: Filed
-note: "Toggle 4: how much to plan depends on the work (front end in the loop, back end tests first, migrations fully planned) + Learn more"
+note: "Toggle 4: how much to plan depends on the work (front end in the loop, back end tests first, migrations fully planned) + Learn more; Guide: 04-planning-specs"
 added: 2026-11-29
 ---
 

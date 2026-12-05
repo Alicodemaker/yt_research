@@ -2,7 +2,7 @@
 title: "I Answered Your Angriest Comments About Building Websites With AI"
 link: https://www.youtube.com/watch?v=oRHroxGM5hc
 status: Filed
-note: "T13 qualify client; T18 EU data; T16 row"
+note: "T13 qualify client; T18 EU data; T16 row; Guide: 13-client-website-playbook"
 added: 2026-11-30
 ---
 

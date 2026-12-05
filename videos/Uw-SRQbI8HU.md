@@ -2,7 +2,7 @@
 title: "I Cut My Claude Token Usage By 94.6%"
 link: https://www.youtube.com/watch?v=Uw-SRQbI8HU
 status: Filed
-note: "Filed: toggle 14 (Explore on Haiku, usage-credit cap); rest already in guide; Explore claim unchecked."
+note: "Filed: toggle 14 (Explore on Haiku, usage-credit cap); rest already in guide; Explore claim unchecked; Guide: 14-models-cost"
 added: 2026-12-04
 ---
 

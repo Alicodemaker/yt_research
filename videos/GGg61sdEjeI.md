@@ -2,7 +2,7 @@
 title: "This UI/UX Redesign Will Teach You More Than 100 Tutorials Combined"
 link: https://www.youtube.com/watch?v=GGg61sdEjeI
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — 15-point checklist"
 added: 2026-11-24
 ---
 

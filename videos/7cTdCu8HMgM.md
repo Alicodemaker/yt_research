@@ -2,7 +2,7 @@
 title: "The DEFINITIVE process to present UIs like a pro"
 link: https://www.youtube.com/watch?v=7cTdCu8HMgM
 status: Filed
-note: "Toggle 13 step 4: present to clients in context (device mockup, live preview, prototype) + Learn more"
+note: "Toggle 13 step 4: present to clients in context (device mockup, live preview, prototype) + Learn more; Guide: 13-client-website-playbook"
 added: 2026-11-29
 ---
 

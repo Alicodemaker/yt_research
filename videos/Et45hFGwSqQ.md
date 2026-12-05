@@ -2,7 +2,7 @@
 title: "How I'm Rebuilding My App for the AI Era"
 link: https://www.youtube.com/watch?v=Et45hFGwSqQ
 status: Filed
-note: ""
+note: "Guide: 12-ai-features-inside-your-apps — API + MCP so agents can use your app"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Website Layouts To Make A Professional Website Design in 2024"
 link: https://www.youtube.com/watch?v=P2ksReDwWkE
 status: Filed
-note: "Toggle 5 page anatomy: section formats by item count (stacking cards, sliders, bento) + Learn more"
+note: "Toggle 5 page anatomy: section formats by item count (stacking cards, sliders, bento) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

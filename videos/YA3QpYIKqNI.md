@@ -2,7 +2,7 @@
 title: "How Top 1% Apps Earn Your Second Visit"
 link: https://www.youtube.com/watch?v=YA3QpYIKqNI
 status: Filed
-note: ""
+note: "Guide: 11-launch-monitoring — designing the peak moment"
 added: 2026-11-24
 ---
 

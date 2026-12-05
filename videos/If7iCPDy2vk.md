@@ -2,7 +2,7 @@
 title: "The 7 UI Components to Design Like Unicorn AI Startups"
 link: https://www.youtube.com/watch?v=If7iCPDy2vk
 status: Filed
-note: "Toggle 12: AI interface bullet (prompt box, streaming, steps and sources, inline edits, history, memory panel) + Learn more"
+note: "Toggle 12: AI interface bullet (prompt box, streaming, steps and sources, inline edits, history, memory panel) + Learn more; Guide: 12-ai-features-inside-your-apps"
 added: 2026-11-29
 ---
 

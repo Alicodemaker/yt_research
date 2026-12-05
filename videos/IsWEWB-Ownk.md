@@ -2,7 +2,7 @@
 title: "Watch My AI Software Factory Ship Your Ideas LIVE"
 link: https://www.youtube.com/watch?v=IsWEWB-Ownk
 status: Filed
-note: "Re-read in full 2026-12-04. Toggle 15: two pipeline numbers + one record per task. Toggle 9: split the review by angle. Toggle 7: don't tell an agent to go faster. Learn more in 7, 9, 15."
+note: "Re-read in full 2026-12-04. Toggle 15: two pipeline numbers + one record per task. Toggle 9: split the review by angle. Toggle 7: don't tell an agent to go faster. Learn more in 7, 9, 15; Guide: 07-building-with-agents, 09-code-review, 15-advanced-automation"
 added: 2026-12-04
 ---
 

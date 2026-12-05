@@ -2,7 +2,7 @@
 title: "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic"
 link: https://www.youtube.com/watch?v=vlfCjWuv4es
 status: Filed
-note: "Filed: toggle 1 (2 bullets), toggle 9 (CI as reviewer), toggle 8 (checks for long runs). Study figures not checked."
+note: "Filed: toggle 1 (2 bullets), toggle 9 (CI as reviewer), toggle 8 (checks for long runs). Study figures not checked; Guide: 01-setup-environment"
 added: 2026-12-04
 ---
 

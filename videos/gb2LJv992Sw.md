@@ -2,7 +2,7 @@
 title: "You Can Build Videos with Shadcn UI Now 🤯"
 link: https://www.youtube.com/watch?v=gb2LJv992Sw
 status: Filed
-note: "Toggle 5 resource list: remocn under Remotion (give it the design system) + Learn more"
+note: "Toggle 5 resource list: remocn under Remotion (give it the design system) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

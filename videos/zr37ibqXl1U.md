@@ -2,7 +2,7 @@
 title: "Top 3 UX/UI Redesigns That Make You Design Like a Pro"
 link: https://www.youtube.com/watch?v=zr37ibqXl1U
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — paywalls, pricing"
 added: 2026-11-24
 ---
 

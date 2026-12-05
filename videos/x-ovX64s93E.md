@@ -2,7 +2,7 @@
 title: "Most Business Websites Are Invisible to ChatGPT (Here's the Free Fix)"
 link: https://www.youtube.com/watch?v=x-ovX64s93E
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — find/read/act checks for AI agents (WordPress-specific tool)"
 added: 2026-11-24
 ---
 

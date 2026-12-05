@@ -2,7 +2,7 @@
 title: "A 100% AI Agentic Workflow in WordPress (Shader)"
 link: https://www.youtube.com/watch?v=QL0gnZGducw
 status: Filed
-note: "T13 WordPress custom theme over builder (sponsored)"
+note: "T13 WordPress custom theme over builder (sponsored); Guide: 13-client-website-playbook"
 added: 2026-12-04
 ---
 

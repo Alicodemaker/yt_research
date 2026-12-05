@@ -2,7 +2,7 @@
 title: "Give Me 14 Mins and I'll Save You Millions of Claude Tokens"
 link: https://www.youtube.com/watch?v=peZyP4UC88U
 status: Filed
-note: "Filed: toggle 2 (skill + script, merged into the \"Two ways skills save tokens\" bullet) + Learn more in toggles 2 and 14. Rest already in toggle 14. Hook that trims test output not added (unchecked)."
+note: "Filed: toggle 2 (skill + script, merged into the \"Two ways skills save tokens\" bullet) + Learn more in toggles 2 and 14. Rest already in toggle 14. Hook that trims test output not added (unchecked); Guide: 02-project-memory-context, 14-models-cost"
 added: 2026-12-04
 ---
 

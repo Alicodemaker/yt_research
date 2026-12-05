@@ -2,7 +2,7 @@
 title: "My AI setup for running 100+ projects"
 link: https://www.youtube.com/watch?v=kyK-MKRLRLk
 status: Filed
-note: "Toggle 1: least-access tokens spelled out (scoped keys, read-only DB user, MCP proxy) + Learn more"
+note: "Toggle 1: least-access tokens spelled out (scoped keys, read-only DB user, MCP proxy) + Learn more; Guide: 01-setup-environment"
 added: 2026-11-29
 ---
 

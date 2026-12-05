@@ -41,14 +41,3 @@
   ```javascript
   Draw a diagram of how this app works: frontend, backend, database, external services and where each is hosted. Then explain each arrow to me like I'm learning web development.
   ```
-- ▸ 🎥 Learn more from these videos
-  - [If you're building with AI, watch this (System Design Overview)](https://www.youtube.com/watch?v=4jy0T98dYoI) — Ras Mic — must watch
-  - [My Agentic Development Stack](https://www.youtube.com/watch?v=T1dQhQAm8Tc) — Ras Mic's full stack
-  - [How to Actually Build & Sell Software with AI as a Non-Techie](https://www.youtube.com/watch?v=l8ywUsEJ2XQ) — architecture + security basics
-  - [Your AI App Isn't Finished Until You Do This](https://www.youtube.com/watch?v=tqi4cTZZWzQ) — Leon's production defaults
-  - [Agentic Engineering Operating Level](https://www.youtube.com/watch?v=rPWCYB62wvI) — which layers you must understand
-  - [Vibe Coding Has A Security Problem (And How To Fix It)](https://www.youtube.com/watch?v=tK4NQtzfZbM) — RLS holes, public env vars, rate limits
-  - [EmDash + Astro: The CMS Combo That Could Power Your Next Site](https://www.youtube.com/watch?v=RTrbg5z_UBk) — Cloudflare's WordPress-style CMS for Astro, early look
-  - [I Replaced WooCommerce with Claude (Full Store + Admin Backend)](https://www.youtube.com/watch?v=o27nDC4P-EQ) — embedded Stripe checkout
-  - [How To Design The Perfect Auth System In The Age of AI](https://www.youtube.com/watch?v=FbXPaIcpvww) — one permissions file, ABAC
-  - [The NEW Claude Apps is Unreal for Custom Software](https://www.youtube.com/watch?v=at053oNEsgc) — where an app should live

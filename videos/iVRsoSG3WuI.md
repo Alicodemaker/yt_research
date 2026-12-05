@@ -2,7 +2,7 @@
 title: "Claude Just Changed Web Design Forever (Tutorial)"
 link: https://www.youtube.com/watch?v=iVRsoSG3WuI
 status: Filed
-note: "2026-11-29: T5 visual tells + prompting (real assets, surgical changes, behaviour), T13 pitch with a concept mockup."
+note: "2026-11-29: T5 visual tells + prompting (real assets, surgical changes, behaviour), T13 pitch with a concept mockup; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

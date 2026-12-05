@@ -2,7 +2,7 @@
 title: "Is This The Best FREE Image Optimizer? Squoosh"
 link: https://www.youtube.com/watch?v=a3Z8q0bmK30
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — resize + WebP defaults for images that skip Astro's optimiser"
 added: 2026-11-24
 ---
 

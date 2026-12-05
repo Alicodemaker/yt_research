@@ -2,7 +2,7 @@
 title: "Lets talk about Codex (why i switched)"
 link: https://www.youtube.com/watch?v=lSjzGHPpzic
 status: Filed
-note: ""
+note: "Guide: 14-models-cost — model routing, second opinions"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "This Open Source 3D Library Is INSANE"
 link: https://www.youtube.com/watch?v=1xwi0hKMsGc
 status: Filed
-note: "Toggle 5 wow-factor: templates that come with their prompt (three UI) + Learn more"
+note: "Toggle 5 wow-factor: templates that come with their prompt (three UI) + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

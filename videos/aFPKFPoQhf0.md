@@ -2,7 +2,7 @@
 title: "Design, Build & Launch Live Websites with Claude Code (Step-by-Step Process)"
 link: https://www.youtube.com/watch?v=aFPKFPoQhf0
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — design brief, outside-in fixes, rules as you go"
 added: 2026-11-24
 ---
 

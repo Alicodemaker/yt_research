@@ -2,7 +2,7 @@
 title: "Give Claude a Senior Designer’s Taste (3 FREE Skills)"
 link: https://www.youtube.com/watch?v=Bhc3CL-cQm0
 status: Filed
-note: "2026-11-29: T5 design-skills list (Stage Show, Emil's motion skills, unslop), write the critique yourself first."
+note: "2026-11-29: T5 design-skills list (Stage Show, Emil's motion skills, unslop), write the critique yourself first; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

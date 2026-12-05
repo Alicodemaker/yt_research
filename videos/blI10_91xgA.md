@@ -2,7 +2,7 @@
 title: "I have a software factory, it’s just all skills (you can copy them)"
 link: https://www.youtube.com/watch?v=blI10_91xgA
 status: Filed
-note: ""
+note: "Guide: 07-building-with-agents, 15-advanced-automation"
 added: 2026-11-24
 ---
 

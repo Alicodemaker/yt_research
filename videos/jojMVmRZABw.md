@@ -2,7 +2,7 @@
 title: "Why Your AI Generates Crap Code - And How to Fix It"
 link: https://www.youtube.com/watch?v=jojMVmRZABw
 status: Filed
-note: "Filed: toggle 2 bullet \"Writing the first AGENTS.md\" + Learn more; symlink advice not adopted (guide keeps the @AGENTS.md import)."
+note: "Filed: toggle 2 bullet \"Writing the first AGENTS.md\" + Learn more; symlink advice not adopted (guide keeps the @AGENTS.md import); Guide: 02-project-memory-context"
 added: 2026-12-04
 ---
 

@@ -2,7 +2,7 @@
 title: "Why Beautiful Websites Don’t Convert"
 link: https://www.youtube.com/watch?v=Toonu-cTE60
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — lead-gen conversion basics"
 added: 2026-11-24
 ---
 

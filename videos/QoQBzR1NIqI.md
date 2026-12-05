@@ -2,7 +2,7 @@
 title: "CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)"
 link: https://www.youtube.com/watch?v=QoQBzR1NIqI
 status: Filed
-note: ""
+note: "Guide: 15-advanced-automation — reference: subagents, agent teams, worktrees"
 added: 2026-11-24
 ---
 

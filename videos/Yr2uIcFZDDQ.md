@@ -2,7 +2,7 @@
 title: "Redesigning a Finance Dashboard UI from SCRATCH (ft. Dribbble)"
 link: https://www.youtube.com/watch?v=Yr2uIcFZDDQ
 status: Filed
-note: "Toggle 5 App screens: most important card top-left, cut cards that don't help a decision, chart lines + Learn more"
+note: "Toggle 5 App screens: most important card top-left, cut cards that don't help a decision, chart lines + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

@@ -2,7 +2,7 @@
 title: "The 3 dashboard UI flaws that give away you've NEVER built one"
 link: https://www.youtube.com/watch?v=Ksx9C2-3yMo
 status: Filed
-note: "Toggle 5 App screens: data drives the form, progressive disclosure, hidden UI + Learn more"
+note: "Toggle 5 App screens: data drives the form, progressive disclosure, hidden UI + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

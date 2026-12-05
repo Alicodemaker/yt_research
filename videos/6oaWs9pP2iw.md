@@ -2,7 +2,7 @@
 title: "How to never wait for client copywriting again"
 link: https://www.youtube.com/watch?v=6oaWs9pP2iw
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — copy before design"
 added: 2026-11-24
 ---
 

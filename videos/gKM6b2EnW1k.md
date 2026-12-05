@@ -2,7 +2,7 @@
 title: "Upgrading 9 CRUCIAL UI Elements (free figma file included)"
 link: https://www.youtube.com/watch?v=gKM6b2EnW1k
 status: Filed
-note: "Toggle 5: forms (labels above fields), card links, pricing details, tab bar + Learn more"
+note: "Toggle 5: forms (labels above fields), card links, pricing details, tab bar + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

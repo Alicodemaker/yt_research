@@ -2,7 +2,7 @@
 title: "The 3 Levels of Harness Engineering (Beginner to Pro)"
 link: https://www.youtube.com/watch?v=z1EaBe9oIME
 status: Filed
-note: ""
+note: "Guide: 02-project-memory-context — `AGENTS.md` index, hooks"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Using Claude Design 2.0 to NOT Produce SLOP"
 link: https://www.youtube.com/watch?v=YSYqFBq68Wk
 status: Filed
-note: "2026-11-29: T5 step 1 (Mobbin Styles mood screenshots). Claude Design UI location not re-checked."
+note: "2026-11-29: T5 step 1 (Mobbin Styles mood screenshots). Claude Design UI location not re-checked; Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

@@ -2,7 +2,7 @@
 title: "Don't waste time on specs: /prototype instead"
 link: https://www.youtube.com/watch?v=n0VhIVtviC0
 status: Filed
-note: ""
+note: "Guide: 05-design-ui — switchable variants on the real page"
 added: 2026-11-24
 ---
 

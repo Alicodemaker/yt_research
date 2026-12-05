@@ -2,7 +2,7 @@
 title: "Every Claude 2.0 Concept Explained for Normal People"
 link: https://www.youtube.com/watch?v=tcb5q_6jwvY
 status: Filed
-note: ""
+note: "Guide: 14-models-cost — plans, effort levels, newer commands"
 added: 2026-11-24
 ---
 

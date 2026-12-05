@@ -2,7 +2,7 @@
 title: "How To Design The Perfect Auth System In The Age of AI"
 link: https://www.youtube.com/watch?v=FbXPaIcpvww
 status: Filed
-note: "Filed: toggle 6 bullet \"Permissions in one place\" + Learn more."
+note: "Filed: toggle 6 bullet \"Permissions in one place\" + Learn more; Guide: 06-architecture-your-default-stack"
 added: 2026-12-04
 ---
 

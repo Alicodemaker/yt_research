@@ -2,7 +2,7 @@
 title: "Why All AI-Generated Websites Look the Same (And How to Fix It)"
 link: https://www.youtube.com/watch?v=7ZUD9H431FE
 status: Filed
-note: "T5 cover-the-logo test"
+note: "T5 cover-the-logo test; Guide: 05-design-ui"
 added: 2026-11-30
 ---
 

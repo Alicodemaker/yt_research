@@ -2,7 +2,7 @@
 title: "The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins)"
 link: https://www.youtube.com/watch?v=at053oNEsgc
 status: Filed
-note: "Filed: toggle 6 bullet \"Where a small app lives\" (PWA/Electron ladder); Claude-app details (hosting, internet, usage, disappears) marked \"per one video, not checked\"."
+note: "Filed: toggle 6 bullet \"Where a small app lives\" (PWA/Electron ladder); Claude-app details (hosting, internet, usage, disappears) marked \"per one video, not checked\"; Guide: 06-architecture-your-default-stack"
 added: 2026-12-04
 ---
 

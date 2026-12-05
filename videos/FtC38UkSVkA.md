@@ -2,7 +2,7 @@
 title: "Stop Getting Ugly AI Logos — Use This Claude Code Skill"
 link: https://www.youtube.com/watch?v=FtC38UkSVkA
 status: Filed
-note: "T5 logo-design skill"
+note: "T5 logo-design skill; Guide: 05-design-ui"
 added: 2026-12-01
 ---
 

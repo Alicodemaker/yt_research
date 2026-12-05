@@ -2,7 +2,7 @@
 title: "So... Shipping AI Apps Is Hard"
 link: https://www.youtube.com/watch?v=IM43l7jQsyQ
 status: Filed
-note: ""
+note: "Guide: 12-ai-features-inside-your-apps — Raroque — cost and abuse checklist"
 added: 2026-11-24
 ---
 

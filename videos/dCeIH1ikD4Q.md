@@ -2,7 +2,7 @@
 title: "Sites I Built This Month With Claude"
 link: https://www.youtube.com/watch?v=dCeIH1ikD4Q
 status: Filed
-note: ""
+note: "Guide: 13-client-website-playbook — local-service sites, lead routing, area pages"
 added: 2026-11-24
 ---
 

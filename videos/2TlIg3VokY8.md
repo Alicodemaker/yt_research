@@ -2,7 +2,7 @@
 title: "The UX Psychology Behind Apps People Can’t Stop Using"
 link: https://www.youtube.com/watch?v=2TlIg3VokY8
 status: Filed
-note: ""
+note: "Guide: 05-design-ui"
 added: 2026-11-24
 ---
 

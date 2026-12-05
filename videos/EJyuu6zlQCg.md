@@ -2,7 +2,7 @@
 title: "5 Claude Code skills I use every single day"
 link: https://www.youtube.com/watch?v=EJyuu6zlQCg
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs — grill-me, spec, tracer-bullet tickets"
 added: 2026-11-24
 ---
 

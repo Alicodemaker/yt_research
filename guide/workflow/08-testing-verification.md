@@ -64,22 +64,5 @@
   ```javascript
   Review this app for security issues against the OWASP Top 10, including a dependency audit. For each finding, show proof it's real before fixing anything.
   ```
-- ▸ 🎥 Learn more from these videos
-  - [How I Build Apps So Fast (UPDATED AI coding workflow)](https://www.youtube.com/watch?v=9vPyxCucxqI) — self-testing with Claude in Chrome
-  - [Trust me, you're sleeping on Cloud Agents](https://www.youtube.com/watch?v=G1VRGryuAII) — reproduce first, full QA
-  - [How I build and test iOS apps with Claude Code](https://www.youtube.com/watch?v=3V2NmlyX5s4) — clear completion criteria + /goal, short
-  - [My Agentic Workflow with GPT 6 Astra](https://www.youtube.com/watch?v=F98hTo4Yx5E) — performance + security audits
-  - [The Best Free Local AI Coding Setup Right Now](https://www.youtube.com/watch?v=npnaL1r4i0E) — "read the code that comes out, not the summary"
-  - [How to trust code that AI wrote](https://www.youtube.com/watch?v=Yk4d2Hk90UQ) — verification loops, browser CLI
-  - [No One Talks Enough About Security for AI Coding](https://www.youtube.com/watch?v=SGodxQHnVxc) — scripted security gate (sponsored; take the idea)
-  - [I Tested Claude Skills for Web Design](https://www.youtube.com/watch?v=jT5YdajTg6I) — frontend-design, Impeccable, UI/UX Pro Max, Vercel guidelines
+- ▸ 📖 Learn more (docs and articles)
   - [web-quality-skills (Addy Osmani, GitHub)](https://github.com/addyosmani/web-quality-skills) — Lighthouse + Core Web Vitals audit skills
-  - [Your AI Prompts Should Feel a Little Delusional (Apparently)](https://www.youtube.com/watch?v=KNaiEGPfzhc) — don't accept claims, ask for proof
-  - [I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)](https://www.youtube.com/watch?v=T8IReVFl-lM) — mobile claims, check screenshots
-  - [Designing With AI Agents: The New Design-to-Code Workflow](https://www.youtube.com/watch?v=-7eDA1WQ7p8) — break the UI on purpose
-  - [How a Solo Founder Ships Her Entire Product and Catches AI Slop](https://www.youtube.com/watch?v=yGnszpz8NAY) — design QA pass
-  - [39 Essential Claude Code Tricks in Just 17 Minutes](https://www.youtube.com/watch?v=hdFfDdPXRVk) — user A/B/admin attack, hidden states
-  - [You Need to Start Using Claude Code Like This](https://www.youtube.com/watch?v=LqgvLRF5O4k) — agent sign-in, lean CI tests
-  - [Security Audit Skill - Cloudflare's Agent Auditor (Full Tutorial)](https://www.youtube.com/watch?v=gcP6NnH2pPE) — six-phase audit, verifier agents
-  - [Useful AI Skills That'll Clean Your Slop](https://www.youtube.com/watch?v=e4fd9cG3N2Q) — lint config as a permanent gate, create-verification skill
-  - [How To Use GitHub Pull Requests For Beginners](https://www.youtube.com/watch?v=Dt8ghM0SR9U) — screenshot in the PR as a standing rule

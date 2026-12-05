@@ -2,7 +2,7 @@
 title: "Mathematically Perfect Typography for Web Design"
 link: https://www.youtube.com/watch?v=7sUUzOCv47U
 status: Filed
-note: "Toggle 5 checklist: one or two font families (was one), type scale, clamp(), line height; toggle 16 row on font count + Learn more"
+note: "Toggle 5 checklist: one or two font families (was one), type scale, clamp(), line height; toggle 16 row on font count + Learn more; Guide: 05-design-ui"
 added: 2026-11-29
 ---
 

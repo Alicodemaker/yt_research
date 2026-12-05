@@ -2,7 +2,7 @@
 title: "The Reality Of Freelance Dev in 2027..."
 link: https://www.youtube.com/watch?v=UCVEeaJiFng
 status: Filed
-note: "T13 price the outcome, rescue jobs"
+note: "T13 price the outcome, rescue jobs; Guide: 13-client-website-playbook"
 added: 2026-12-04
 ---
 

@@ -2,7 +2,7 @@
 title: "You Need to Start Using Claude Code Like This"
 link: https://www.youtube.com/watch?v=LqgvLRF5O4k
 status: Filed
-note: "Filed: toggle 10 (hello-world deploy, name the host), toggle 8 (agent sign-in, lean test suite replaces the old test bullet); rest already in guide."
+note: "Filed: toggle 10 (hello-world deploy, name the host), toggle 8 (agent sign-in, lean test suite replaces the old test bullet); rest already in guide; Guide: 08-testing-verification, 10-ship-deploy"
 added: 2026-12-04
 ---
 

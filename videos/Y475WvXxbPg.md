@@ -2,7 +2,7 @@
 title: "ChatGPT presents you something Otterly Cute…"
 link: https://www.youtube.com/watch?v=Y475WvXxbPg
 status: Filed
-note: "T5 illustration: reference image each message"
+note: "T5 illustration: reference image each message; Guide: 05-design-ui"
 added: 2026-12-01
 ---
 

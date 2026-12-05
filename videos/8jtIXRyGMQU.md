@@ -2,7 +2,7 @@
 title: "Spec Kit: How to Build Production-Ready Apps with AI Agents"
 link: https://www.youtube.com/watch?v=8jtIXRyGMQU
 status: Filed
-note: ""
+note: "Guide: 04-planning-specs — specify → clarify → plan → numbered tasks, one commit per step"
 added: 2026-11-24
 ---
 

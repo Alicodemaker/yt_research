@@ -2,7 +2,7 @@
 title: "EmDash + Astro: The CMS Combo That Could Power Your Next Site"
 link: https://www.youtube.com/watch?v=RTrbg5z_UBk
 status: Filed
-note: ""
+note: "Guide: 06-architecture-your-default-stack — Cloudflare's WordPress-style CMS for Astro, early look"
 added: 2026-11-24
 ---
 

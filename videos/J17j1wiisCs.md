@@ -2,7 +2,7 @@
 title: "Claude Code Built My Entire iOS App Company (Code to App Store)"
 link: https://www.youtube.com/watch?v=J17j1wiisCs
 status: Filed
-note: ""
+note: "Guide: 10-ship-deploy — Claude in Chrome doing the ops"
 added: 2026-11-24
 ---
 
