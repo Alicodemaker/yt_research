@@ -14,8 +14,8 @@
   Something the agent can test itself: tests pass, Lighthouse 100, a screenshot matching the mockup, a recording of the flow working, Greptile 5/5.
 - ▸ When should you start a fresh session?
   At about 50% of a 200k window (by ~120k tokens on 1M windows; house rule, not an official figure), when switching tasks, or after correcting Claude 2–3 times. Write a handoff first: why, what's next, which files.
-- ▸ What belongs in `CLAUDE.md` vs a skill vs docs?
-  `CLAUDE.md`: what Claude can't see in the code and needs every session. Skills: step-by-step workflows. Docs: everything else, linked from `brain.md`.
+- ▸ What belongs in `CLAUDE.md` vs a skill vs docs, and why keep `CLAUDE.md` / `AGENTS.md` short?
+  `CLAUDE.md`: what Claude can't see in the code and needs every session. It's sent with every message, so it costs tokens and a full context makes Claude follow rules worse. Skills: step-by-step workflows. Docs: everything else, linked from `brain.md`.
 - ▸ Why prefer a CLI over an MCP?
   MCP tool definitions load on demand by default (tool search); check the real cost with /context. A CLI still needs no server, is scriptable, and models know CLIs well.
 - ▸ What is greploop?
@@ -50,16 +50,12 @@
   Do the task by hand with Claude until it works → "review what you did and create a skill" → after failures, "update the skill so this doesn't happen again".
 - ▸ What actually makes learning stick?
   Producing: doing it without help, quizzes, explaining it back. Not rereading or watching.
-- ▸ Why is `Read` safe to allow, but `.env` still needs a deny rule?
-  Reading changes nothing on disk, but it puts the file's contents into Claude's context. Deny keeps secrets out completely.
+- ▸ Why is `Read` safe to allow, but `.env` and `.dev.vars` still need deny rules?
+  Reading changes nothing on disk, but it puts the file's contents into Claude's context. Deny keeps secrets out completely, and deny rules match exact file name patterns, so every new tool's secrets file has to be named.
 - ▸ Where does a real API key live in dev vs. production on Cloudflare?
   Dev: `.dev.vars` (git-ignored and denied). Production: Cloudflare dashboard → Variables and Secrets. In git: only `.dev.vars.example` with the names.
 - ▸ Plan mode vs. auto mode?
   Plan decides *what* to build (Claude can't edit). Auto decides *who approves* actions while building. Plan first, then auto: users reject 39% of plans but only 3% of single actions.
-- ▸ Why did `.dev.vars` need its own deny rule when `.env*` was already blocked?
-  Deny rules match exact file name patterns. Every new tool's secrets file has to be named.
-- ▸ Why keep `CLAUDE.md` / `AGENTS.md` short?
-  They're sent with every message: they cost tokens, and a full context makes Claude follow rules worse. Big things go in docs, read when needed.
 - ▸ `AGENTS.md` vs `CLAUDE.md`?
   `AGENTS.md` = shared rules for any AI tool. `CLAUDE.md` = `@AGENTS.md` + Claude-only lines. Use the `@` import, not a symlink (breaks on Windows).
 - ▸ Claude wrote "ApS" and "CMS out of scope" into the docs on its own. What's the pattern, and the fix?

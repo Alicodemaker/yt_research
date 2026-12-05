@@ -77,14 +77,4 @@
   - Shipped: ... (PR link)
   - Next: ...
   ```
-- ▸ ✅ Pre-launch checklist
-  - [ ] Security review (OWASP Top 10 + dependency audit) done and fixed
-  - [ ] Secrets only in server env vars; nothing sensitive in the browser's network tab
-  - [ ] Lighthouse 90–100 on key pages, mobile checked
-  - [ ] Analytics, error tracking and emails tested
-  - [ ] Google/Apple sign-in works
-  - [ ] Legal pages + cookie banner, read by a human
-  - [ ] SEO: titles, descriptions, OG images, sitemap, robots.txt, llms.txt
-  - [ ] Spending caps and budget alerts on every paid service
-  - [ ] Backups / export of data possible
-  - [ ] Custom domain + HTTPS
+- ▸ ✅ Pre-launch checklist: the launch items are in toggle 11 and the security items in toggle 18. Also check: Lighthouse 90–100 on key pages, backups/export of data possible, custom domain + HTTPS.

@@ -1,57 +1,44 @@
 # yt channels
 
 - [https://www.youtube.com/@rasmic/videos](https://www.youtube.com/@rasmic/videos)
-  - talks abt really intresting ai stuff and he knows his stuff, one of the most important channels to follow especially to learn abt ai tools and workflows
-  - **#1 Core:** full workflow (isolate, build, prove, ship), free skills on GitHub, system design and UI design.
+  - **#1 Core:** full workflow (isolate, build, prove, ship), free skills on GitHub, system design and UI design. One of the most important channels to follow for AI tools and workflows.
 - [https://www.youtube.com/@raroque/videos](https://www.youtube.com/@raroque/videos)
-  - one of the best channels to follow a real app coder in his ai journey, his tips feel authentic and his vids are engaging
   - **#2 Core:** real app builder workflow with testing, code review, launching and design polish.
 - [https://www.youtube.com/@BuildwithOmar/videos](https://www.youtube.com/@BuildwithOmar/videos)
-  - design focused vids around using ai to build apps
   - **#3 Core:** design side, including design systems in Claude Code, brand guideline files and boss/worker agents.
 - [https://www.youtube.com/@orcdev/videos](https://www.youtube.com/@orcdev/videos)
-  - talks in depth abt design using ai, very beneficial for our use case
   - **#4 Core (design):** UI with AI and the tools around it: shadcn/ui and component libraries (first looks at new releases), UI SDK for agents, open-source design and dev tools, Next.js dashboards. Ras Mic: "anything UI related, he's a great resource". Free newsletter at [orcdev.com](https://orcdev.com/) (in text → sources). Since Oct 2026 he works at Neon (developer experience), so his Neon tips come from his employer; many videos are sponsored (shadcn blocks, Cloudways, Vercel).
 - [https://www.youtube.com/@edmundyong/videos](https://www.youtube.com/@edmundyong/videos)
-  - goes over his journey and setup as a ai coder sometimes vlog style, one of the more important ones
   - **#5 Core:** Claude Code setups and tips.
 - [https://www.youtube.com/@nateherk/videos](https://www.youtube.com/@nateherk/videos)
-  - **#6 Core (raised 2026-12-04, your call):** Claude Code from setup to selling, including a 10-hour course. 7 of his videos were already in yt vids. His Snagtime repo is a reference project (text → workflows).
+  - **#6 Core (raised 2026-12-04, your call):** Claude Code from setup to selling, including a 10-hour course. His Snagtime repo is a reference project (text → workflows).
 - [https://www.youtube.com/@indydevdan/videos](https://www.youtube.com/@indydevdan/videos)
-  - advanced ai tutorials abt structure and ai engineering
   - **#7 Strong support:** advanced agentic engineering, like prompts, worktrees and how agents are set up.
 - [https://www.youtube.com/@simonscrapes/videos](https://www.youtube.com/@simonscrapes/videos)
-  - covers claude code exclusively and only does claude code tips + jev
   - **#8 Strong support:** covers only Claude Code, with clear explanations.
 - [https://www.youtube.com/@iamseankochel/videos](https://www.youtube.com/@iamseankochel/videos)
-  - covers ai tools and workflows, his content feels more focused
   - **#9 Strong support:** spec-driven development (OpenSpec).
 - [https://www.youtube.com/@briancasel/videos](https://www.youtube.com/@briancasel/videos)
-  - actionable tips type of videos where each video goes into a specific topic
   - **#10 Strong support:** specs and running several agents at once.
 - [https://www.youtube.com/@leonvanzyl/videos](https://www.youtube.com/@leonvanzyl/videos)
-  - covers ai news and sometimes tuts
   - **#11 Strong support:** start, review and deploy skills for web apps.
 - [https://www.youtube.com/@mattpocockuk/videos](https://www.youtube.com/@mattpocockuk/videos)
   - **#12 Strong support:** the mattpocock/skills workflow (grill-me, prototype, TDD, specs), which the yt-research repo already uses. Short and practical.
 - [https://www.youtube.com/@colemedin/videos](https://www.youtube.com/@colemedin/videos)
   - **#13 Strong support:** software factories, context engineering and running agents like an engineering team. Pairs with IndyDevDan.
 - [https://www.youtube.com/@nimrodnnagy/videos](https://www.youtube.com/@nimrodnnagy/videos)
-  - interesting ai workflow vids and explains ai concepts bueatifully
   - **#14 Strong support:** clear, short explainers of AI concepts (prompt caching, model picks, Claude Code features) and his multi-agent setup with T3 Code across several computers.
 - [https://www.youtube.com/@timgabe/videos](https://www.youtube.com/@timgabe/videos)
-  - **#15 Strong support (design):** app psychology, premium feel, retention and paywalls. 3 videos already in yt vids.
+  - **#15 Strong support (design):** app psychology, premium feel, retention and paywalls.
 - [https://www.youtube.com/@uxpeak/videos](https://www.youtube.com/@uxpeak/videos)
-  - **#16 Strong support (design):** bad-vs-great UX/UI redesign breakdowns. 3 videos already in yt vids.
+  - **#16 Strong support (design):** bad-vs-great UX/UI redesign breakdowns.
 - [https://www.youtube.com/@malewiczhype/videos](https://www.youtube.com/@malewiczhype/videos)
-  - **#17 Strong support (design):** a senior designer on designing with AI and avoiding AI slop. 2 videos already in yt vids.
+  - **#17 Strong support (design):** a senior designer on designing with AI and avoiding AI slop.
 - [https://www.youtube.com/@wyattfeaster/videos](https://www.youtube.com/@wyattfeaster/videos)
   - **#18 Strong support (design):** short videos on why apps feel cheap or premium, based on studying real apps.
 - [https://www.youtube.com/@kolejain/videos](https://www.youtube.com/@kolejain/videos)
-  - talks abt ux and ui design details in a very engaging way, important to keep generated ui up to a perfect standard
-  - **#19 Strong support (design):** short UI/UX explainers, including what vibe coding can't fix about your website.
+  - **#19 Strong support (design):** short UI/UX explainers, including what vibe coding can't fix about your website. Important for keeping generated UI to a perfect standard.
 - [https://www.youtube.com/@madebychip.design/videos](https://www.youtube.com/@madebychip.design/videos)
-  - a senior designer who has a very engaging teaching approach and gives insight into how to use ai as a designer
   - **#20 Strong support (design):** Chip Dong Lim (Made by Chip). Designing with AI agents: spotting AI slop, turning a captured site into a design system (Paper + Claude Code), and the "Builder Series" / Agentic Design Workflows playlist where designers show their real setups (Paper, Silt, Lunagraph, Conductor). Start with "Why All AI-Generated Websites Look the Same (And How to Fix It)". Discloses ambassador codes (Lunagraph); site and workbooks in text → sources.
 - [https://www.youtube.com/@paytonclarksmith/videos](https://www.youtube.com/@paytonclarksmith/videos)
   - **#21 Strong support (websites):** building client websites with Claude that look good, plus selling web design.
@@ -62,28 +49,20 @@
 - [https://www.youtube.com/@fluxacademy/videos](https://www.youtube.com/@fluxacademy/videos)
   - **#24 Strong support (websites):** web design as a business (real proposals, pricing) plus AI site building with Relume.
 - [https://www.youtube.com/@Corbin_Brown/videos](https://www.youtube.com/@Corbin_Brown/videos)
-  - short beginner friendly ai coding tutorials, posts almost daily
   - **#25 Occasionally useful:** quick project-based builds and AI coding tool walkthroughs.
 - [https://www.youtube.com/@StefanRows/videos](https://www.youtube.com/@StefanRows/videos)
-  - goes into workflows and interesting ideas
-  - **#26 Occasionally useful.**
+  - **#26 Occasionally useful.** Goes into workflows and interesting ideas.
 - [https://www.youtube.com/@Wanderloots/videos](https://www.youtube.com/@Wanderloots/videos)
-  - workflow type videos tho theres no specific theme
   - **#27 Occasionally useful:** mostly Google AI Studio, not Claude Code.
 - [https://www.youtube.com/@nicksaraev/videos](https://www.youtube.com/@nicksaraev/videos)
-  - covers more interesting ideas abt ai in general showing workflows and tuts and sometimes in creative ideas
   - **#28 Occasionally useful:** long courses, good as a reference.
 - [https://www.youtube.com/@GregIsenberg/videos](https://www.youtube.com/@GregIsenberg/videos)
-  - covers ai news but also has workflows and tuts
   - **#29 Occasionally useful:** mainly for guest episodes, like the ones with Ras Mic and Raroque.
 - [https://www.youtube.com/@LiamOttley/videos](https://www.youtube.com/@LiamOttley/videos)
-  - covers ai tuts, tools and workflows
-  - **#30 Occasionally useful.**
+  - **#30 Occasionally useful.** Covers ai tuts, tools and workflows.
 - [https://www.youtube.com/@elie2222/videos](https://www.youtube.com/@elie2222/videos)
-  - goes over interesting ai tools and has some interesting ideas like opensource dots
-  - **#31 Occasionally useful.**
+  - **#31 Occasionally useful.** Goes over interesting ai tools and has some interesting ideas like opensource dots.
 - [https://www.youtube.com/@Itssssss_Jack/videos](https://www.youtube.com/@Itssssss_Jack/videos)
-  - polished claude code + automation vids, lots of free/cheap claude code and website building angles
   - **#32 Occasionally useful:** Claude Code and Claude Design for websites, plus n8n and agency content.
 - [https://www.youtube.com/@peteryangyt/videos](https://www.youtube.com/@peteryangyt/videos)
   - **#33 Occasionally useful:** interviews with builders and Claude Design walkthroughs.
@@ -94,19 +73,7 @@
 - [https://www.youtube.com/@designcourse/videos](https://www.youtube.com/@designcourse/videos)
   - **#36 Occasionally useful (design):** UI design classics plus Claude Design without slop and creative MCPs.
 - [https://www.youtube.com/@enricotartarotti/videos](https://www.youtube.com/@enricotartarotti/videos)
-  - talks abt ux design and how ui tricks people in a documentary style
   - **#37 Occasionally useful (design):** documentary deep dives on why interfaces work (Linear, animations, text, messaging, notifications). Builds taste and UX understanding, not how-to.
 - [https://www.youtube.com/@kevinpowell/videos](https://www.youtube.com/@kevinpowell/videos)
   - **#38 Occasionally useful (fundamentals):** modern CSS, weekly. Good for L3/L4 and for checking the CSS Claude writes.
-- [https://www.youtube.com/@rileybrownai/videos](https://www.youtube.com/@rileybrownai/videos)
-  - covers tools in a news format, more for info than tips
-  - **#39 Not about workflow:** news.
-- [https://www.youtube.com/@marc-lou/videos](https://www.youtube.com/@marc-lou/videos)
-  - vlog style content abt his journey as an ai coder
-  - **#40 Not about workflow:** vlogs and founder stories.
-- [https://www.youtube.com/@starterstory/videos](https://www.youtube.com/@starterstory/videos)
-  - stories abt founders starting ai business
-  - **#41 Not about workflow:** founder stories.
-- [https://www.youtube.com/@codyschneiderx/videos](https://www.youtube.com/@codyschneiderx/videos)
-  - covers ai marketing content
-  - **#42 Not about workflow:** marketing.
+- **#39–42 Not about workflow:** [Riley Brown](https://www.youtube.com/@rileybrownai/videos) (#39, news) · [Marc Lou](https://www.youtube.com/@marc-lou/videos) (#40, vlogs and founder stories) · [Starter Story](https://www.youtube.com/@starterstory/videos) (#41, founder stories) · [Cody Schneider](https://www.youtube.com/@codyschneiderx/videos) (#42, marketing)

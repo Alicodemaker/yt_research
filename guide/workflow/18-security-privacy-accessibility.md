@@ -67,12 +67,10 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Free Managed Ruleset (WAF) turned on
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
 **Dependencies** (OWASP A03:2025, Software Supply Chain)
-- [ ] Every package the AI adds is real and correctly spelled; lockfile committed; `npm audit` clean
-- [ ] CI/deploy uses `npm ci` + `npm audit --audit-level=high` ([npm](../sources.md#npm-audit-ci--lockfiles))
+- [ ] Every package the AI adds is real and correctly spelled; lockfile committed; CI/deploy uses `npm ci` + `npm audit --audit-level=high`, clean ([npm](../sources.md#npm-audit-ci--lockfiles))
 **Accessibility, privacy & legal** ([WCAG + EAA](../sources.md#wcag-22--eu-accessibility-act) · [cookies](../sources.md#danish-cookie-rules-datatilsynet))
 - [ ] WCAG 2.2 AA; check with axe
-- [ ] Auto-motion over 5 s has a pause control, or is a decorative marquee with hover/focus pause + reduced-motion static row
-- [ ] Dropdown menus open on click, tap or focus, not hover only (or the menu is flat)
+- [ ] Motion and hover rules (pause control over 5 s, marquee exception, no hover-only menus): see the lead-gen rules in toggle 13
 - [ ] EU Accessibility Act: applies only to listed consumer services (e-commerce, banking, e-books, electronic communications, audiovisual media, passenger transport). Microenterprises (under 10 staff and ≤ €2M turnover or balance sheet) are exempt under Art. 4(5). WCAG 2.2 AA is our standard either way
 - [ ] Consent before any cookie that isn't technically necessary (statistics, marketing), per Datatilsynet; Cloudflare Web Analytics collects no personal data
 - [ ] Every US service on the site (embeds, fonts, forms, analytics) is on the DPF participant list, or EU-hosted instead. Embeds and statistics that set cookies or similar need consent: you're responsible for what you embed

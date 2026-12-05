@@ -10,7 +10,7 @@
 - **Ask for a deployment sheet:** what was set up, where, and what it costs per month.
 - **Budget alerts and hard spending caps on day one**, for hosting, AI APIs and email. Set a spend limit on every AI provider API key. When a host reports an incident, rotate all keys stored there (Railway, 21 Oct 2026: environment variables were decrypted and the attacker searched for AI provider keys).
 - **Hosting cheat sheet:** static and client sites → Cloudflare Workers with static assets (Cloudflare now recommends Workers over Pages for new projects) · apps → Vercel (Pro for anything commercial) · always-on servers, bots, workers → Railway.
-- After merge: delete the worktree, then the branch. After a squash merge `git branch -d` refuses (the commits differ), so `git branch -D` is expected once the PR shows merged. Force pushes are blocked by your hook, so update a pushed branch with `git merge origin/main`, not rebase. After merging on GitHub your local `main` is still the old version: switch to it and `git pull origin main` (or ask the agent). Delete merged branches on GitHub too; agents leave dozens of dead branches and PRs behind. A worktree with untracked files: check `git status --porcelain --ignored` first, then `git worktree remove --force`.
+- After merge: delete the worktree, then the branch (and the merged branch on GitHub). After a squash merge `git branch -d` refuses, so `git branch -D` is expected once the PR shows merged. Your local `main` is still old: switch to it and `git pull origin main`. Force pushes are blocked by your hook, so update a pushed branch with `git merge origin/main`, not rebase. A worktree with untracked files: check `git status --porcelain --ignored` first, then `git worktree remove --force`.
 - **Cloudflare Workers:** Workers Builds deploy from main; branch previews via `npx wrangler preview` with `"previews": {}` in `wrangler.jsonc`. Secrets go in the Worker's runtime **Secrets** (type Secret), never in Build variables. Plain dashboard vars can be wiped on deploy unless `keep_vars` is set, so keep non-secret vars in `wrangler.jsonc`. In `_headers`, keep all headers for a path in one block (splitting them dropped the noindex header once) and curl the headers after every change.
 - **Live means merged to main:** a local commit or an unmerged branch is not live; ask Claude whether it's live and let it check the deploy.
 - **www → bare domain:** attach both to the Worker, then add one Cloudflare redirect rule from www to the bare domain.
@@ -23,5 +23,3 @@
 - ▸ ⚠️ Pitfalls
   - Chaining `git push` after a test command without checking its exit code: a failing test got pushed. Add a git pre-push hook that runs the tests.
   - Netlify's free plan: when the credits run out, all sites go down.
-  - Testing remote MCP or OAuth on a temporary domain — it needs a real domain.
-  - AI-written privacy policy and terms published without a human reading them.
