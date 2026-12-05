@@ -36,11 +36,13 @@
 - **Make it try to break in instead of asking "is it secure?"** Launch three subagents logged in as user A, user B and an admin. User A tries to read user B's data and reach admin pages. Each hole needs proof; fix them all, then re-run (Nate Herk).
 - **Deep security audit with Cloudflare's skill** (Cloudflare; walkthrough by the video's creator): see AI Skills → security-audit. Ideas worth copying into any audit prompt: a finding counts only with a source trace and a result someone observed; a hunch goes to "needs validation", not "critical" (open that list first); a fresh agent that never saw the hunt tries to disprove each finding; never treat one clean run as a clean codebase, run it twice on the part that worries you. It only runs the target's code inside an OS sandbox and refuses without one. It never edits your code: review its suggested fixes as feature changes too. Use it as an occasional sweep (hours, real cost), not on every PR; keep `npm audit` for dependencies, its sandbox has no network.
 - **Your QA walk:** after a batch of work, Claude writes a step-by-step QA plan; you walk it and log every defect as its own task for an agent to fix while you keep testing.
+- Full-app QA: Claude writes a test plan for every page and feature, runs it, and reports.
 - **Find the hidden states.** Prompt: "Find all the implicit state machines in my app (loading, halfway through checkout, error, signed out), then improve them for users, developers and agents without breaking anything." Bugs hide in modes nobody planned (Nate Herk; the "over a million views" claim not checked).
 **You still**
 - Click through every feature yourself before merging.
 - **Watch five real people use it:** hand your phone or laptop to someone who has never seen the app, say nothing, don't ask them to explain (they will say it's great), and note where they hesitate or get stuck. Fix, then run it again with new people. You know too much about your own product to see these problems yourself. Before designing, write down the one number you want to move and test two versions against it instead of voting. (Brutally Honest Advice About App Design in 18 Minutes)
 - Use the product for real. Real use finds edge cases tests miss.
+- **Reproduce before you fix:** prove the bug exists (a failing sample, a screenshot, a number), fix the cause, then run the same check again to prove it's gone.
 - **Comparing speed (Lighthouse):** clean builds of main and the branch, runs interleaved in the same sitting, compare medians. Numbers drift about 0.1 s between sittings, so isolate variants before chasing a small difference.
 **Definition of done**
 - [ ] Acceptance criteria from the plan are met

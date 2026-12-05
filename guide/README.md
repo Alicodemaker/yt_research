@@ -52,6 +52,7 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 - [Text](resources/01-text.md)
 - [AI tools](resources/02-ai-tools.md)
 - [Client OS starting prompt](resources/03-client-os-starting-prompt.md)
+- [Design recipes](resources/design-recipes.md)
 
 ## How this guide works
 

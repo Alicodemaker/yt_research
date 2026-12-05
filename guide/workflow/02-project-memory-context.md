@@ -24,6 +24,7 @@
 - **Two ways skills save tokens:** (1) a rare job's checklist (e.g. "add a product", 86 lines) goes in a skill, not in `CLAUDE.md`, which is sent with every message; add `disable-model-invocation: true` to the skill's header so it only runs when you type `/name`. (2) A skill can carry a script, so sums and checks run on your machine and Claude reads only the result ("42 sales, up from 38"), not every row.
 - **Docs:** everything else, linked from `brain.md`.
 **How to grow it**
+- When Claude makes the same mistake 2–3 times, tell it: *"Add this to* *`CLAUDE.md`* *so it works next time on a fresh instance."*
 - **Make skills from real runs:** walk Claude through a task by hand until it works → *"Review what you did and create a skill."* → when it fails later → *"Update the skill so this doesn't happen again."*
 - **A skill holds corrections, not the whole process:** run the job once without a skill, note only what Claude got wrong, and put that in. Skills for things Claude already does well add nothing. Write it well: reference files one level deep, a checklist for long processes, a validate-and-fix step, exact scripts for fragile steps and loose text for judgement calls.
 - **Test skill packs against plain Claude** before keeping them. In one creator's test most popular packs did no better than a same-length dummy file.
