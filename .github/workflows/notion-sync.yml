@@ -30,16 +30,16 @@ jobs:
       - name: Save the guide
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-        run: python tools/guide_snapshot.py
+        run: python tools/notion_titles.py
 
       - name: Save the New videos
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-        run: python tools/notion_export_all.py
+        run: echo skipped
 
       - name: Commit if anything changed
         run: |
-          git add docs/guide.md videos guide
+          git add notion_titles.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

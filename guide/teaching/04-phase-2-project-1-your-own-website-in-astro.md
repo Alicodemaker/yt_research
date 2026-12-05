@@ -1,0 +1,31 @@
+# 🔵 **Phase 2 · Project 1: your own website in Astro** (about weeks 2–3)
+
+> 🌐 **Project:** your own freelance/agency website. It's real, you'll use it to win clients, and it's the exact process you'll repeat for client sites.
+- ▸ **L4 · Astro basics** · 2–3 h
+  - **Goal:** your first framework: pages, layouts, components, props, Tailwind, content collections.
+  - **Guide toggles:** 6
+  - **Watch:** —
+  - **Do with Claude:** Claude sets up the project; you go file by file with "explain like I'm learning Astro".
+  - **Do alone (no AI):** build one new section component yourself, no AI. Claude grades it, then optimizes it and shows what changed and why.
+  - **Done when:** you can explain what every folder in the project does.
+- ▸ **L5 · The design-system loop** · 3–4 h
+  - **Goal:** a site that doesn't look AI-made.
+  - **Guide toggles:** 5
+  - **Watch:** [How I Build Beautiful UIs with AI](https://www.youtube.com/watch?v=H1l66NhU-_8) · [Building beautiful UI using AI](https://www.youtube.com/watch?v=vpU9lZY69O4)
+  - **Do with Claude:** inspiration → design system from a screenshot → homepage → 3 variants → pick one → freeze it into `docs/design-system.md`.
+  - **Do alone (no AI):** review a page with the craft checklist and write down 5 fixes before Claude does.
+  - **Done when:** a design system in the repo and a homepage you're proud of.
+- ▸ **L6 · Build & verify your site** · 3–5 h
+  - **Goal:** the build → verify loop.
+  - **Guide toggles:** 7, 8
+  - **Watch:** [How I Run 6 Coding Agents at Once](https://www.youtube.com/watch?v=dDeoblrGRGM)
+  - **Do with Claude:** one worktree per page, Claude verifies each page in Chrome on desktop and mobile, then a Lighthouse /goal and an audit with web-design-guidelines + web-quality-skills.
+  - **Do alone (no AI):** write the prompt for one page yourself using the template, including the finish line.
+  - **Done when:** all pages built, Lighthouse 95+ on mobile.
+- ▸ **L7 · Ship your site** · 2–3 h
+  - **Goal:** go live like a pro.
+  - **Guide toggles:** 10, 13
+  - **Watch:** [Your AI App Isn't Finished Until You Do This](https://www.youtube.com/watch?v=tqi4cTZZWzQ)
+  - **Do with Claude:** GitHub → Cloudflare Workers, Pages CMS, your domain, SEO basics, the [specification.website](http://specification.website/) checklist.
+  - **Do alone (no AI):** change some text through the CMS and watch it deploy.
+  - **Done when:** your site is live on your own domain.

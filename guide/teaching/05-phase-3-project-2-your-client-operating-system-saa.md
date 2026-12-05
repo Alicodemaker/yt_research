@@ -1,0 +1,45 @@
+# 🟣 **Phase 3 · Project 2: your Client Operating System (SaaS)** (about weeks 4–8)
+
+> 🧩 **Project:** the Client Operating System (*text → workflow: client operating system*), in Next.js + Convex. You'll run your freelance business from it, and it teaches every part of a real SaaS.
+- ▸ **L8 · Plan like a pro** · 2–3 h
+  - **Goal:** a spec good enough that the build goes smoothly.
+  - **Guide toggles:** 4
+  - **Watch:** [Claude Code Clearly Explained](https://www.youtube.com/watch?v=zxMjOqM7DFs) · [I stopped using plan mode.](https://www.youtube.com/watch?v=krhkmockjCM)
+  - **Do with Claude:** the AskUserQuestion interview → `SPEC.md` → `ROADMAP.md` in phases → plans with "not doing" + "how we verify".
+  - **Do alone (no AI):** write the acceptance criteria for 3 features yourself.
+  - **Done when:** spec and roadmap you'd hand to a developer with confidence.
+- ▸ **L9 · Next.js + TypeScript fundamentals** · 3–4 h
+  - **Goal:** read and understand a Next.js app: routes, components, server vs client code, forms, TypeScript types.
+  - **Guide toggles:** 6
+  - **Watch:** —
+  - **Do with Claude:** Claude builds the app shell (Today, Pipeline, Client pages) and explains each file as you go.
+  - **Do alone (no AI):** add a page and a component yourself, no AI.
+  - **Done when:** you pass the examiner quiz on Next.js basics.
+- ▸ **L10 · Data & login** · 3–4 h
+  - **Goal:** own your data model; set up login properly.
+  - **Guide toggles:** 6
+  - **Watch:** [System Design Overview (Pluto part)](https://www.youtube.com/watch?v=4jy0T98dYoI)
+  - **Do with Claude:** design the tables (clients, projects, tasks…) on paper first, then the Convex schema; add login with Google sign-in.
+  - **Do alone (no AI):** add one new field all the way from the database to the screen yourself.
+  - **Done when:** you can explain where every piece of data lives and who is allowed to read it.
+- ▸ **L11 · The build loop ×3** · 6–10 h
+  - **Goal:** make the full loop a habit.
+  - **Guide toggles:** 7, 8, 9
+  - **Watch:** [The 4-Step Agentic Engineering Workflow](https://www.youtube.com/watch?v=8rEAkEvhhcQ) · [I ship more than you](https://www.youtube.com/watch?v=Ju81iK_5OD8)
+  - **Do with Claude:** 3 features, each: worktree → plan → HTML mockup → build → verify with proof → pr-review subagent → PR → greploop if risky → merge.
+  - **Do alone (no AI):** run the 3rd feature completely by yourself; I only read the log afterwards.
+  - **Done when:** 3 merged PRs, each with proof and a clean review (Greptile 4/5+ on the risky ones, the rest checked by you).
+- ▸ **L12 · Payments, email & security** · 3–5 h
+  - **Goal:** the parts where mistakes cost money.
+  - **Guide toggles:** 6, 12, 17
+  - **Watch:** [How to Actually Build & Sell Software with AI (security part)](https://www.youtube.com/watch?v=l8ywUsEJ2XQ)
+  - **Do with Claude:** Stripe in test mode, Resend emails, then an OWASP Top 10 review.
+  - **Do alone (no AI):** try to break your own app: check the browser's network tab for leaked keys or data you shouldn't see.
+  - **Done when:** the security review is clean and you can explain why.
+- ▸ **L13 · Launch & monitor** · 2–3 h
+  - **Goal:** know what's happening in your app without checking manually.
+  - **Guide toggles:** 11
+  - **Watch:** [Things I ALWAYS Do Before Launching New Apps](https://www.youtube.com/watch?v=MnF-zJhyUtE)
+  - **Do with Claude:** PostHog, Sentry, staging + production on Vercel, a scheduled daily error-triage task.
+  - **Do alone (no AI):** write the pre-launch checklist results yourself.
+  - **Done when:** you're using the app for your real clients.
