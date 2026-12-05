@@ -1,0 +1,129 @@
+{
+ "3fd0409facda81c8926ff53abd63b6e2": {
+  "error": "Not found: /pages/3fd0409facda81c8926ff53abd63b6e2. Share that page or database with the integration"
+ },
+ "4250409facda81029d55e92e0ce0b5e4": {
+  "title": "MDN HTTP Observatory (header scanner)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81168a16fd607cba4d70": {
+  "title": "npm: audit, ci & lockfiles",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda811da0dbcdb37aae7ac8": {
+  "title": "Cloudflare: DNSSEC & CAA records",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81258d7fee9131d1ff10": {
+  "title": "Astro: environment variables & secrets",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8125ab8af6abbc3d499e": {
+  "title": "Cloudflare: Turnstile, WAF, rate limiting, HSTS",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8147a376c2aeac8a9177": {
+  "title": "Astro: Actions & set:html",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda814da781eb8d21838be6": {
+  "title": "Cloudflare: Workers headers & secrets",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8158ae30fb95e455714e": {
+  "title": "MDN: Subresource Integrity (SRI)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda815bb00ef5c98d66b95b": {
+  "title": "Simply.com: domain, DNS, email & account security",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda816ca5eee59c9e4efb96": {
+  "title": "WCAG 2.2 + EU Accessibility Act",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda816ea531dec021477db6": {
+  "title": "web.dev: Core Web Vitals",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8171af75d9cb034f07dc": {
+  "title": "Cloudflare: email anti-spoofing (SPF, DKIM, DMARC)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81768a4bc222ed4ab473": {
+  "title": "Astro: middleware (headers for server-rendered pages)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda817d9b11f281197124f0": {
+  "title": "GitHub: Dependabot & secret scanning push protection",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8185b344f79d8a061b63": {
+  "title": "OWASP: Top 10:2025 & HTTP headers",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda818b91bbf6fcae86bb14": {
+  "title": "Danish cookie rules (Datatilsynet)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda818d860eff37ddcb0339": {
+  "title": "RFC 9116: security.txt",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda8191b74dccfad7c85246": {
+  "title": "Pages CMS: safe setup for client editing",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81968a49c49dc53e0f83": {
+  "title": "Cloudflare Workers: deploys, previews & custom domains",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81a4981aff0960f3e150": {
+  "title": "Hostinger: domain, DNS, email & account security",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81bab669db8be9caf11c": {
+  "title": "Gmail: third-party accounts (POP, Gmailify, Send as) ending",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81c0b3a6c027a1c723f2": {
+  "title": "GitHub Actions: security hardening",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81c3b2a2eee49dc93a66": {
+  "title": "Punktum dk: .dk ownership, MitID & resellers (from 1 July 2026)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81dbbdacf0696c2efa60": {
+  "title": "Astro: security config (checkOrigin, CSP)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81dfb3eddcaae4e96996": {
+  "title": "Cloudflare Email Routing (forwarding) & Email Sending",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4250409facda81e4ba5bce025e4667ab": {
+  "title": "Datatilsynet: transfers to the US (Data Privacy Framework)",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4270409facda813ab149c6d884b79926": {
+  "title": "Keystatic: Git-based CMS, storage modes & Astro setup",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4270409facda8157921ec6da344d46be": {
+  "title": "Sveltia CMS: Git-based CMS, sign-in & setup",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4270409facda8194a917c40513520f35": {
+  "title": "Sanity: hosted CMS, Studio & Astro integration",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4270409facda81b99fffcb68cbe2fc31": {
+  "title": "Strapi: self-hosted headless CMS, roles & API tokens",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ },
+ "4270409facda81cea32ee2d05f1b6beb": {
+  "title": "Payload: app framework CMS, hosting & access control",
+  "database": "4250409f-acda-81a6-a718-cc377ff8b1f8"
+ }
+}
