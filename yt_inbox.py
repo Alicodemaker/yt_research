@@ -1,33 +1,34 @@
-"""File YouTube transcripts into the Notion "🎬 YT videos" database, straight from the clipboard.
+"""Save YouTube transcripts into this repo's videos/ folder, straight from the clipboard.
 
 Start it, copy videos with the "Copy YouTube Transcript" Chrome extension (it copies
-"Title: ...", "URL: ...", a blank line, then the transcript), and each one is filed as a
-database page with Status "New". Press Q (or close the window) to stop.
+"Title: ...", "URL: ...", a blank line, then the transcript), and each one is saved as
+videos/<video id>.md with status: New, through the GitHub API (no git needed).
+Press Q (or close the window) to stop.
 
-    Double-click yt_notion.py on the Desktop, or run:
-    python "%USERPROFILE%\\Desktop\\yt_notion.py"
+    Double-click yt_inbox.py on the Desktop, or run:
+    python "%USERPROFILE%\\Desktop\\yt_inbox.py"
 
-Needs the NOTION_TOKEN environment variable (your Notion integration's secret), and the
-database must be shared with that integration (database ⋯ → Connections). Windows only.
-Uses only the Python standard library.
+Needs the YT_GITHUB_TOKEN environment variable: a GitHub fine-grained token for the
+yt_research repo only, with Contents: Read and write. Windows only. Standard library only.
 """
+import base64
+import datetime
 import json
 import os
 import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
-DATABASE_ID = "4210409facda81eb8947d0eec51e254d"   # 🎬 YT videos, on the Build with AI page
-NOTION = "https://api.notion.com/v1"
-NOTION_VERSION = "2022-06-28"
-CHUNK = 2000       # Notion's limit for one piece of text
-PER_BLOCK = 100    # pieces per code block
+REPO = "Alicodemaker/yt_research"
+BRANCH = "main"
+GITHUB = "https://api.github.com"
 TAKE_FOCUS = False  # True: the window also takes the keyboard (then click back into Chrome to copy the next one)
 
 
-class NotionError(Exception):
+class GitHubError(Exception):
     pass
 
 
@@ -51,62 +52,63 @@ def parse(text):
     return re.sub(r"\s+", " ", title.group(1)), f"https://www.youtube.com/watch?v={vid}", transcript
 
 
-def code_blocks(transcript):
-    """The transcript as Notion code blocks, split to fit Notion's size limits."""
-    pieces = [transcript[i:i + CHUNK] for i in range(0, len(transcript), CHUNK)]
-    blocks = []
-    for i in range(0, len(pieces), PER_BLOCK):
-        rich = [{"type": "text", "text": {"content": p}} for p in pieces[i:i + PER_BLOCK]]
-        blocks.append({"object": "block", "type": "code",
-                       "code": {"language": "plain text", "rich_text": rich}})
-    return blocks
+def video_file(title, url, transcript, added):
+    """The text of videos/<id>.md."""
+    return (f"---\ntitle: {json.dumps(title, ensure_ascii=False)}\nlink: {url}\nstatus: New\n"
+            f'note: ""\nadded: {added}\n---\n\n{transcript}\n')
 
 
-def file_video(text, api):
-    """File one copied video. Returns a message line, or None if the text isn't a transcript."""
+def status_of(text):
+    m = re.search(r"^status:[ \t]*(.*?)\s*$", text, re.M)
+    return m.group(1) if m else ""
+
+
+def file_video(text, api, today=None):
+    """Save one copied video. Returns a message line, or None if the text isn't a transcript."""
     parsed = parse(text)
     if not parsed:
         return None
     title, url, transcript = parsed
     words = f"{len(transcript.split()):,} words"
-    found = api("POST", f"/databases/{DATABASE_ID}/query",
-                {"filter": {"property": "Link", "url": {"equals": url}}})["results"]
-    if found:
-        page = found[0]
-        status = (page["properties"]["Status"]["select"] or {}).get("name")
-        if status != "No transcript":
-            return f"- Skipped, already in the database: {title}"
-        api("PATCH", f"/blocks/{page['id']}/children", {"children": code_blocks(transcript)})
-        api("PATCH", f"/pages/{page['id']}", {"properties": {"Status": {"select": {"name": "New"}}}})
+    path = f"/repos/{REPO}/contents/videos/{video_id(url)}.md"
+    existing = api("GET", f"{path}?ref={BRANCH}")
+    body = {"branch": BRANCH,
+            "content": base64.b64encode(video_file(title, url, transcript,
+                                                   today or datetime.date.today().isoformat()).encode()).decode()}
+    if existing:
+        old = base64.b64decode(existing["content"]).decode("utf-8")
+        if status_of(old) != "No transcript":
+            return f"- Skipped, already in the repo: {title}"
+        api("PUT", path, {**body, "sha": existing["sha"], "message": f"Transcript added: {title}"})
         return f"✓ Transcript added: {title} ({words})"
-    api("POST", "/pages", {
-        "parent": {"database_id": DATABASE_ID},
-        "properties": {
-            "Name": {"title": [{"text": {"content": title[:CHUNK]}}]},
-            "Link": {"url": url},
-            "Status": {"select": {"name": "New"}},
-        },
-        "children": code_blocks(transcript),
-    })
+    api("PUT", path, {**body, "message": f"Video added: {title}"})
     return f"✓ Added: {title} ({words})"
 
 
-# ---------- Notion API and Windows clipboard (run on the PC) ----------
+# ---------- GitHub API and Windows clipboard (run on the PC) ----------
 
 def api(method, path, body=None):
+    """One GitHub call. A GET of a missing file returns None."""
     request = urllib.request.Request(
-        NOTION + path, method=method, data=json.dumps(body).encode() if body is not None else None,
-        headers={"Authorization": f"Bearer {os.environ['NOTION_TOKEN']}",
-                 "Notion-Version": NOTION_VERSION, "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as e:
-        if e.code == 401:
-            raise NotionError("Notion rejected NOTION_TOKEN. Copy the integration secret again.")
-        if e.code == 404:
-            raise NotionError("Database not found. On 🎬 YT videos: ⋯ → Connections → add your integration.")
-        raise NotionError(f"Notion error {e.code}: {e.read().decode(errors='replace')[:300]}")
+        GITHUB + path, method=method, data=json.dumps(body).encode() if body is not None else None,
+        headers={"Authorization": f"Bearer {os.environ['YT_GITHUB_TOKEN']}",
+                 "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+                 "User-Agent": "yt-inbox"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and method == "GET":
+                return None
+            if e.code == 401:
+                raise GitHubError("GitHub rejected YT_GITHUB_TOKEN. Make a new token and run setx again.")
+            if e.code in (403, 404):
+                raise GitHubError(f"No access to {REPO}. The token needs this repo with Contents: Read and write.")
+            if e.code in (409, 422, 502, 503) and attempt < 2:   # someone else committed at the same moment
+                time.sleep(1 + attempt)
+                continue
+            raise GitHubError(f"GitHub error {e.code}: {e.read().decode(errors='replace')[:300]}")
 
 
 def clipboard():
@@ -181,8 +183,8 @@ def main():
         import msvcrt
     except ImportError:
         sys.exit("This script runs on Windows only.")
-    if not os.environ.get("NOTION_TOKEN"):
-        sys.exit("NOTION_TOKEN is not set. Run: setx NOTION_TOKEN \"your-secret\" and open a new Command Prompt.")
+    if not os.environ.get("YT_GITHUB_TOKEN"):
+        sys.exit("YT_GITHUB_TOKEN is not set. Run: setx YT_GITHUB_TOKEN \"your-token\" and open a new Command Prompt.")
     read, sequence = clipboard()
     raise_window = window_raiser()
     last = sequence()   # ignore whatever was copied before starting
@@ -196,14 +198,14 @@ def main():
             text = read()
             try:
                 message = file_video(text, api) if text else None
-            except NotionError as e:
+            except GitHubError as e:
                 print(f"✗ {e}", flush=True)
                 raise_window()
-                if "NOTION_TOKEN" in str(e) or "not found" in str(e):
+                if "YT_GITHUB_TOKEN" in str(e) or "No access" in str(e):
                     break
                 continue
             except OSError as e:   # network trouble: keep watching
-                print(f"✗ Could not reach Notion ({e}). Copy that video again in a moment.", flush=True)
+                print(f"✗ Could not reach GitHub ({e}). Copy that video again in a moment.", flush=True)
                 raise_window()
                 continue
             if message:
@@ -211,7 +213,7 @@ def main():
                 raise_window()
                 filed += message.startswith("✓")
         time.sleep(0.3)
-    print(f"\nFiled {filed} video{'s' if filed != 1 else ''}. Bye.")
+    print(f"\nSaved {filed} video{'s' if filed != 1 else ''}. Bye.")
 
 
 if __name__ == "__main__":
