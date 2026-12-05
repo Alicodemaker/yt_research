@@ -10,7 +10,7 @@
 - Proof includes the Network tab: no API key or secret visible in any request or the page source.
 - **Let the agent sign in.** An agent can't click "Sign in with Google". Give the dev or preview build an email-and-password login (or a test login) so it can register, log in, test end to end and attach screenshots to the PR. Decide before launch whether that login stays (the video left it on) (Leon van Zyl).
 - Check the agent's report against the done when: "I didn't re-read everything" means not done.
-- PRs include proof: before/after screenshots or a short recording. For non-visual work, numbers (e.g. "page load 850 ms → 60 ms"). Measured numbers beat screenshots.
+- PRs include proof: before/after screenshots or a short recording (put it in `AGENTS.md` so the agent adds a screenshot to every design PR itself; the PR then doubles as a visual history if you need to roll back). For non-visual work, numbers (e.g. "page load 850 ms → 60 ms"). Measured numbers beat screenshots.
 - **Test in the real runtime.** Node tests passed while the Worker failed with "Illegal invocation" (a detached `fetch`). Run server code in workerd (`wrangler dev` or a preview) and check the logs/traces before calling it done.
 **Bugs**
 1. Reproduce first and show evidence (this also catches "bugs" that are user error).
@@ -26,7 +26,8 @@
 - **Test at the boundary that can be wrong:** a query bug needs the real query against a test database, not a mock that returns what you expected. Failures should say what broke (compare the actual list, not true/false). No silent retries for flaky tests: find the cause or mark it uncertain ([Flavio Copes](https://flaviocopes.com/fast-tests-for-agents/)). → tool: AI tools → Testcontainers.
 - **Prove each new test can fail:** break the fix on purpose, run the test, see it fail, then restore it. Clear stale caches first (Astro's content cache, an old `dist/`), or a broken build can look green. Data types matter too: in YAML, `year: 2023` is a number and `year: "2023"` is text.
 - Test a module through its small public interface, not one test per line, so the inside can change without rewriting the tests.
-- **Turn review comments into checks:** when you write the same review comment twice, make the mistake impossible instead. A type rule (no `any`), a lint rule or a test beats a line in `CLAUDE.md`; choose the deterministic check whenever you can.
+- **Turn review comments into checks:** when you write the same review comment twice, make the mistake impossible instead. A type rule (no `any`), a lint rule or a test beats a line in `CLAUDE.md`; choose the deterministic check whenever you can. A strict lint config does this for common AI slop (useless comments, `any` types): the error names the file and line, so the agent fixes it before it can finish. One creator's pick is Cloudflare's Oxlint config (not checked here).
+- **"Done, all tests pass" that isn't true:** run a create-verification skill once (Lauren Tan's, per one creator; not checked here). It writes a second skill for your app: how to start it, how to use it like a real user, and what proof to save. Later tasks use that skill instead of the agent's say-so. Run slop-cleanup or review skills in a different conversation from the one that wrote the code.
 **Regular audits**
 - Performance + SEO: Lighthouse /goal to 100, plus Addy Osmani's web-quality-skills (`npx skills add addyosmani/web-quality-skills`: performance, Core Web Vitals, SEO, best practices).
 - UX + accessibility: Vercel's web-design-guidelines skill reviews focus states, labels, keyboard use and forms; ask Claude to mark each issue on the page itself. Impeccable: on a frozen design only the scan (`npx impeccable detect`), fixing findings by hand; its `/audit` and `/quieter` only on new designs, tested against plain Claude first (toggle 2). Check WCAG 2.4.11 (Focus Not Obscured): a sticky header must never cover the focused element (`scroll-padding-top`).
@@ -80,3 +81,5 @@
   - [39 Essential Claude Code Tricks in Just 17 Minutes](https://www.youtube.com/watch?v=hdFfDdPXRVk) — user A/B/admin attack, hidden states
   - [You Need to Start Using Claude Code Like This](https://www.youtube.com/watch?v=LqgvLRF5O4k) — agent sign-in, lean CI tests
   - [Security Audit Skill - Cloudflare's Agent Auditor (Full Tutorial)](https://www.youtube.com/watch?v=gcP6NnH2pPE) — six-phase audit, verifier agents
+  - [Useful AI Skills That'll Clean Your Slop](https://www.youtube.com/watch?v=e4fd9cG3N2Q) — lint config as a permanent gate, create-verification skill
+  - [How To Use GitHub Pull Requests For Beginners](https://www.youtube.com/watch?v=Dt8ghM0SR9U) — screenshot in the PR as a standing rule
