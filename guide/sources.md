@@ -2,6 +2,12 @@
 
 Official sources behind the guide. They outrank YouTube. A source last checked more than 90 days ago is due for a recheck.
 
+**Fetching tips (from the 2026-11-27 sessions).**
+- WebFetch doesn't see hosts added to the allowlist mid-session; `curl` from Bash does.
+- Cloudflare docs: `<path>/index.md`, `llms.txt`, `/.well-known/search?q=`. GitHub docs: `docs.github.com/api/article/body?pathname=/en/...`. MDN: `<page>/index.json`.
+- EUR-Lex (bot check) and cloudflare.com/plans (403) block automated fetches: ask the user to save the page as a PDF and read it with `pdftotext -layout`. Don't retry a 403 with a browser User-Agent.
+- Cloudflare Email Routing now lives under `developers.cloudflare.com/email-service/`.
+
 ## Astro: environment variables & secrets
 
 - **Area:** Security
