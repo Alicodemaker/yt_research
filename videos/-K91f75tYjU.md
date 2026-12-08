@@ -1,8 +1,8 @@
 ---
 title: "Claude Has Outgrown Your Claude Code Setup (Fix This Now)"
 link: https://www.youtube.com/watch?v=-K91f75tYjU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context — /claude-api harness-audit (four buckets, run several times, ablate), creator disagrees on long auto-compacted sessions"
 added: 2026-12-08
 ---
 

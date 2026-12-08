@@ -1,8 +1,8 @@
 ---
 title: "The 10 AI Skills That Will Create Millionaires in 2027"
 link: https://www.youtube.com/watch?v=BNBex2O6hG4
-status: New
-note: ""
+status: On hold
+note: "Proposed delete (rm was denied in this session): general AI-skills list for office work, not web building; verification, taste, least privilege and grill-me already in guide; survey stats (71%, 91%) are the creator's own community"
 added: 2026-12-08
 ---
 

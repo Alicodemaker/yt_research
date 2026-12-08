@@ -1,8 +1,8 @@
 ---
 title: "The NEW Google Gemini is Insane (Master it in 15 Minutes)"
 link: https://www.youtube.com/watch?v=4U6uNznuO98
-status: New
-note: ""
+status: On hold
+note: "Gemini and Google Antigravity desktop app for knowledge work, no web-building content; guide has no Gemini or Antigravity section. Revisit if we try Gemini: Antigravity reads AGENTS.md, built-in /grill-me and /btw (side question), turn off Enable Telemetry and the My Activity training settings. Model-ranking claims (Neon vs Carbon) and the Google plugin gaps are the creator's own tests, not checked"
 added: 2026-12-08
 ---
 

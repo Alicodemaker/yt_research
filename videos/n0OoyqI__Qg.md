@@ -1,8 +1,8 @@
 ---
 title: "Orca Bots: The Free, Open-Source Grok Bot Alternative"
 link: https://www.youtube.com/watch?v=n0OoyqI__Qg
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools — Orca bots added to the Orca entry (PR-review/issue bots, who-can-ask and permissions security warning)"
 added: 2026-12-08
 ---
 

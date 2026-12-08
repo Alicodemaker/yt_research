@@ -1,8 +1,8 @@
 ---
 title: "Give Me 33 Minutes and I'll Teach You Claude Code"
 link: https://www.youtube.com/watch?v=ZMCwOIqCli8
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment — /powerup, /context, /voice, effort rule of thumb; rest of the beginner course already in guide"
 added: 2026-12-08
 ---
 

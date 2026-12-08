@@ -1,8 +1,8 @@
 ---
 title: "Just Learn Backend... PLEASE"
 link: https://www.youtube.com/watch?v=OlYwBSixPJI
-status: New
-note: ""
+status: On hold
+note: "Opinion video (learn backend) with sponsor ad. Only new points: Postgres index on lookup columns, 1 hour a week on a no-UI practice project (URL shortener, rate limiter, 1,000-request test); breach and Lovable-showcase RLS stats (170 of 1,645 apps) not checked. Our default backend is Convex, so the Postgres tip waits until we use Postgres/Supabase"
 added: 2026-12-08
 ---
 

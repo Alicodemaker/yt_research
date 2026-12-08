@@ -1,8 +1,8 @@
 ---
 title: "How To Use GitHub Actions For Beginners"
 link: https://www.youtube.com/watch?v=fBhEbCRjxM0
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy — starter prompt for a first lint+build PR workflow; rest already covered"
 added: 2026-12-08
 ---
 

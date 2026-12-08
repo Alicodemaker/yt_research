@@ -1,8 +1,8 @@
 ---
 title: "I Solved the Biggest Problem With AI Agents..."
 link: https://www.youtube.com/watch?v=cj1KIJu9-LI
-status: New
-note: ""
+status: On hold
+note: "Sponsored Lovable demo (agent social feed app). One transferable idea, an app exposing an MCP connector with sign-in so agents post without a pasted API key (Lovable generated it; not checked), fits toggle 12 once we build an app agents talk to; nothing else new"
 added: 2026-12-08
 ---
 
