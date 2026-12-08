@@ -1,8 +1,8 @@
 ---
 title: "How to go viral (without getting lucky)"
 link: https://www.youtube.com/watch?v=_EoL9DN3Bx8
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — outlier finder, three ways to win a format, creator program, reach vs depth, growth dashboard (Victor Gao). Editing-skill demo left out."
 added: 2026-12-08
 ---
 

@@ -18,3 +18,4 @@
 - Find the moment users already come back for on their own, and make that moment the best part of the product.
 - Retention comes from removing friction and fixing small annoyances. New features are optional and off by default.
 - **Close the loop on requests:** link every feature request and bug report to its ticket (the support thread or email URL). When it ships, message each person who asked, before any wider announcement.
+- **Getting the right traffic** (content, short-form video, launch platforms, YouTube funnel, what converts): see [19 · Marketing & traffic](19-marketing-traffic.md).

@@ -1,8 +1,8 @@
 ---
 title: "The NEW Way To Make YouTube Videos Fast in 2027"
 link: https://www.youtube.com/watch?v=rRszvqzv3aw
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — YouTube-as-funnel order: topic, title and thumbnail first, bookend script rule, hook in first 30 s. Tool prices and editing stack left out."
 added: 2026-12-08
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Tested The Viral Reverse Engineer Any Video Github Repo"
 link: https://www.youtube.com/watch?v=1bSbRJxACz8
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — study longest-running Meta ads and big videos, hook/proof/offer database. Repo name not given in description; not added to AI tools."
 added: 2026-12-08
 ---
 

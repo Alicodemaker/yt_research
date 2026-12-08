@@ -4,7 +4,7 @@
   - **Goal:** find your real starting point so we skip what you already know.
   - **Guide toggles:** all
   - **Watch:** —
-  - **Do with Claude:** I interview you about each of the 19 guide toggles (0–18) and give you a short quiz from easy to hard.
+  - **Do with Claude:** I interview you about each of the 20 guide toggles (0–19) and give you a short quiz from easy to hard.
   - **Do alone (no AI):** write 3 sentences: what you want to be able to do in 3 months.
   - **Done when:** you have a personal focus list in your learning log.
 - ▸ **L1 · Set up your workshop** · 1–2 h

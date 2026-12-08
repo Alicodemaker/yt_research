@@ -29,6 +29,7 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 - [16 · Where the creators disagree](workflow/16-where-the-creators-disagree.md)
 - [17 · Templates & checklists](workflow/17-templates-checklists.md)
 - [18 · Security, privacy & accessibility](workflow/18-security-privacy-accessibility.md)
+- [19 · Marketing & traffic](workflow/19-marketing-traffic.md)
 
 ## Teaching path
 

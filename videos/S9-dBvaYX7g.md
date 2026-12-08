@@ -1,8 +1,8 @@
 ---
 title: "I Cloned a Viral AI App in a Day. Now It Makes $4,500/Month | Ft. Elie Steinbock | TSE02"
 link: https://www.youtube.com/watch?v=S9-dBvaYX7g
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — Product Hunt launch tips, directory traffic, open-source and GitHub stars, paid-view caveat (transcript is English in Devanagari script)."
 added: 2026-12-05
 ---
 
