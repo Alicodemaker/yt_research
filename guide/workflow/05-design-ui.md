@@ -144,6 +144,7 @@
 - **Describe the behaviour, not only the look:** anything that scrolls, rotates or changes on mobile needs its function spelled out, plus "check your work in the browser at phone and desktop size".
 - **Can't name what's wrong?** Ask Claude to describe what it built (layout, fonts, colours), then point at the exact part.
 - **A separate judge:** a fresh session, ideally another model, scores the page against the references (e.g. at least 9/10). The builder rates its own work too high, so correct its score.
+- **Native mobile apps: copying the other platform one-to-one feels off.** A 1:1 iOS copy on Android did not feel native, and a full Material 3 Expressive version looked bad. Many big apps (Notion, Todoist, ChatGPT) keep their own design language and bend it slightly toward the platform: do the same, ship, then iterate toward native feel (Chris Raroque; the big-apps claim not checked).
 - **Write the critique yourself first:** before running a design skill on a part ("distill card 2"), list what's wrong (too much text, graph in the way, wrong order) and give it that list.
 - **Have an opinion before you prompt:** why would someone open this, how do they use it, what do they want next, what are you leaving out? Without one, AI gives you the average of everything it was trained on.
 - **Use numbers, not adjectives:** *"36px buttons on a 4px grid, 20px icons with 1.5px stroke, 150ms ease-out, one accent colour"*.

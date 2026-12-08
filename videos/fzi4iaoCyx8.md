@@ -1,8 +1,8 @@
 ---
 title: "I FINALLY Built An Android App"
 link: https://www.youtube.com/watch?v=fzi4iaoCyx8
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 08-testing-verification, 05-design-ui, 10-ship-deploy — native-vs-cross-platform stack choice, Android port workflow (checklist + designs + simulator as answer key, Codex drives Claude Code, /goal), section-by-section verification, real-device testing, platform-native design, Play closed-test rule (docs: 12 testers/14 days, not the video's 20)"
 added: 2026-12-08
 ---
 

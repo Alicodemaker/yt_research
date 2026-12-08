@@ -1,8 +1,8 @@
 ---
 title: "The 10 AI Skills That Will Create Millionaires in 2027"
 link: https://www.youtube.com/watch?v=BNBex2O6hG4
-status: On hold
-note: "Proposed delete (rm was denied in this session): general AI-skills list for office work, not web building; verification, taste, least privilege and grill-me already in guide; survey stats (71%, 91%) are the creator's own community"
+status: Filed
+note: "Guide: 02-project-memory-context, 08-testing-verification, 12-ai-features-inside-your-apps, 01-setup-environment (instead of 18-security-privacy-accessibility), 13-client-website-playbook — what-bad-looks-like doc + banned phrases and never fix twice (02); known-answer examples re-run per prompt change (08); plain code vs AI per step, run logs, reviewer rejection rate, human approves irreversible (12); a prompt is a suggestion, a permission is a wall: scoped key per automation, drafter gets no send tool (added in 01-setup-environment, next to the deny rules, not 18); what breaks first at 500 clients (13). Survey stats (91%/44%) left out"
 added: 2026-12-08
 ---
 

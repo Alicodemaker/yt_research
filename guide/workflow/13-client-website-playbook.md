@@ -44,6 +44,7 @@
 - Plain HTML or Astro beats WordPress unless an existing plugin saves you days of work.
 - Framer: its built-in agents and branches are fine for drafts; the Framer MCP was flaky on fine layout and mobile.
 - **Qualify the client in the first call:** clients who want to edit visually or blog themselves need a CMS (Pages CMS) or are better on Framer/WordPress; time-poor clients who email changes are the best fit.
+- **Before choosing what to build for a client, ask:** "what would break first if 500 new clients came tomorrow?" Build for that bottleneck, not just the first client.
 - **Price the outcome, not the hours:** if Claude makes you 3× faster, an hourly invoice gets 3× smaller. Sell fixed packages, plus what AI doesn't do: scoping, owning the result, fixing it when it breaks.
 - **Rescue jobs:** a client app built in Lovable or similar: audit first (price shown vs price charged, can anyone reach payment without an account, secrets in the page) and quote the rewrite separately.
 - **Scope client work in checkable milestones:** Claude does small, specified jobs well; it stalls on anything it has no access to (CMS login, analytics) and on big projects, where it hands over the first part as done.
