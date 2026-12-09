@@ -872,3 +872,22 @@ Rules behind the guide (AI tools: Feedback Tunnel; toggle 13 step 4 open questio
 - Limits: no uptime guarantee, up to 200 in-flight requests (more get 429), no Server-Sent Events.
 - `--allowed-mail` (cloudflared 2026.9.2 or later) puts a one-time email PIN in front. Feedback Tunnel's README (v0.2.0) doesn't expose this option.
 - What we do: share only a build without keys or real customer data; close the tunnel when the review ends.
+
+## OpenAI: Daybreak Defense Factory (Codex Security) setup
+
+- **Area:** Security
+- **Source type:** Official docs (the page sits on learn.chatgpt.com, "ChatGPT Learn", linking to chatgpt.com and the OpenAI API docs; ownership judged from that, not checked otherwise)
+- **Link:** https://learn.chatgpt.com/docs/security/setup
+- **Last checked:** 2026-12-09
+- **Status:** Partly verified
+- **Version:** page undated; the plugin is labelled "(Preview)"
+
+Rules behind the guide (toggle 18, optional extra to the pre-launch checks; only this one setup page was read):
+- What it is: a ChatGPT/Codex plugin that scans a connected GitHub repository or a folder, shares findings with the team, and can monitor new commits or run scheduled scans.
+- Setup: Plugins (web or desktop app, in a ChatGPT workspace with access to Daybreak) → install and enable **Daybreak Defense Factory (Preview)** → Daybreak in the sidebar → **Run an agentic scan** → **Connect GitHub** → pick the repository (full repository, or specific folders or files, one path per line) → **Start Scan**.
+- Access: each person who starts a scan needs a **personal GitHub connection**; workspace connections aren't supported. If a repository doesn't appear, check the GitHub app's **Configure access**.
+- Scan methods: repository scan (once), continuous monitoring (new commits on the default branch), scheduled scan. Cloud scans run in Codex cloud; the repository's threat model can be edited, and pull request reviews can be switched on.
+- Settings for monitoring can be changed by the owner, people with edit access and Daybreak administrators.
+- **Local scans can send relevant code and prompts to the configured model provider.** Local scans with Daybreak Blue need trusted access (apply in the app). "Deep scan" costs more time and tokens.
+- If a scan failed or stopped early, check what it covered before trusting the results.
+- Not read: access and plan requirements, price, data retention, the threat-model, findings and pull-request-review pages. Not tested. What we do: nothing yet; our own scan route is `npm audit`, gitleaks and the OWASP checklist, with safe-anything and security-audit as candidates (AI tools).

@@ -68,6 +68,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
 **Dependencies** (OWASP A03:2025, Software Supply Chain)
 - [ ] Every package the AI adds is real and correctly spelled; lockfile committed; CI/deploy uses `npm ci` + `npm audit --audit-level=high`, clean ([npm](../sources.md#npm-audit-ci--lockfiles))
+- [ ] Optional extra scan, not required: OpenAI's Daybreak Defense Factory scans a GitHub repo from ChatGPT/Codex (personal GitHub connection; a local scan can send code to the model provider). Setup and rules: [sources](../sources.md#openai-daybreak-defense-factory-codex-security-setup)
 **Accessibility, privacy & legal** ([WCAG + EAA](../sources.md#wcag-22--eu-accessibility-act) · [cookies](../sources.md#danish-cookie-rules-datatilsynet))
 - [ ] WCAG 2.2 AA; check with axe
 - [ ] Motion and hover rules (pause control over 5 s, marquee exception, no hover-only menus): see the lead-gen rules in toggle 13
