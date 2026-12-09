@@ -3,7 +3,7 @@
 > 🎯 **Goal:** ship features fast without chaos or spaghetti.
 **The rules**
 - **One focused task per prompt.** Build vertical slices: one feature all the way through UI, backend and database.
-- **Order inside one slice** (Raroque, 2025): (1) UI with dummy data, nothing hooked up, so the agent only thinks about the screen; (2) from that UI, have it write the data model and SQL (read the SQL before you run it); (3) connect feature by feature ("load real meetings instead of dummy data, with loading and error states"); (4) polish and animations last, 2-3 changes per prompt. Fits the vertical-slice rule: the slice is built in this order.
+- **Order inside one slice** (Raroque): (1) UI with dummy data, nothing hooked up, so the agent only thinks about the screen; (2) from that UI, have it write the data model and SQL (read the SQL before you run it); (3) connect feature by feature ("load real meetings instead of dummy data, with loading and error states"); (4) polish and animations last, 2-3 changes per prompt. Fits the vertical-slice rule: the slice is built in this order.
 - **Run the dev server as a Claude Code background task** ("run the server in the background"): the agent reads the live logs itself, so you stop pasting errors. Also ask it to double-check its work for edge cases when it finishes.
 - **Research before a hard feature:** ask Claude Code to search the web and write a comparison plan to a markdown file, or run deep research in the Claude app and paste the result into Claude Code.
 - **One feature = one git worktree = one agent = one PR.** `claude --worktree feature-login`. Never build on main. Clean up worktrees after merging.
