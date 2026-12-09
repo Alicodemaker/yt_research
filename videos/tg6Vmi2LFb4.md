@@ -1,8 +1,8 @@
 ---
 title: "My New App Is FINALLY Live"
 link: https://www.youtube.com/watch?v=tg6Vmi2LFb4
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 16-where-the-creators-disagree; pricing floor from AI cost, free beta cost, trial timeline, email sequences. Store submission/rejections left out (iOS-only)."
 added: 2026-12-09
 ---
 

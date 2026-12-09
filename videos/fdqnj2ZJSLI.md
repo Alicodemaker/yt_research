@@ -1,8 +1,8 @@
 ---
 title: "I Built An AI Agent - Here’s How I Test It"
 link: https://www.youtube.com/watch?v=fdqnj2ZJSLI
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; DIY agent eval harness (JSON tests, dummy account, LLM judge, HTML report, Claude Code debugging, model comparison)"
 added: 2026-12-09
 ---
 

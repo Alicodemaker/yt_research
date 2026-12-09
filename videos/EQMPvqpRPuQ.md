@@ -1,8 +1,8 @@
 ---
 title: "My app analytics process (real numbers 👀+ quick tutorial)"
 link: https://www.youtube.com/watch?v=EQMPvqpRPuQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; track only week-1 retention first, 48h core-action funnel, feature-usage board, analytics supplements talking to users."
 added: 2026-12-09
 ---
 

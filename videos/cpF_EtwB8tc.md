@@ -1,8 +1,8 @@
 ---
 title: "I Built An App In 12 Hours"
 link: https://www.youtube.com/watch?v=cpF_EtwB8tc
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; facts from a data API plus a small model, search-grounded model with visible sources, model costs. Liquid Glass and Apple on-device model parts are iOS-only, not used"
 added: 2026-12-09
 ---
 

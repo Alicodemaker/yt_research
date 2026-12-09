@@ -1,8 +1,8 @@
 ---
 title: "I Accidentally Built Another App (And Learned A Lot)"
 link: https://www.youtube.com/watch?v=IiFTZUXzJBw
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps, 03-idea-validation; OpenRouter model switching, XML-tag prompt observation, local models too slow on a phone, cost per user"
 added: 2026-12-09
 ---
 

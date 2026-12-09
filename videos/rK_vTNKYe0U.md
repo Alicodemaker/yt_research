@@ -1,8 +1,8 @@
 ---
 title: "I Built an App Worth Paying For (in 48 Hours)"
 link: https://www.youtube.com/watch?v=rK_vTNKYe0U
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 12-ai-features-inside-your-apps, 06-architecture-your-default-stack; start small prompts, normalize+group big AI inputs, delete at vendor too."
 added: 2026-12-09
 ---
 

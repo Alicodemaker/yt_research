@@ -1,8 +1,8 @@
 ---
 title: "I'm Launching My First App. Here's How I Designed It (15 steps)"
 link: https://www.youtube.com/watch?v=VlMj58MTz0Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 03-idea-validation, 08-testing-verification, 12-ai-features-inside-your-apps; reference-app prompt with done-state, mood words incl. what it should not feel like, direction rules (two screens, new page per round), materials board for shaders, tabular digits, barebones-first and use-it-yourself, review step for AI guesses, pull-the-plug test"
 added: 2026-12-09
 ---
 

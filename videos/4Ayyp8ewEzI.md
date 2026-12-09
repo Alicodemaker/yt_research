@@ -1,8 +1,8 @@
 ---
 title: "How My App Is Doing (2 Month Update)"
 link: https://www.youtube.com/watch?v=4Ayyp8ewEzI
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; AI answer cache (bill -70%) and cheap model for edits; week-1 retention already in 11. Mobile-only items (menu scan, Apple Health, notifications) left out."
 added: 2026-12-09
 ---
 

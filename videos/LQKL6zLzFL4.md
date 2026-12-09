@@ -1,8 +1,8 @@
 ---
 title: "How I Design Apps Now That I Quit Corporate (+ day in the life)"
 link: https://www.youtube.com/watch?v=LQKL6zLzFL4
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; grey-box wireframes before UI (structure before colour). Competitor research and Figma steps already covered"
 added: 2026-12-09
 ---
 

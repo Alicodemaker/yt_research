@@ -1,8 +1,8 @@
 ---
 title: "Building a slack integration for my productivity app (and lessons learned)"
 link: https://www.youtube.com/watch?v=OLHf06n9pew
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack; Slack integration: OAuth multi-workspace, HTTPS tunnel, broken-connection states"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Genuinely Don't Know What To Price My App"
 link: https://www.youtube.com/watch?v=HK1rzxhshRg
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; pricing method and variable-cost pricing problem (Plaid + AI), soft limits, one-time scan vs monthly. Creator had no final answer."
 added: 2026-12-09
 ---
 

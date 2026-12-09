@@ -1,8 +1,8 @@
 ---
 title: "I built 3 apps - Here’s how I pick winning ideas"
 link: https://www.youtube.com/watch?v=Cufn-fjnVCE
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation; choosing an idea by goal, pain points, incumbent niches, Reddit complaints, small scope."
 added: 2026-12-09
 ---
 

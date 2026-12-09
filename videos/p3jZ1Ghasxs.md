@@ -1,8 +1,8 @@
 ---
 title: "0 people asked for this feature (why i built it anyway)"
 link: https://www.youtube.com/watch?v=p3jZ1Ghasxs
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 06-architecture-your-default-stack, 11-launch-monitoring; building an unrequested feature as an experiment, flag plus analytics"
 added: 2026-12-09
 ---
 

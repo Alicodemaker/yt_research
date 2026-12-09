@@ -1,8 +1,8 @@
 ---
 title: "How I keep my app stable - Day in the life of a software developer (Building Ellie ep.6)"
 link: https://www.youtube.com/watch?v=SplDgwzmX2A
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; cleanup weeks after a big feature, optional settings"
 added: 2026-12-09
 ---
 

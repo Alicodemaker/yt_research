@@ -1,8 +1,8 @@
 ---
 title: "500 users tested my new app: Lessons learned & changes I'm making"
 link: https://www.youtube.com/watch?v=eXK7PuZucOE
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 16-where-the-creators-disagree; beta in waves, short beta, blank-screen onboarding fix (3% to 30%). Widgets/notifications are mobile-only, left out."
 added: 2026-12-09
 ---
 

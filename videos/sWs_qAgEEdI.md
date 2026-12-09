@@ -1,8 +1,8 @@
 ---
 title: "I Got My First 10 Users (And What I Did Next)"
 link: https://www.youtube.com/watch?v=sWs_qAgEEdI
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 16-where-the-creators-disagree; waves of users, core-action funnel, feedback board and welcome email early, onboarding length. Offline mode/time zone are app details, left out."
 added: 2026-12-09
 ---
 

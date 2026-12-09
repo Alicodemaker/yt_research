@@ -3,6 +3,9 @@
 > 🎯 **Goal:** ship features fast without chaos or spaghetti.
 **The rules**
 - **One focused task per prompt.** Build vertical slices: one feature all the way through UI, backend and database.
+- **Order inside one slice** (Raroque, 2025): (1) UI with dummy data, nothing hooked up, so the agent only thinks about the screen; (2) from that UI, have it write the data model and SQL (read the SQL before you run it); (3) connect feature by feature ("load real meetings instead of dummy data, with loading and error states"); (4) polish and animations last, 2-3 changes per prompt. Fits the vertical-slice rule: the slice is built in this order.
+- **Run the dev server as a Claude Code background task** ("run the server in the background"): the agent reads the live logs itself, so you stop pasting errors. Also ask it to double-check its work for edge cases when it finishes.
+- **Research before a hard feature:** ask Claude Code to search the web and write a comparison plan to a markdown file, or run deep research in the Claude app and paste the result into Claude Code.
 - **One feature = one git worktree = one agent = one PR.** `claude --worktree feature-login`. Never build on main. Clean up worktrees after merging.
 - Every prompt has: expected behavior, files involved, constraints, **how Claude should verify it**, and **why** (one line per task). With the reason, Claude handles edge cases you didn't list. Reasons that should last go into a file, because Claude doesn't remember between sessions.
 - **Talk to it like a senior colleague:** *"What do you think? Is there a better way?"*
@@ -14,6 +17,7 @@
 - Fire a prompt, switch tab while it thinks, rotate.
 - **Treat sessions as an inbox:** one session per task, close it when the task is merged or parked, aim for zero open. With many open, ask one session to list which are easiest to close and what each needs from you. Move anything not happening now to Backlog, so Doing stays honest.
 - **Give the agent the problem, not your fix:** bring it in when you start thinking ("is there a simpler solution I'm missing?"), and hand it the screenshot plus what's wrong. If it fails, you know the problem needs your own thinking (Theo).
+- **Start small, build up:** one huge first prompt that asked for everything gave a pile of errors (Chris, 48-hour MVP, about 100 prompts). Order that works: bare app with a home page, then auth, then the database with one table, then the first feature, checking each step. Claude read the vendor docs and handled Plaid well once the steps were small.
 - **Write the whole path into the prompt** so the next time you look, it's ready: *"Build it, open a PR, start a preview I can try, then watch the review and fix the comments."* Make undo cheap too: if reverting a bad change takes more than about 15 seconds, fix that before letting agents run longer (Theo).
 - **Don't tell an agent to "go faster":** it skips checks and quality drops. To speed up, remove a step on purpose (per one video, Cole Medin).
 - **Boss/worker:** a strong model plans and writes a brief for each worker; workers on a cheaper model build in their own worktree; the boss reviews and merges. Cuts cost a lot.
@@ -23,6 +27,7 @@
 - Only with a **measurable finish line**: tests pass, Lighthouse 100, a screen recording of the flow working, Greptile 5/5.
 - **Scheduled agents:** a measurable goal or stop condition, a memory file, and one manual run before you automate it. In CI use an API key with a spend limit: the docs reserve subscription login for individual use, and headless `--bare` needs `ANTHROPIC_API_KEY`.
 - Great for: speeding up a slow site, fixing all type errors, QA passes.
+- **Where the model is poorly trained** (new platform APIs, Mac-native audio; Raroque): it hallucinated iOS-only APIs and went in circles, and even Context7 and pasted docs didn't teach it a brand-new design system, while the platform vendor's own AI did. Feed official docs, use the agent as a teacher for the concepts and ask it for alternatives when it's stuck (it suggested a lower-level layer that fixed a gesture bug the same agent couldn't solve for days). Complex work like this is hard to vibe code if you aren't technical. Rewriting an integration from docs (polling to webhooks) took about 30 minutes, and a new integration an afternoon, with docs fed in and the result tested by hand.
 - Not for building whole apps until you've shipped a few by hand. Without a finish line it produces slop and burns your limits.
 - **Size a big goal with two questions:** can something score the result clearly, and how bad is a wrong result? Clear + cheap: go big. Fuzzy + cheap: throwaway spike. Clear + costly: only with tests and you watching. Fuzzy + costly (data model, new features): you decide. Give the agent the scorer (tests, spec, timing) before the goal.
 - **Verify section by section in a long run:** tell the agent to check and fix one screen or section at a time (home, then settings), each in its own small loop, then run one full pass at the end. A full re-verification after every tiny fix makes a long run take many times longer.

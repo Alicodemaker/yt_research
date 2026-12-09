@@ -1,8 +1,8 @@
 ---
 title: "How I Coded a USEFUL AI Agent in 48 Hours (from scratch)"
 link: https://www.youtube.com/watch?v=aby2cI1S1mE
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; step order for building an in-app agent, loop cap, tools reuse existing endpoints, workflow prompt, Zapier MCP client"
 added: 2026-12-09
 ---
 

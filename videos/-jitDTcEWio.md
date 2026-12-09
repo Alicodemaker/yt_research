@@ -1,8 +1,8 @@
 ---
 title: "My AI App Cost 10x More Than Expected - Here's How I Fixed It"
 link: https://www.youtube.com/watch?v=-jitDTcEWio
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; tool calls count as requests in cost estimates; dynamic system prompt + tool groups + intent classifier lets cheap models work"
 added: 2026-12-09
 ---
 

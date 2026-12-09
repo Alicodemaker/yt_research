@@ -1,8 +1,8 @@
 ---
 title: "How I Created My Portfolio After 6 Years Away from Design (+ day in the life)"
 link: https://www.youtube.com/watch?v=QLxUf35lvvA
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; Framer by hand (template, desktop first then breakpoints, plugin failed). Career portfolio advice left out"
 added: 2026-12-09
 ---
 

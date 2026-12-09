@@ -1,8 +1,8 @@
 ---
 title: "Building and launching an iOS widget for my productivity app (beta launch vlog!)"
 link: https://www.youtube.com/watch?v=9sHd-VWssxw
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; beta order, what internal testers catch, watch DB reads after a feature"
 added: 2026-12-09
 ---
 

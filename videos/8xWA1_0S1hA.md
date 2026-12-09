@@ -1,8 +1,8 @@
 ---
 title: "Building a new app - what I got done in the first 2 weeks (Building Luna ep.2)"
 link: https://www.youtube.com/watch?v=8xWA1_0S1hA
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation; early waitlist (40-minute Framer page, tweet and old-video-description signup numbers); realistic side-project pace not used"
 added: 2026-12-09
 ---
 

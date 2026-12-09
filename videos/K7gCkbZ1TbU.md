@@ -1,8 +1,8 @@
 ---
 title: "How I'm Building 4 Apps (At The Same Time)"
 link: https://www.youtube.com/watch?v=K7gCkbZ1TbU
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 07-building-with-agents; one focus app per week, agent as teacher where poorly trained, docs-fed webhook migration. SwiftUI/UIKit gesture details not used"
 added: 2026-12-09
 ---
 

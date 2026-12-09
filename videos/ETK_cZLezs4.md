@@ -1,8 +1,8 @@
 ---
 title: "I Built and Launched an App in 1 Week"
 link: https://www.youtube.com/watch?v=ETK_cZLezs4
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps, 06-architecture-your-default-stack, 07-building-with-agents; per-user hidden limits, kill switch, AI on backend only, database MCP only without real data. iOS build details left out."
 added: 2026-12-09
 ---
 

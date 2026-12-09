@@ -1,8 +1,8 @@
 ---
 title: "The tech stack I used to build my productivity app (Firebase, React and Swift)"
 link: https://www.youtube.com/watch?v=a6JyOFGUaWM
-status: New
-note: ""
+status: Filed
+note: "Guide: 16-where-the-creators-disagree; pick the stack you ship fastest in vs guide default"
 added: 2026-12-09
 ---
 

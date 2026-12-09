@@ -1,8 +1,8 @@
 ---
 title: "I Accidentally Built ANOTHER App (episode 1)"
 link: https://www.youtube.com/watch?v=KPSlAvBGrII
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation; market check (no competition is a red flag), napkin math, cost per user pauses a product, waitlist signups"
 added: 2026-12-09
 ---
 

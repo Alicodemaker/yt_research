@@ -1,8 +1,8 @@
 ---
 title: "Building an Outlook calendar integration for my app (spoiler: it was hard) | Building Ellie ep. 5"
 link: https://www.youtube.com/watch?v=IAakZj8pk6U
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 11-launch-monitoring; integration lessons, two-way sync infinite loop cost, feature launch-day list"
 added: 2026-12-09
 ---
 

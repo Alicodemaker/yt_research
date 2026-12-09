@@ -1,8 +1,8 @@
 ---
 title: "I launched a budgeting app 3 months ago - quick update"
 link: https://www.youtube.com/watch?v=wLjrqCYBCZ0
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; retention fell 33% to 7% when users shifted from own audience to organic store search. Income/savings features are mobile budgeting detail, not used"
 added: 2026-12-09
 ---
 

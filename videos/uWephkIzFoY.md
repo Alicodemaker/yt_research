@@ -1,8 +1,8 @@
 ---
 title: "How I improved my app's performance 10x (lessons learned and code walkthrough)"
 link: https://www.youtube.com/watch?v=uWephkIzFoY
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack; cache-first loading with IndexedDB (slice update, no error caching, schema versions, clear-cache button)"
 added: 2026-12-09
 ---
 

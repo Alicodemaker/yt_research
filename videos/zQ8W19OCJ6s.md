@@ -1,8 +1,8 @@
 ---
 title: "Designer diaries 🍁 designing a new app, creating custom illustrations, cozy coffee shop sessions"
 link: https://www.youtube.com/watch?v=zQ8W19OCJ6s
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; data-heavy onboarding (essentials only, progress bar, illustrations with a job, tooltips later)"
 added: 2026-12-09
 ---
 

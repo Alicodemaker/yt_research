@@ -1,8 +1,8 @@
 ---
 title: "How My App Is Doing (Not Good)"
 link: https://www.youtube.com/watch?v=l763SzomQN0
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; outage fallback, status message outside monitored infrastructure, provider hard budget cap, per-IP limits. RLS lesson already in 06 (never store plan/limits where user can edit)."
 added: 2026-12-09
 ---
 

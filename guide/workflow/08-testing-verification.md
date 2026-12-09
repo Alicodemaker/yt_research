@@ -4,6 +4,7 @@
 **Every task**
 - Claude checks its own work in the real browser (`claude --chrome`): clicks the flow, screenshots desktop + mobile, reads the console.
 - **Don't accept "tested on mobile" or "reviewed all files" as claims:** ask for screenshots at 320–375 px (menu button fully on screen) and for the list of files actually read. "I didn't re-read everything" means not done.
+- **Pull the plug:** go offline (or switch the backend off) and tap through every screen. Every spot with no reaction or a confusing one is a message you still have to write; each error should say what went wrong, why, and what the user can do (a bare "login failed" gave no way to fix a paused backend).
 - **Break the UI on purpose:** have Claude try weird input in every form (very long unbroken email, long names, right-to-left text, empty) and show screenshots.
 - **Design QA pass:** screenshot key pages on desktop, tablet and mobile in light and dark, have Claude score them against your design principles and list only the top 3 systemic problems. Fix, re-run; mark accepted ones as deliberate.
 - Claude runs typecheck, lint and tests, and reports exactly what **passed, failed or wasn't run**. Fast checks inside the loop (typecheck and lint after each edit, about a second); the full test suite before calling it done.

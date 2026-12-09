@@ -1,8 +1,8 @@
 ---
 title: "I’m making a Mac app instead (why and how)"
 link: https://www.youtube.com/watch?v=RpAo3DGkgjE
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 06-architecture-your-default-stack, 07-building-with-agents; test waitlist users before wide onboarding, native only when system APIs need it, AI weak on Mac-native Swift"
 added: 2026-12-09
 ---
 

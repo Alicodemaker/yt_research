@@ -1,8 +1,8 @@
 ---
 title: "How I Built The PERFECT AI Agent In 1 Week (And Why I CANT Release It)"
 link: https://www.youtube.com/watch?v=_h2EnRfxMQE
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; agent = model+tools+loop, Agent SDK vs Vercel AI SDK, skills/tools/memory design, cost, B2B fit, VPS deploy; subscription-use claim flagged vs Docs"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Built An iMessage AI Agent You Can Copy (Open Source)"
 link: https://www.youtube.com/watch?v=ZpmKjDDbqHs
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps, resources/02-ai-tools; sub-agent per task with few tools, Composio, open-source template tips; Boop repo entry + upgrade-boop skill line"
 added: 2026-12-09
 ---
 

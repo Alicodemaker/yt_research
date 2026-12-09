@@ -1,8 +1,8 @@
 ---
 title: "How My App Is Doing (4 Month Update)"
 link: https://www.youtube.com/watch?v=yj33J3f2Zgk
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; churned-user emails, education via onboarding, PostHog AI chat for retention insights. AI eval work already in 12."
 added: 2026-12-09
 ---
 

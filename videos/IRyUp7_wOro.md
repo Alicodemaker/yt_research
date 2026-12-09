@@ -1,8 +1,8 @@
 ---
 title: "Step by step of creating a new feature for my productivity app (a floating timer) - Ellie ep. 9"
 link: https://www.youtube.com/watch?v=IRyUp7_wOro
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs; seven-step feature process with V1 to V5 roadmap"
 added: 2026-12-09
 ---
 

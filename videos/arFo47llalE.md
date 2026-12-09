@@ -1,8 +1,8 @@
 ---
 title: "Design with me 🌟 launching an app in 6 weeks, new features, illustrations, lessons learned"
 link: https://www.youtube.com/watch?v=arFo47llalE
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; honest paywall (say where cost goes, no dark patterns). Rest is iOS widgets and Apple Health, left out"
 added: 2026-12-09
 ---
 

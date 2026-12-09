@@ -1,8 +1,8 @@
 ---
 title: "My App Hit $1000/mo (But We Have A Problem)"
 link: https://www.youtube.com/watch?v=x-XIo_RyMek
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps, 11-launch-monitoring; classify edit first, cheap model for portion edits; talk to users for retention. Photo scan and micronutrients are product features, left out."
 added: 2026-12-09
 ---
 

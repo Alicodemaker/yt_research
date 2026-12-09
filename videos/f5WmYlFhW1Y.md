@@ -1,8 +1,8 @@
 ---
 title: "Finally launching my new budgeting app! (pricing, getting rejected 3 times, growth plans)"
 link: https://www.youtube.com/watch?v=f5WmYlFhW1Y
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 16-where-the-creators-disagree; pricing (start low, grandfather, lifetime 3x yearly), no-card trial, welcome email and feedback board early. App Store screenshots and review rejections left out (iOS-only)."
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How to Actually Learn UI/UX Design On Your Own (+ day in the life)"
 link: https://www.youtube.com/watch?v=OedkSJ7QHZg
-status: New
-note: ""
+status: On hold
+note: "Learn-to-design resource list (Laws of UX, free courses, communities) for a design career; nothing for building with AI. Needs a decision whether a design-learning list belongs in the guide; names are unverified"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I'm Building My First Real App"
 link: https://www.youtube.com/watch?v=bVEGq67YPXA
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation; ideas from own friction, rough version used for real, build for one user, one-day sites, build where the problem happens"
 added: 2026-12-09
 ---
 

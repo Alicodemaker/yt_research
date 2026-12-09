@@ -1,8 +1,8 @@
 ---
 title: "My rapid app iteration process (also budgeting apps are hard) | Building Luna ep.4"
 link: https://www.youtube.com/watch?v=Iv9Jj-sYp74
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation; usable version in hand early, show screenshot unprompted, cut unused screens, edge cases are normal"
 added: 2026-12-09
 ---
 

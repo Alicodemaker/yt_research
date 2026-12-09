@@ -1,8 +1,8 @@
 ---
 title: "We Built An App And Got 100 Users!"
 link: https://www.youtube.com/watch?v=ghxgQaxZ9Kw
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 11-launch-monitoring; waitlist from day one, onboarding in waves. Widgets, streaks, badges are mobile-only (streaks already in 05)."
 added: 2026-12-09
 ---
 

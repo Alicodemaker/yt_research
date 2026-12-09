@@ -1,8 +1,8 @@
 ---
 title: "Speed coding a Notion integration for my productivity app (mini weekend hackathon w/ friends 👨‍💻)"
 link: https://www.youtube.com/watch?v=nR9YZM3AnOI
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 11-launch-monitoring; Notion integration polling/rate limits, feature flag and analytics with PostHog"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "My approach to experimental features (and why they don't make it into the product)"
 link: https://www.youtube.com/watch?v=tShK1pruNJ8
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; AI label suggester, trust threshold, context examples"
 added: 2026-12-09
 ---
 

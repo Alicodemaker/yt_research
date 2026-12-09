@@ -1,8 +1,8 @@
 ---
 title: "Design with me: first screens for a new app | details, thought process, Figma tips & walkthrough"
 link: https://www.youtube.com/watch?v=0DuDzsGu1e4
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; structure before colour (grey layout first, dashboards: clarity over personality, preview often)"
 added: 2026-12-09
 ---
 

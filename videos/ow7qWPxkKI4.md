@@ -1,8 +1,8 @@
 ---
 title: "The tech stack I'm using to build my new budgeting app | Building Luna ep.3"
 link: https://www.youtube.com/watch?v=ow7qWPxkKI4
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 16-where-the-creators-disagree; pick tools by goal, modular backend behind an API, Firebase vs Supabase"
 added: 2026-12-09
 ---
 

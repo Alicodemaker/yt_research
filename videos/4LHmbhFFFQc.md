@@ -1,8 +1,8 @@
 ---
 title: "This 'Simple' Feature Almost Broke My App (1 Month Later...)"
 link: https://www.youtube.com/watch?v=4LHmbhFFFQc
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs; list competitor cases before scoping a seemingly simple feature (only the carry-over lesson; budgeting-app specifics left out)"
 added: 2026-12-09
 ---
 

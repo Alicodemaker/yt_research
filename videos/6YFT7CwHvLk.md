@@ -1,8 +1,8 @@
 ---
 title: "My app's first week (what actually happened)"
 link: https://www.youtube.com/watch?v=6YFT7CwHvLk
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring; signup/paywall funnel numbers, onboarding before account, paywall close gives no-card trial. Mobile-only parts (Apple Health) left out."
 added: 2026-12-09
 ---
 

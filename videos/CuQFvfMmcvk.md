@@ -1,8 +1,8 @@
 ---
 title: "Speed coding a new feature for my app (with my friend) - Mini Hackathon + learning AWS S3"
 link: https://www.youtube.com/watch?v=CuQFvfMmcvk
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 11-launch-monitoring; private-bucket file uploads with signed URLs, cleanup on delete, power-features switch"
 added: 2026-12-09
 ---
 
