@@ -78,4 +78,4 @@
   - **#38 Occasionally useful (design):** documentary deep dives on why interfaces work (Linear, animations, text, messaging, notifications). Builds taste and UX understanding, not how-to.
 - [https://www.youtube.com/@kevinpowell/videos](https://www.youtube.com/@kevinpowell/videos)
   - **#39 Occasionally useful (fundamentals):** modern CSS, weekly. Good for L3/L4 and for checking the CSS Claude writes.
-- **#40–43 Not about workflow:** [Riley Brown](https://www.youtube.com/@rileybrownai/videos) (#39, news) · [Marc Lou](https://www.youtube.com/@marc-lou/videos) (#40, vlogs and founder stories) · [Starter Story](https://www.youtube.com/@starterstory/videos) (#41, founder stories) · [Cody Schneider](https://www.youtube.com/@codyschneiderx/videos) (#42, marketing)
+- **#40–43 Not about workflow:** [Riley Brown](https://www.youtube.com/@rileybrownai/videos) (#40, news) · [Marc Lou](https://www.youtube.com/@marc-lou/videos) (#41, vlogs and founder stories) · [Starter Story](https://www.youtube.com/@starterstory/videos) (#42, founder stories) · [Cody Schneider](https://www.youtube.com/@codyschneiderx/videos) (#43, marketing)
