@@ -41,7 +41,7 @@
 - Keep your Astro starter as a template repo and turn repeated steps (SEO check, launch check, area pages) into skills.
 - AI chat widgets on client sites always need a way to reach a human.
 - Run all copy through an anti-slop pass, then the client's real words.
-- Plain HTML or Astro beats WordPress unless an existing plugin saves you days of work.
+- Plain HTML or Astro beats WordPress unless an existing plugin saves you days of work. If a client site must be WordPress, Novamira (AI tools list) lets an AI agent work inside it; test on a copy with a backup first.
 - Framer: its built-in agents and branches are fine for drafts; the Framer MCP was flaky on fine layout and mobile.
 - **Qualify the client in the first call:** clients who want to edit visually or blog themselves need a CMS (Pages CMS) or are better on Framer/WordPress; time-poor clients who email changes are the best fit.
 - **Before choosing what to build for a client, ask:** "what would break first if 500 new clients came tomorrow?" Build for that bottleneck, not just the first client.
