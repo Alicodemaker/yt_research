@@ -1,8 +1,8 @@
 ---
 title: "App Branding Masterclass"
 link: https://www.youtube.com/watch?v=JDwxt9fHofk
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; mascot recipe with image models and naming advice"
 added: 2026-12-09
 ---
 

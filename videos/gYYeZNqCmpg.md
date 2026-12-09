@@ -1,8 +1,8 @@
 ---
 title: "How to design apps that stand out ⭐️ full design tutorial"
 link: https://www.youtube.com/watch?v=gYYeZNqCmpg
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 16-where-the-creators-disagree; screenshot frenzy then group, brand/assets from Canva with licence note, UX-first order (disagreement row)"
 added: 2026-12-09
 ---
 

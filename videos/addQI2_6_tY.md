@@ -1,8 +1,8 @@
 ---
 title: "How I Avoid Generic AI Generated Designs"
 link: https://www.youtube.com/watch?v=addQI2_6_tY
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 02-ai-tools; name the style not the vibe (style vocabulary, far-apart exploration, blending), 50 design styles article link"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Designing + Vibe Coding an iOS App Live (Claude Code)"
 link: https://www.youtube.com/watch?v=lqKdtk_G6JU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; prompt with the app's design language + screenshots, relative/numeric tweaks, Canva stickers vs AI look (iOS-specific parts left out)"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "My App Design Process: What Took Me 5 Years to Learn in 10 Minutes"
 link: https://www.youtube.com/watch?v=H0czeRyXPxA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; mood board first, test with real data, cut what you ignore, preview at real size, polls (mobile search feature, technique carries over)"
 added: 2026-12-09
 ---
 

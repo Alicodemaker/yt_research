@@ -1,8 +1,8 @@
 ---
 title: "My process for beginning any new design project (+ day in the life)"
 link: https://www.youtube.com/watch?v=h3HXA3yet7k
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; dashboard is not a landing page, preview at real size, duplicate frames before big changes, industry colour habits"
 added: 2026-12-09
 ---
 

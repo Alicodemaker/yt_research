@@ -1,8 +1,8 @@
 ---
 title: "How I Built a Full App in ONE Week Using AI (My Actual Workflow + Advice)"
 link: https://www.youtube.com/watch?v=Q13QOgwoF0E
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents; UI with dummy data, then data model, then connect, then polish (Cursor/Claude 3.7 details left out as outdated)"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "My Full Process for Redesigning a Landing Page with AI (Framer Tutorial)"
 link: https://www.youtube.com/watch?v=O66oMlDtTsA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 16-where-the-creators-disagree; Framer agent site audit order, branches, Claude Code on a Framer project (sponsored demo), titles/alt text pass"
 added: 2026-12-09
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Am I still using Claude Code (2 month update)?"
 link: https://www.youtube.com/watch?v=0jpcFxY_38k
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 09-code-review, 02-ai-tools; background dev server, research hand-off, GitHub Action review for solo devs, Context7 entry"
 added: 2026-12-09
 ---
 

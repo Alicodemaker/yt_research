@@ -1,8 +1,8 @@
 ---
 title: "How I Make Landing Pages For My Apps"
 link: https://www.youtube.com/watch?v=Nn23ZVdu6_A
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 16-where-the-creators-disagree; app landing/waitlist page tips, Framer (Wireframer, Workshop, analytics, SEO), Framer vs code disagreement"
 added: 2026-12-09
 ---
 

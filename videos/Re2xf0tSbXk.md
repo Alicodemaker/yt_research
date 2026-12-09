@@ -1,8 +1,8 @@
 ---
 title: "How to start any design project in 2026 ⭐️ UI, UX, Web & Mobile Apps, Branding, Landing Pages"
 link: https://www.youtube.com/watch?v=Re2xf0tSbXk
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 13-client-website-playbook, 16-where-the-creators-disagree; UI vs UX lens, industry colour habits, brand before pages, client discovery, revision rounds, landing page goal"
 added: 2026-12-09
 ---
 

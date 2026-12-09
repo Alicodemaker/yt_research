@@ -1,8 +1,8 @@
 ---
 title: "How to Redesign a Landing Page in One Day (Framer Tutorial)"
 link: https://www.youtube.com/watch?v=RUPVsV8IP0w
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; landing page redesign process (goal first, 20-30 min inspiration, borrow sections from templates, Framer animation recipe, breakpoints variants)"
 added: 2026-12-09
 ---
 

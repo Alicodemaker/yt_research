@@ -1,8 +1,8 @@
 ---
 title: "Turns Out I Wasn't Charging Enough as a Designer"
 link: https://www.youtube.com/watch?v=Z8oQ97IXAuo
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; real hourly rate check, revision cap in contract, raise rates after each project"
 added: 2026-12-09
 ---
 

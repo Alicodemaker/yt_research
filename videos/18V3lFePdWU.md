@@ -1,8 +1,8 @@
 ---
 title: "How I Get AI To Follow My Designs (In-Depth Walkthrough)"
 link: https://www.youtube.com/watch?v=18V3lFePdWU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; screenshot-to-code recipe (60% first shot, section-by-section fixes, parallel agents, park stuck items, animations, variations, placeholder images)"
 added: 2026-12-09
 ---
 

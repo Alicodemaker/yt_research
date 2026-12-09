@@ -1,8 +1,8 @@
 ---
 title: "What I learned from vibe coding for the first time | advice, tips, mistakes to avoid"
 link: https://www.youtube.com/watch?v=05yVOfmjhzU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; name real products as references, relative changes, user context, layered prompts, prompt journal"
 added: 2026-12-09
 ---
 

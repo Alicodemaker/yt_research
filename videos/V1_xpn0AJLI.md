@@ -1,8 +1,8 @@
 ---
 title: "How to Prototype your Designs in 2026 ✨ Vibe coding, Anything.com, Claude Code, Figma, Paper"
 link: https://www.youtube.com/watch?v=V1_xpn0AJLI
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 02-ai-tools, 16-where-the-creators-disagree; prototype routes (Claude Code, anything.com, Figma, Paper), exact numbers in prompts, skip-permissions note"
 added: 2026-12-09
 ---
 
