@@ -40,40 +40,42 @@
   - **#19 Strong support (design):** short UI/UX explainers, including what vibe coding can't fix about your website. Important for keeping generated UI to a perfect standard.
 - [https://www.youtube.com/@madebychip.design/videos](https://www.youtube.com/@madebychip.design/videos)
   - **#20 Strong support (design):** Chip Dong Lim (Made by Chip). Designing with AI agents: spotting AI slop, turning a captured site into a design system (Paper + Claude Code), and the "Builder Series" / Agentic Design Workflows playlist where designers show their real setups (Paper, Silt, Lunagraph, Conductor). Start with "Why All AI-Generated Websites Look the Same (And How to Fix It)". Discloses ambassador codes (Lunagraph); site and workbooks in text → sources.
+- [https://www.youtube.com/@ceciliakimdesign/videos](https://www.youtube.com/@ceciliakimdesign/videos)
+  - **#21 Strong support (design):** Cecilia Kim, a UX/UI designer (Chris Raroque's wife) now designing and vibe coding her own apps with Claude Code. The designer's side of the Raroque workflow: starting a design project, avoiding generic AI designs, prototyping with Claude Code, Figma and Paper, designing a first app step by step (15 steps), App Store screenshots, and landing page redesigns in Framer. Start with "How I Avoid Generic AI Generated Designs" and "I'm Launching My First App. Here's How I Designed It". Older videos are mostly freelance and career vlogs.
 - [https://www.youtube.com/@paytonclarksmith/videos](https://www.youtube.com/@paytonclarksmith/videos)
-  - **#21 Strong support (websites):** building client websites with Claude that look good, plus selling web design.
+  - **#22 Strong support (websites):** building client websites with Claude that look good, plus selling web design.
 - [https://www.youtube.com/@rinodeboer/videos](https://www.youtube.com/@rinodeboer/videos)
-  - **#22 Strong support (websites):** long-time WordPress/Elementor teacher now building sites with AI: HTML prototypes from Opus vs GPT, his own plugin that makes page builders optional. Clear step-by-step tutorials.
+  - **#23 Strong support (websites):** long-time WordPress/Elementor teacher now building sites with AI: HTML prototypes from Opus vs GPT, his own plugin that makes page builders optional. Clear step-by-step tutorials.
 - [https://www.youtube.com/@lytbox_academy/videos](https://www.youtube.com/@lytbox_academy/videos)
-  - **#23 Strong support (websites):** Jeffrey @ Lytbox, web design mentor for freelancers and agencies. Recent: Claude Code + MCP for site builders (Relume, CrocoBuilder, Bricks), open source CMS.
+  - **#24 Strong support (websites):** Jeffrey @ Lytbox, web design mentor for freelancers and agencies. Recent: Claude Code + MCP for site builders (Relume, CrocoBuilder, Bricks), open source CMS.
 - [https://www.youtube.com/@fluxacademy/videos](https://www.youtube.com/@fluxacademy/videos)
-  - **#24 Strong support (websites):** web design as a business (real proposals, pricing) plus AI site building with Relume.
+  - **#25 Strong support (websites):** web design as a business (real proposals, pricing) plus AI site building with Relume.
 - [https://www.youtube.com/@Corbin_Brown/videos](https://www.youtube.com/@Corbin_Brown/videos)
-  - **#25 Occasionally useful:** quick project-based builds and AI coding tool walkthroughs.
+  - **#26 Occasionally useful:** quick project-based builds and AI coding tool walkthroughs.
 - [https://www.youtube.com/@StefanRows/videos](https://www.youtube.com/@StefanRows/videos)
-  - **#26 Occasionally useful.** Goes into workflows and interesting ideas.
+  - **#27 Occasionally useful.** Goes into workflows and interesting ideas.
 - [https://www.youtube.com/@Wanderloots/videos](https://www.youtube.com/@Wanderloots/videos)
-  - **#27 Occasionally useful:** mostly Google AI Studio, not Claude Code.
+  - **#28 Occasionally useful:** mostly Google AI Studio, not Claude Code.
 - [https://www.youtube.com/@nicksaraev/videos](https://www.youtube.com/@nicksaraev/videos)
-  - **#28 Occasionally useful:** long courses, good as a reference.
+  - **#29 Occasionally useful:** long courses, good as a reference.
 - [https://www.youtube.com/@GregIsenberg/videos](https://www.youtube.com/@GregIsenberg/videos)
-  - **#29 Occasionally useful:** mainly for guest episodes, like the ones with Ras Mic and Raroque.
+  - **#30 Occasionally useful:** mainly for guest episodes, like the ones with Ras Mic and Raroque.
 - [https://www.youtube.com/@LiamOttley/videos](https://www.youtube.com/@LiamOttley/videos)
-  - **#30 Occasionally useful.** Covers ai tuts, tools and workflows.
+  - **#31 Occasionally useful.** Covers ai tuts, tools and workflows.
 - [https://www.youtube.com/@elie2222/videos](https://www.youtube.com/@elie2222/videos)
-  - **#31 Occasionally useful.** Goes over interesting ai tools and has some interesting ideas like opensource dots.
+  - **#32 Occasionally useful.** Goes over interesting ai tools and has some interesting ideas like opensource dots.
 - [https://www.youtube.com/@Itssssss_Jack/videos](https://www.youtube.com/@Itssssss_Jack/videos)
-  - **#32 Occasionally useful:** Claude Code and Claude Design for websites, plus n8n and agency content.
+  - **#33 Occasionally useful:** Claude Code and Claude Design for websites, plus n8n and agency content.
 - [https://www.youtube.com/@peteryangyt/videos](https://www.youtube.com/@peteryangyt/videos)
-  - **#33 Occasionally useful:** interviews with builders and Claude Design walkthroughs.
+  - **#34 Occasionally useful:** interviews with builders and Claude Design walkthroughs.
 - [https://www.youtube.com/@jesseshowalter/videos](https://www.youtube.com/@jesseshowalter/videos)
-  - **#34 Occasionally useful:** product design, Framer and AI website builds.
+  - **#35 Occasionally useful:** product design, Framer and AI website builds.
 - [https://www.youtube.com/@wptuts/videos](https://www.youtube.com/@wptuts/videos)
-  - **#35 Occasionally useful (websites):** WordPress builders moving to AI site building with full design control, plus the web design business shift.
+  - **#36 Occasionally useful (websites):** WordPress builders moving to AI site building with full design control, plus the web design business shift.
 - [https://www.youtube.com/@designcourse/videos](https://www.youtube.com/@designcourse/videos)
-  - **#36 Occasionally useful (design):** UI design classics plus Claude Design without slop and creative MCPs.
+  - **#37 Occasionally useful (design):** UI design classics plus Claude Design without slop and creative MCPs.
 - [https://www.youtube.com/@enricotartarotti/videos](https://www.youtube.com/@enricotartarotti/videos)
-  - **#37 Occasionally useful (design):** documentary deep dives on why interfaces work (Linear, animations, text, messaging, notifications). Builds taste and UX understanding, not how-to.
+  - **#38 Occasionally useful (design):** documentary deep dives on why interfaces work (Linear, animations, text, messaging, notifications). Builds taste and UX understanding, not how-to.
 - [https://www.youtube.com/@kevinpowell/videos](https://www.youtube.com/@kevinpowell/videos)
-  - **#38 Occasionally useful (fundamentals):** modern CSS, weekly. Good for L3/L4 and for checking the CSS Claude writes.
-- **#39–42 Not about workflow:** [Riley Brown](https://www.youtube.com/@rileybrownai/videos) (#39, news) · [Marc Lou](https://www.youtube.com/@marc-lou/videos) (#40, vlogs and founder stories) · [Starter Story](https://www.youtube.com/@starterstory/videos) (#41, founder stories) · [Cody Schneider](https://www.youtube.com/@codyschneiderx/videos) (#42, marketing)
+  - **#39 Occasionally useful (fundamentals):** modern CSS, weekly. Good for L3/L4 and for checking the CSS Claude writes.
+- **#40–43 Not about workflow:** [Riley Brown](https://www.youtube.com/@rileybrownai/videos) (#39, news) · [Marc Lou](https://www.youtube.com/@marc-lou/videos) (#40, vlogs and founder stories) · [Starter Story](https://www.youtube.com/@starterstory/videos) (#41, founder stories) · [Cody Schneider](https://www.youtube.com/@codyschneiderx/videos) (#42, marketing)
