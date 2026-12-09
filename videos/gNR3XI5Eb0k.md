@@ -1,8 +1,8 @@
 ---
 title: "I was wrong about Claude Code (UPDATED AI workflow tutorial)"
 link: https://www.youtube.com/watch?v=gNR3XI5Eb0k
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents; commit-often-as-checkpoint workflow and sibling-codebase context. Skipped outdated: no checkpoints claim, Sonnet 4/Opus 4, Cursor comparison, $200 plan pricing"
 added: 2026-12-09
 ---
 

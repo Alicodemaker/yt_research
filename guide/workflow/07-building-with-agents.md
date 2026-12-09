@@ -11,6 +11,8 @@
 - **Talk to it like a senior colleague:** *"What do you think? Is there a better way?"*
 - **Ownership line for refactors:** add "You are the owner and long-term maintainer of this codebase; its design is up to you." Per Anthropic's prompting guide (seen via Simon Willison), it makes the model merge duplicated code far more often, but it costs more tokens and makes changes you didn't ask for, so leave it out of small fixes (Nate Herk; effect size not checked).
 - **Failed 2–3 times?** /rewind or start a fresh session with a better prompt. Don't keep correcting.
+- **Commit often as your checkpoint:** commit each time you are happy with a change; if the next one goes wrong, discard it or revert the commit. Then review the diff like a pull request before accepting, even when the agent is usually right.
+- **Give it the sibling codebase as read context:** when working on the front end, point Claude at the back end's folder (or add it as an extra directory) so it knows how the API works. Say whether it may edit there or only read.
 - Ask Claude to explain important changes, so you learn the codebase while you build.
 **Running several agents**
 - 2–4 at a time is plenty. Too many if Claude is waiting on you more than 10–20% of the time.
