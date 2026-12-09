@@ -180,6 +180,13 @@
     - Spotting slop: **cover the logo and ask whether the page could belong to any of 100 products**, then check six things: a tiny eyebrow above every headline, gradients with no brand reason, default fonts with mono as decoration, pills, badges and too many buttons, emoji, stock icons and generic mascots, the same layout again and again. Each has a one-sentence fix (toggle 17).
     - Stop drift: **end every prompt with "Use only the colours, fonts, sizes and spacing from the design system artboard."**
     - Not a complete system: one evening is a strong start. Next steps he lists: keep tokens in code and Paper the same, add checks that catch colours and fonts outside the system, share rules across products, decide who owns changes.
+  - ▸ [**The AI Use Case Discovery Template**](https://www.optimizely.com/ai) (Optimizely, 8-page PDF "From busywork to breakthroughs", read from the user's copy; the link is the address printed on it)
+    - Where to start with AI: **pick a frequent, repeatable task** (campaign launch, content production, reporting). The work you do most is where the most value is.
+    - Mapping it: **write every step from plan to completion as it happens today**, nothing skipped or assumed, and don't jump to fixes yet.
+    - Finding the opportunities: **mark steps that are time-consuming, high-effort, or not the quality needed** (admin-heavy campaign set-up, long feedback loops on emails and blog posts, digging up historic performance, inconsistent UTM naming).
+    - Choosing the problem: **ask "why?" 3–5 times per step and stop only at the real problem**. The root cause becomes the agent's problem statement.
+    - Briefing the agent: **seven sections**: problem statement, 3–5 use cases, purpose, how it works, required inputs (a table with example values), deliverables, time and cost savings (before/after per run, monthly and annual). Full template in toggle 17.
+    - Their example: **a GA4 web traffic report agent** (last 30 days vs the previous 30, traffic, conversions, bounce rate), said to cut a report from 2–3 hours to about 5 minutes. It's a promo for Optimizely's own GA4 agent.
   - ▸ some tips for coding with ai
     1. Use structured outputs instead of regex. Make AI return data in a required format using schemas, tool calls, or response formats. This reduces errors when processing AI responses.
     2. Use prompt caching. Cache the parts of a prompt that do not change between requests. This can make repeated AI calls faster and cheaper.

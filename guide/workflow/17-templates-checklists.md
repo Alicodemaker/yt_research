@@ -117,4 +117,21 @@
     5. `Replace emoji and stock icons with icons in the design system's icon style.`
     6. `Vary the section layouts and spacing. Don't repeat the same card layout more than twice in a row.`
   - **End every prompt with:** `Use only the colours, fonts, sizes and spacing from the design system artboard.`
+- ▸ 📄 AI use case discovery + agent brief (Optimizely template; adapt "marketing" to your own work)
+  1. **Map the current workflow** of one frequent, repeatable task (e.g. campaign launch, content production, reporting), every step from plan to done, as it happens today. Their stages: Plan → Create → Layout/Publish → Personalize → Experiment → Analyze (examples: pull historic performance to inform the plan, create UTMs for a social campaign, build the landing page, set up dynamic content variants, A/B test headline copy, pull performance dashboards). No solutions yet.
+  2. **Mark the opportunities:** steps that are time-consuming, high-effort, or not the quality needed (examples: admin-heavy campaign set-up, long feedback loops for emails and blog posts, finding and analysing historic performance, inconsistent UTM creation or naming).
+  3. **Find the root cause:** for each marked step ask "why?" up to five times. Root cause = problem statement.
+  4. **Write the agent brief:**
+
+     | Section | What it contains |
+     | --- | --- |
+     | Problem statement | The pain point: what was slow, expensive, manual or broken before, from the team's view |
+     | Use cases | 3–5 realistic scenarios of who uses it for what |
+     | Purpose | Why it exists in the wider workflow: the gap it fills and who it's for |
+     | How it works | Plain language: inputs in, process, outputs out |
+     | Required inputs | Table of every parameter, with a description and an example value |
+     | Deliverables | Bullet list of what it actually produces |
+     | Time & cost savings | Before/after time and cost per run, plus monthly and annual impact |
+
+  - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
 - ▸ ✅ Pre-launch checklist: the launch items are in toggle 11 and the security items in toggle 18. Also check: Lighthouse 90–100 on key pages, backups/export of data possible, custom domain + HTTPS.
