@@ -19,6 +19,7 @@
    - **Title and thumbnail before the script:** if you can't write a title and thumbnail you'd click, the idea isn't ready. Keep the title almost word for word on the search phrase; ask for five thumbnail concepts from what works in the niche.
    - **Bookend rule for the script:** you give the first 10% (stories, results, contrarian takes; dictate, then let Claude interview you for a unique angle), the AI writes the middle 80%, you rewrite the last 10%. Run a proofreading skill in between to remove repeated ideas and AI phrasing.
    - Put the visual effort in the first 30 seconds, where most viewers leave: B-roll, motion graphics, soft music. Optional.
+   - Editing the reel or Short with an agent: Nate Herk's Herk Edit Kit ([github.com/nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit); full entry in AI tools → AI Skills). Optional; not tested.
 7. **Short-form creator program** (Composio's, as Gao describes it): inexperienced, cheap creators, each on a new account made only for the product, 1–3 videos a day, base pay per post plus performance bonuses. You supply scripts, references and overlays so they only film. Creators own the accounts. Referral bonuses recruit more creators. Cheaper than paid ads for reach; other creators then post about you unpaid.
 8. **Launch platforms** (Elie Steinbock's order):
    - Organise the Product Hunt launch like a campaign: a launch on X, your email list, friends who have older accounts. Aim for the day's top 5 early; organic votes follow if the product is interesting.
