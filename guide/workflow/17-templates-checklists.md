@@ -77,4 +77,44 @@
   - Shipped: ... (PR link)
   - Next: ...
   ```
+- ▸ 📄 Design system prompts (Chip's workbook, Paper + Claude Code or Codex; replace the [brackets])
+  - **Build the design system** (Paper open, a brand artboard and a template design system artboard in the file):
+    ```
+    Inputs
+    - Source brand: [brand name], found in the artboard [artboard name] on the [page name] page of this Paper file.
+    - Template: [existing design system artboard]. Use it for structure and depth only.
+    - Document fonts: [heading font] for headings, [body font] for body text, [mono font] for values and specs.
+
+    Task
+    Build a complete design system for the source brand as a new artboard. Don't edit the template or the source artboard. Replace any earlier attempt I name, and leave everything else alone.
+
+    1. Record the source brand first, before designing anything. Read the source artboard and extract exact values with get_computed_styles and get_jsx. Don't estimate from screenshots. Build an inventory of everything that appears:
+    - every colour, with its hex, where it's used and what it's used for
+    - every font family, size, weight, line height, letter spacing and text case
+    - corner radii, borders, shadows, spacing and gaps
+    - every distinct component and its variants and states
+    - every icon, illustration, image and decorative device
+    - the wordmark and logo, in every colour version that appears
+    Show me the inventory in the chat before you build, and flag anything ambiguous or inconsistent.
+
+    2. Use the template for structure only. Copy its section order, how deep each section goes, and the pattern for each specimen: a label, the example, and a spec line. The sections are: Brand, Colour, Typography, Components, Icons, Illustration and imagery. Skip or add sections only where the source brand requires it.
+
+    3. Don't carry anything over from the template's brand. No colours, fonts, copy, logos, icons or imagery from the template's brand. Every image and icon must come from the source artboard or be drawn in its style. If the source doesn't contain an asset a section needs, leave a labelled placeholder and list it at the end. Don't substitute an asset from another brand.
+
+    4. Match the source brand's character. Describe the brand's style in your own words from what you recorded: its tone, density, shape language and use of colour. Make the document itself feel like the brand, with the same section styling, display type treatment and decorative devices. Keep the specimens clean and legible.
+
+    5. Tokens. Replace the template's tokens in the file with the source brand's: colour, font, radius and spacing. Bind the new artboard's fills and text to them.
+
+    6. Finish with a screenshot review of every section, a list of values you could not read exactly, a list of missing assets, and the tokens you created.
+    ```
+  - **A part is missing:** `Add the missing [part] to the design system artboard. Use exact values from the source artboard. Don't use anything from the template's brand.`
+  - **A new page:** `Referring to "[your design system artboard]" artboard, please create a [page] for [my product], which [what people can do or see on it].` (mobile: say 375 px wide)
+  - **Slop fixes, one line per problem:**
+    1. `Remove the small text above each headline.`
+    2. `Remove all gradients unless the design system defines one.`
+    3. `Use only the fonts in the design system. Use mono only for values and specs.`
+    4. `Remove the badges and pills. Keep one primary button in each section.`
+    5. `Replace emoji and stock icons with icons in the design system's icon style.`
+    6. `Vary the section layouts and spacing. Don't repeat the same card layout more than twice in a row.`
+  - **End every prompt with:** `Use only the colours, fonts, sizes and spacing from the design system artboard.`
 - ▸ ✅ Pre-launch checklist: the launch items are in toggle 11 and the security items in toggle 18. Also check: Lighthouse 90–100 on key pages, backups/export of data possible, custom domain + HTTPS.
