@@ -108,7 +108,7 @@
     6. Finish with a screenshot review of every section, a list of values you could not read exactly, a list of missing assets, and the tokens you created.
     ```
   - **A part is missing:** `Add the missing [part] to the design system artboard. Use exact values from the source artboard. Don't use anything from the template's brand.`
-  - **A new page:** `Referring to "[your design system artboard]" artboard, please create a [page] for [my product], which [what people can do or see on it].` (mobile: say 375 px wide)
+  - **A new page:** `Referring to "[your design system artboard]" artboard, please create a [page] for [my product], which [what people can do or see on it].` (mobile: say 375 px wide) In Claude Code you can add a slash command with the frame link: the workbook prints `/paper-desktop:code-to-design [link to your design system artboard]`, but toggle 5 uses `/paper-desktop:design-to-code`. Paper's MCP docs (read 2026-12-09) name neither, so which is right is not verified; try the one your Paper install lists.
   - **Slop fixes, one line per problem:**
     1. `Remove the small text above each headline.`
     2. `Remove all gradients unless the design system defines one.`
@@ -117,6 +117,7 @@
     5. `Replace emoji and stock icons with icons in the design system's icon style.`
     6. `Vary the section layouts and spacing. Don't repeat the same card layout more than twice in a row.`
   - **End every prompt with:** `Use only the colours, fonts, sizes and spacing from the design system artboard.`
+  - **Keep going** (the workbook's own next steps, not tried here): keep the tokens in your code and in Paper the same; add checks that catch colours and fonts outside your system; share rules across products and versions; decide who owns the design system and how changes get made.
 - ▸ 📄 AI use case discovery + agent brief (Optimizely template; adapt "marketing" to your own work)
   1. **Map the current workflow** of one frequent, repeatable task (e.g. campaign launch, content production, reporting), every step from plan to done, as it happens today. Their stages: Plan → Create → Layout/Publish → Personalize → Experiment → Analyze (examples: pull historic performance to inform the plan, create UTMs for a social campaign, build the landing page, set up dynamic content variants, A/B test headline copy, pull performance dashboards). No solutions yet.
   2. **Mark the opportunities:** steps that are time-consuming, high-effort, or not the quality needed (examples: admin-heavy campaign set-up, long feedback loops for emails and blog posts, finding and analysing historic performance, inconsistent UTM creation or naming).

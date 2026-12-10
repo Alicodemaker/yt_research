@@ -171,7 +171,7 @@
     - A reviewer sees a blank page: **share a build** instead of the dev server.
     - Privacy: **anyone with the link can comment until you quit**, so keep real keys off the page. Closing the terminal kills the link; notes stay in `FEEDBACK.md`.
     - Local only: `--no-tunnel`. No local server: **HTML to Link** (Made Good Designs) gives an uploaded static site a temporary link.
-  - ▸ [**Ship consistent UIs with AI: the workbook**](https://madebychip.com/ai-ui) (Made by Chip, AI Power Users workshop, 27 Oct 2026; PDF read from the user's copy, the full prompt is in toggle 17)
+  - ▸ [**Ship consistent UIs with AI: the workbook**](https://madebychip.com/ai-ui) (Made by Chip, AI Power Users workshop, 27 Oct 2026; PDF read from the user's copy and checked against toggle 17 on 2026-12-10, no differences in the prompts; the full prompt is in toggle 17; the "Open the worksheet" link is the Paper file with the mynewsbrief design system page to copy into your own file)
     - Before you start: **Paper Desktop (signed in), the Paper Chrome extension, the Paper MCP (check with `/mcp` in Claude Code) and a paid Claude Code or Codex plan**. The free Paper plan gives 100 agent actions a week, so save them. Four steps, about 70 minutes.
     - You have a website: **snapshot it with the Paper Chrome extension and paste it into Paper**. The snapshot copies anything generic too, so expect to change things.
     - No website yet: **write three words for how the product should feel and one it should not**, pick a reference ([getdesign.md](http://getdesign.md/)) and fonts and colours ([fontpair.co/playground](https://fontpair.co/playground)), and put logo or name, colours and two fonts on one Paper artboard.
