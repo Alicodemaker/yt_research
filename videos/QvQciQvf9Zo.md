@@ -1,8 +1,8 @@
 ---
 title: "Claude Just Released the New Rules of How to Prompt it"
 link: https://www.youtube.com/watch?v=QvQciQvf9Zo
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context — prompt less / state the goal, no verification rituals or forced subagents, budgets, effort first (blog not readable, retelling only)"
 added: 2026-12-10
 ---
 

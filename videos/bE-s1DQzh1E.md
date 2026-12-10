@@ -1,8 +1,8 @@
 ---
 title: "They're Lying to You About AI Agents (Here's What Claude ACTUALLY Said)"
 link: https://www.youtube.com/watch?v=bE-s1DQzh1E
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents — skill vs subagent three questions, 4x/15x token cost, skills field and context fork (checked against docs)"
 added: 2026-12-10
 ---
 

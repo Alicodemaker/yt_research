@@ -1,8 +1,8 @@
 ---
 title: "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)"
 link: https://www.youtube.com/watch?v=pswPMk4qqr4
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment — honeytoken tripwire hook on top of deny rules (Anthropic 93% figure checked in the post)"
 added: 2026-12-10
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How I Make AI Static Ads (in minutes)"
 link: https://www.youtube.com/watch?v=8-SACMzw9zA
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools — static-ads workflow (step 10) and static-ads skill under AI Skills"
 added: 2026-12-10
 ---
 

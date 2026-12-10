@@ -1,8 +1,8 @@
 ---
 title: "Build a 1-Person Business with AI Agents"
 link: https://www.youtube.com/watch?v=oYPrhYiPaMY
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 15-advanced-automation — paid-ads distribution and ad judges (step 11), agent departments that earn autonomy"
 added: 2026-12-10
 ---
 

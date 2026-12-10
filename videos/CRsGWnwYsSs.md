@@ -1,8 +1,8 @@
 ---
 title: "Stop Doing \"Comment-to-DM\" Wrong (Do This Instead)"
 link: https://www.youtube.com/watch?v=CRsGWnwYsSs
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — Instagram comment-to-DM email capture (step 12); sponsored by Omnisend"
 added: 2026-12-10
 ---
 

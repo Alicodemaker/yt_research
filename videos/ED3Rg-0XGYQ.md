@@ -1,8 +1,8 @@
 ---
 title: "Let's Build an AI That Finds Sales Leads for Me"
 link: https://www.youtube.com/watch?v=ED3Rg-0XGYQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — lead form to webhook to sheet with AI lead summary (step 13); sponsored by Zapier"
 added: 2026-12-10
 ---
 

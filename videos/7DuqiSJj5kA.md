@@ -1,8 +1,8 @@
 ---
 title: "Nano Banana 3 Just Changed Claude Web Design Forever"
 link: https://www.youtube.com/watch?v=7DuqiSJj5kA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui — Nano Banana 3 layered scroll-site workflow with scroll-craft"
 added: 2026-12-10
 ---
 

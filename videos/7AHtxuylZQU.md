@@ -1,8 +1,8 @@
 ---
 title: "Shadcn's Biggest Change Yet Is Here"
 link: https://www.youtube.com/watch?v=7AHtxuylZQU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui — UI SDK entry: shadcn create page option, install + skill command, Test button, creator's own numbers"
 added: 2026-12-10
 ---
 
