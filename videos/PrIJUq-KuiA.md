@@ -1,8 +1,8 @@
 ---
 title: "WordPress is different now..."
 link: https://www.youtube.com/watch?v=PrIJUq-KuiA
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; AI-in-WordPress workflow as a technique (reference site rebuild, screenshot fixes, client edit screen, Bricks system first); Shader tool not added (getshader.com blocked)"
 added: 2026-12-11
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Got Claude, Codex, and Gemini to Work Together"
 link: https://www.youtube.com/watch?v=-5qp6Z8sEGM
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost; consult-another-agent routing. Also AI tools (T3 Code entry: steer, stash, remote tips). Video-editing and clip workflow left out (out of scope)"
 added: 2026-12-11
 ---
 

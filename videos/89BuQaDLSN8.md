@@ -1,8 +1,8 @@
 ---
 title: "Endless UI With UI SDK And Neon Realtime"
 link: https://www.youtube.com/watch?v=89BuQaDLSN8
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps; Endless UI pattern: constrained output, one shared generator, budget cap and kill switch, output rule checks"
 added: 2026-12-11
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How To Use Cloudflare With AI For Beginners"
 link: https://www.youtube.com/watch?v=3HvA0ZE7P5g
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy; Cloudflare MCP/connector setup, access levels, read-only grant fix from Cloudflare docs"
 added: 2026-12-11
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Why We Left Framer (Claude & Codex Rebuilt Our Site in 2 Days)"
 link: https://www.youtube.com/watch?v=Ifza_aF0nWE
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 13-client-website-playbook, 16-where-the-creators-disagree; product mockups rebuilt as HTML from the app's code, SEO-safe site migration order, Framer-vs-code row; Granular itself not added (granular.build blocked)"
 added: 2026-12-11
 ---
 
