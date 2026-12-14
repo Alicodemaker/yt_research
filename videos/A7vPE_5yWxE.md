@@ -1,8 +1,8 @@
 ---
 title: "The AI Business I'd Start in 2027 With $0"
 link: https://www.youtube.com/watch?v=A7vPE_5yWxE
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; warm-network first clients, free pilot, send finished work first (generic AI-automation agency hype left out)"
 added: 2026-12-14
 ---
 

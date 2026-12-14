@@ -1,8 +1,8 @@
 ---
 title: "Beware When Building Your Website With AI"
 link: https://www.youtube.com/watch?v=1LCUcPJEpn0
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook, 05-design-ui; sell strategy and performance, not design alone; overloaded hero and uniform borders as slop tells"
 added: 2026-12-14
 ---
 

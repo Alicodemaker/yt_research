@@ -1,8 +1,8 @@
 ---
 title: "Fixed an AI slop website in 5 steps"
 link: https://www.youtube.com/watch?v=nX3S6_wGu_Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; five-step slop fix order (copy, colour, graphics, type, personality)"
 added: 2026-12-14
 ---
 

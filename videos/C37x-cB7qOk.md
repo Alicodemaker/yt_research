@@ -1,8 +1,8 @@
 ---
 title: "This Canva and Claude Combo feels like cheating"
 link: https://www.youtube.com/watch?v=C37x-cB7qOk
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools; Canva connector in Claude, brand brief, template-first and batch workflow for social carousels"
 added: 2026-12-14
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Start 1 Person AI Agency in 2027 ($100k/mo+)"
 link: https://www.youtube.com/watch?v=-TKvXpmISKE
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; send-the-finished-thing-first pitch, 30-day half-up-front project (rest is AI-agency hype, not web/app scope)"
 added: 2026-12-14
 ---
 

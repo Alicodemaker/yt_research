@@ -1,8 +1,8 @@
 ---
 title: "Your Claude Code Setup Won't Survive 2027"
 link: https://www.youtube.com/watch?v=I513fFJkXYY
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 15-advanced-automation, 12-ai-features-inside-your-apps; examples before prompt rewrites, goal/done/check prompt, skill with/without test, thin wrappers, MCP over own assistant"
 added: 2026-12-14
 ---
 

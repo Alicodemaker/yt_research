@@ -1,8 +1,8 @@
 ---
 title: "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)"
 link: https://www.youtube.com/watch?v=TNUPV_hMCo0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context; current-state + append-only log per wiki page, hook-injected core files, CLI scripts over MCP; personal-ops parts left out"
 added: 2026-12-14
 ---
 

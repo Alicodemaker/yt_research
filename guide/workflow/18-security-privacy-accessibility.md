@@ -21,6 +21,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] ⚠️ Secret scan before every push (gitleaks); rotate any key that was ever committed
 - [ ] Spend limit on every AI API key; after a host incident report, rotate all keys stored there
 - [ ] Dependabot alerts + security updates on. Public repos: secret scanning is free. Private personal repos get none, so rely on gitleaks there ([GitHub](../sources.md#github-dependabot--secret-scanning-push-protection))
+  - Easy start (one beginner video, not tested): ask the agent "Enable Dependabot alerts and security updates, then get one fix PR ready for review"; it enabled them, ran `npm audit` and opened a PR bumping an outdated Vite; read the PR, then merge. Dependabot is one layer only; add scheduled automations and a check in GitHub Actions on what merges to main. The video's claim that Dependabot has no schedule and only acts when you open a PR is not used: the Docs say it raises alerts and opens security-update PRs by itself.
 **Pipeline** ([Actions](../sources.md#github-actions-security-hardening))
 - [ ] Actions pinned to a full-length commit SHA; top-level `permissions: contents: read`; no `${{ }}` of PR titles/branch names inside `run:`
 **Client has no domain, hosting or email yet** ([Punktum dk](../sources.md#punktum-dk-dk-ownership-mitid--resellers-from-1-july-2026) · [Simply.com](../sources.md#simplycom-domain-dns-email--account-security) · [Hostinger](../sources.md#hostinger-domain-dns-email--account-security))

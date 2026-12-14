@@ -1,8 +1,8 @@
 ---
 title: "The Exact Proposal That Got Me My First Upwork Job (Zero Experience)"
 link: https://www.youtube.com/watch?v=9F9XUfttyns
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook; Upwork proposal 5-part structure"
 added: 2026-12-14
 ---
 

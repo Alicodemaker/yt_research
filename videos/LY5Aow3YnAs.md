@@ -1,8 +1,8 @@
 ---
 title: "How To Use GitHub Security For Beginners"
 link: https://www.youtube.com/watch?v=LY5Aow3YnAs
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility; prompt to enable Dependabot and get one fix PR; rest already covered"
 added: 2026-12-14
 ---
 
