@@ -1,8 +1,8 @@
 ---
 title: "Why AI Agents Break in Production (And How to Make Them Unbreakable)"
 link: https://www.youtube.com/watch?v=doT2Ngir3KA
-status: On hold
-note: "Read, not used yet: interview with Inngest founder on durable orchestration for production agents (vendor, infra); outcome evals already in toggle 12; not building/marketing a site"
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. Used: outcome scoring with real-world events, timeouts and A/B rollout; file-folder memory with a context sub-agent; prototype first, orchestration later. Left out: Inngest product claims, Stitch loops, Claude Code vs Antigravity token comparison"
 added: 2026-12-17
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I quit my 9-5 to build apps SOLO - here's my realistic experience"
 link: https://www.youtube.com/watch?v=EW0xXNYSQuw
-status: On hold
-note: "Restored 2026-12-17: user asked for a deeper review for usable tips (deleted earlier as off-topic)"
+status: Filed
+note: "Guide: 11-launch-monitoring. Used: solo-builder habits (one tiny task to start, ask paying users, stay off the feed, breaks, coworking). Left out: backstory, Scrimba ad, Easy Retro claim"
 added: 2026-12-17
 ---
 

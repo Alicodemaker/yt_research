@@ -1,8 +1,8 @@
 ---
 title: "Software is dead… I’m pivoting to hardware"
 link: https://www.youtube.com/watch?v=7xssoYr5zpc
-status: On hold
-note: "Restored 2026-12-17: user asked for a deeper review for usable tips (deleted earlier as off-topic)"
+status: Filed
+note: "Guide: 07-building-with-agents. Used: agent as guide for an unfamiliar build (photo of progress, tests by the agent, several fixes in one message). Left out: hardware details, sponsor ad"
 added: 2026-12-17
 ---
 

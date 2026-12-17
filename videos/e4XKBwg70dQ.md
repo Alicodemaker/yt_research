@@ -1,8 +1,8 @@
 ---
 title: "Master Claude Video Editing in 12 mins"
 link: https://www.youtube.com/watch?v=e4XKBwg70dQ
-status: On hold
-note: "Read, not used yet: Claude video-editing how-to (Whisper, FFmpeg, HyperFrames, Earshot); duplicates 19-marketing-traffic AI video editing section, nothing about bringing traffic to a site. Small extras not filed: save every version as a new file, record face and screen separately, ask for the plan first and graphics 'now and then'"
+status: Filed
+note: "Guide: 19-marketing-traffic. Duplicate of the AI video editing section; added only small extras (versions as new files, plan first, graphics cap, B-roll folder, style study, resume after limit, skill)"
 added: 2026-12-17
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How To Fine-Tuning Open-Weight AI Until It Beats Frontier"
 link: https://www.youtube.com/watch?v=NcqrqO_AvHs
-status: On hold
-note: "Restored 2026-12-17: user asked for a deeper review for usable tips (deleted earlier as off-topic)"
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. Used: fine-tune workflow (scrub data, labelled examples, base vs tuned graded by an expert, gold eval set, loop on data). Left out: Mobbin sponsor read, GPU prices, Grok Bot"
 added: 2026-12-17
 ---
 
