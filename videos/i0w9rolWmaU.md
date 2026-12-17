@@ -1,8 +1,8 @@
 ---
 title: "How I Built My Store's Marketing Assets With AI"
 link: https://www.youtube.com/watch?v=i0w9rolWmaU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 19-marketing-traffic — store visuals with Claude + image/video MCP: hero, test one product then roll out, ads from product page"
 added: 2026-12-17
 ---
 

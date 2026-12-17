@@ -1,8 +1,8 @@
 ---
 title: "The 7 Levels of Claude Code Users (and how to level up)"
 link: https://www.youtube.com/watch?v=Bv1fmIknjTU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context — yes/no checklist with evidence + stop after 3 tries; measurable rules with reasons; schedule only after checks pass (rest already in guide)"
 added: 2026-12-17
 ---
 

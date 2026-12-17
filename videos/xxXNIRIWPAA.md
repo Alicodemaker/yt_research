@@ -1,8 +1,8 @@
 ---
 title: "How I Use Claude To Get More Agency Clients"
 link: https://www.youtube.com/watch?v=xxXNIRIWPAA
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook — pre-call Claude audit of prospect vs competitors, shown together on the call"
 added: 2026-12-17
 ---
 

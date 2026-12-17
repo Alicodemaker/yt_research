@@ -19,6 +19,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Secrets set with `wrangler secret put`; local ones in `.dev.vars` / `.env`, both git-ignored
 - [ ] Astro: `context: "server", access: "secret"`; nothing secret in `PUBLIC_` variables
 - [ ] ⚠️ Secret scan before every push (gitleaks); rotate any key that was ever committed
+- [ ] Optional: keep a committed `.env.schema` so the coding agent sees variable names and types but never values, and scan with `varlock scan` (OrcDev's pick; see AI tools). Not tested here, and not a replacement for the secret store above.
 - [ ] Spend limit on every AI API key; after a host incident report, rotate all keys stored there
 - [ ] Dependabot alerts + security updates on. Public repos: secret scanning is free. Private personal repos get none, so rely on gitleaks there ([GitHub](../sources.md#github-dependabot--secret-scanning-push-protection))
   - Easy start (one beginner video, not tested): ask the agent "Enable Dependabot alerts and security updates, then get one fix PR ready for review"; it enabled them, ran `npm audit` and opened a PR bumping an outdated Vite; read the PR, then merge. Dependabot is one layer only; add scheduled automations and a check in GitHub Actions on what merges to main. The video's claim that Dependabot has no schedule and only acts when you open a PR is not used: the Docs say it raises alerts and opens security-update PRs by itself.

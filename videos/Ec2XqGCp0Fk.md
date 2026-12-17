@@ -1,8 +1,8 @@
 ---
 title: "GPT-6.3 Astra Makes $10K Websites Easy (Free Prompt)"
 link: https://www.youtube.com/watch?v=Ec2XqGCp0Fk
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui — hero-from-one-image workflow with a design reference (take only parts), motion as a separate prompt"
 added: 2026-12-17
 ---
 

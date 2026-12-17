@@ -1,8 +1,8 @@
 ---
 title: "Your AI Prompts Are Too Reasonable"
 link: https://www.youtube.com/watch?v=9dtDHgIfNVQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 09-code-review — delusional-prompts skill (TheOrcDev/skills, SKILL.md read) added under AI tools + AI Skills; different-model review rule and two-model argument"
 added: 2026-12-17
 ---
 

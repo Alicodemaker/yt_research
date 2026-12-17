@@ -1,8 +1,8 @@
 ---
 title: "Anthropic's New Rules for Building 24/7 AI Agents"
 link: https://www.youtube.com/watch?v=0GFJIq8QNbY
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation — permissions are scoped keys not prompts; automation vs agent; inbox/memory/quiet-start for always-on agents"
 added: 2026-12-17
 ---
 

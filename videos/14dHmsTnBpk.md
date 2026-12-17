@@ -1,8 +1,8 @@
 ---
 title: "Self-Running AI Businesses Are Here with Grok Bot"
 link: https://www.youtube.com/watch?v=14dHmsTnBpk
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — agent-run content directory: daily routines (analytics check, translate, health check, newsletter pre-send, winback), with the Google spam-policy caveat"
 added: 2026-12-17
 ---
 

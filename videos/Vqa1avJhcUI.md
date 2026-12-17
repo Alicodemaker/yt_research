@@ -1,8 +1,8 @@
 ---
 title: "Claude + Muse Video 2 Just Replaced Seedance"
 link: https://www.youtube.com/watch?v=Vqa1avJhcUI
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — brief a video model like a director, one clip with empty space + spreadsheet of offers; model comparison left out"
 added: 2026-12-17
 ---
 

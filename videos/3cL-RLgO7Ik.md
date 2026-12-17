@@ -1,8 +1,8 @@
 ---
 title: "How I created a full identity system for a manufacturing client (in 4 weeks)"
 link: https://www.youtube.com/watch?v=3cL-RLgO7Ik
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui — client identity process (directions not mood boards, merge, wordmark, shoot guide, supporting graphics)"
 added: 2026-12-17
 ---
 

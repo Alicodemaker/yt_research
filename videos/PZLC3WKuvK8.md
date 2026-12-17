@@ -1,8 +1,8 @@
 ---
 title: "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?"
 link: https://www.youtube.com/watch?v=PZLC3WKuvK8
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs, 02-ai-tools — one problem + success measure at the top of the PRD; one-problem-prd skill (coleam00/skills, SKILL.md read) under AI tools + AI Skills"
 added: 2026-12-17
 ---
 

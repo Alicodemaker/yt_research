@@ -1,8 +1,8 @@
 ---
 title: "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)"
 link: https://www.youtube.com/watch?v=COi3px3Y33g
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification — 'make no mistakes' doesn't verify; ask it to break/re-test; claim bigger than test; separate tester Claude"
 added: 2026-12-17
 ---
 

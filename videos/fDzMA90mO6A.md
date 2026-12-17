@@ -1,8 +1,8 @@
 ---
 title: "4 Open Source Tools That Feel Illegal To Be Free"
 link: https://www.youtube.com/watch?v=fDzMA90mO6A
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility, resources/02-ai-tools — Varlock (.env schema agents can read, secret scan); other 3 tools off-topic"
 added: 2026-12-17
 ---
 

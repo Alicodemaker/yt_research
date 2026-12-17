@@ -1,8 +1,8 @@
 ---
 title: "I Let Antigravity Build My Website… Holy Sh*t"
 link: https://www.youtube.com/watch?v=ME4MPQGxluU
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, resources/02-ai-tools — storyboard then lock hero then rest; Design Loop and SlopMonster entries (+ AI Skills lines)"
 added: 2026-12-17
 ---
 

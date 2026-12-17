@@ -1,8 +1,8 @@
 ---
 title: "Why AI Agents Break in Production (And How to Make Them Unbreakable)"
 link: https://www.youtube.com/watch?v=doT2Ngir3KA
-status: New
-note: ""
+status: On hold
+note: "Read, not used yet: interview with Inngest founder on durable orchestration for production agents (vendor, infra); outcome evals already in toggle 12; not building/marketing a site"
 added: 2026-12-17
 ---
 

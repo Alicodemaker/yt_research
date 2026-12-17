@@ -1,8 +1,8 @@
 ---
 title: "UI Design Is Solved"
 link: https://www.youtube.com/watch?v=9Wwi9zzH5kA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui — extract-taste skill as the way into step 2 of the design-system loop; full entry + AI Skills line in resources/02-ai-tools"
 added: 2026-12-17
 ---
 

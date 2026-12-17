@@ -1,8 +1,8 @@
 ---
 title: "Claude Just Changed Video Editing Forever"
 link: https://www.youtube.com/watch?v=TBDy_Wi40xw
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic — copy a working reel's format, test first 5-10 s, code-drawn faceless explainers (tool review itself left out)"
 added: 2026-12-17
 ---
 
