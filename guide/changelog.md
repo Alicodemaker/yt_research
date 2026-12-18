@@ -4,6 +4,7 @@
 
 | Date | What came in | Guide changes | Lessons affected |
 | --- | --- | --- | --- |
+| 2026-12-18 | User request: Mobbin MCP (docs.mobbin.com, mobbin.com/mcp and /pricing read after the user allowed mobbin.com and docs.mobbin.com) | AI tools: Mobbin MCP sub-entry (tools, Claude Code setup, price, limits, credits beta). Toggle 05: pointer. Novamira docs/pricing still 403 from the site itself | None |
 | 2026-12-18 | User asked to read Ben AI's Notion pack page (read with a browser; page text only) for extra info | Toggle 02: weather-theme bullet (context-window sky as a cue to hand off). Other page content (3 apps, Dream) was already filed | None |
 | 2026-12-18 | Ben AI's free pack for video s5QNBNHzFEw: Dream skill read; Claude apps pack (Mac Cleaner, Thumbnail Studio, Inbox: personal Mac, YouTube thumbnails, Gmail) read and left out as off-topic. Unchecked: all claims from Ben's files, no official source | AI tools: dream entry plus AI Skills line. Toggle 2: optional memory upkeep with `/dream`, review before applying | None |
 | 2026-12-18 | Video: IiZ5HRaeX4s (Austin Marchese, 4 Claude projects; Filed). Unchecked: his own approach, Hostinger sponsor claims | Toggle 2: improve and ingest skills. Toggle 4: answer interviews by voice. Toggle 19: personal site with an Ask AI about me block | None |
