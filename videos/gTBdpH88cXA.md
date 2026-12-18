@@ -1,8 +1,8 @@
 ---
 title: "I Trained an AI on Pure AI Slop (Then I Fed It Its Own)"
 link: https://www.youtube.com/watch?v=gTBdpH88cXA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; why AI output looks generic and why listing page type and contents fixes it (creator theory, marked unchecked)"
 added: 2026-12-18
 ---
 

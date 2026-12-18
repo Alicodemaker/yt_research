@@ -1,8 +1,8 @@
 ---
 title: "Claude + Nano Banana 3 is Insane"
 link: https://www.youtube.com/watch?v=U0eCCJwXjF8
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui; Nano Banana 3 layer editing of banners: give Claude the model page, keep originals, check text, prepaid billing"
 added: 2026-12-18
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Grok Bot is scary good at marketing"
 link: https://www.youtube.com/watch?v=d-M1mV0rUmc
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools; step 17 weekly ad-spy and learning loop, treg entry under AI Plugins and AI Skills (README and SKILL.md read)"
 added: 2026-12-18
 ---
 

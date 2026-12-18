@@ -1,8 +1,8 @@
 ---
 title: "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)"
 link: https://www.youtube.com/watch?v=y8nmX6CG4CM
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation, 02-ai-tools; human on the loop, separate reviewer and mixed models; Archon + Archon Software Factory in AI Harness and AI Skills"
 added: 2026-12-18
 ---
 

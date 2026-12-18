@@ -1,8 +1,8 @@
 ---
 title: "n8n Founder Explains: Why n8n \"Died\""
 link: https://www.youtube.com/watch?v=DjeNKby4peY
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation; one bullet on n8n vs a coding agent (visual handover, gated actions, self-hosting); founder interview, vendor view"
 added: 2026-12-18
 ---
 
