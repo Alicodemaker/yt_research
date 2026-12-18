@@ -24,6 +24,7 @@
 - Summary · steps to reproduce · **expected vs actual** · impact.
 - "Expected vs actual" becomes the agent's finish line.
 - A ticket for an agent links the spec, names the files involved and lists acceptance criteria, so it needs no follow-up questions. For a big feature, a parent ticket holds the project context and each child ticket points to it.
+- **Answer interview questions by voice** (Austin Marchese): a voice-to-text tool (WhisperFlow, or Hex as the free open-source option) is about 10 times faster than typing, so you give fuller context. A screenshot of a prompt works as well as typing it.
 - ▸ 📋 Prompts to copy
   ```javascript
   Read docs/SPEC.md. Interview me in detail using the AskUserQuestion tool about literally anything: technical implementation, UI/UX, edge cases and tradeoffs. Ask in rounds. When we're done, update SPEC.md.

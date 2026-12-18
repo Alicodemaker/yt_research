@@ -1,8 +1,8 @@
 ---
 title: "Stop Watching Tutorials - Build These 4 Claude Projects to 10x Output"
 link: https://www.youtube.com/watch?v=IiZ5HRaeX4s
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 04-planning-specs, 19-marketing-traffic. Improve/ingest skills, voice answers to interview, personal site with Ask AI about me block. Prompts shown only on screen; board of advisors, command center, Hostinger sponsor and GitHub backup left out (general productivity, sponsor, already covered)"
 added: 2026-12-18
 ---
 
