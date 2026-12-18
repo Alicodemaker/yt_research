@@ -4,6 +4,7 @@
 
 | Date | What came in | Guide changes | Lessons affected |
 | --- | --- | --- | --- |
+| 2026-12-18 | User asked to read Ben AI's Notion pack page (read with a browser; page text only) for extra info | Toggle 02: weather-theme bullet (context-window sky as a cue to hand off). Other page content (3 apps, Dream) was already filed | None |
 | 2026-12-18 | Ben AI's free pack for video s5QNBNHzFEw: Dream skill read; Claude apps pack (Mac Cleaner, Thumbnail Studio, Inbox: personal Mac, YouTube thumbnails, Gmail) read and left out as off-topic. Unchecked: all claims from Ben's files, no official source | AI tools: dream entry plus AI Skills line. Toggle 2: optional memory upkeep with `/dream`, review before applying | None |
 | 2026-12-18 | Video: IiZ5HRaeX4s (Austin Marchese, 4 Claude projects; Filed). Unchecked: his own approach, Hostinger sponsor claims | Toggle 2: improve and ingest skills. Toggle 4: answer interviews by voice. Toggle 19: personal site with an Ask AI about me block | None |
 | 2026-12-18 | 4 New videos: OopVmTQMh_s (Austin Marchese, 5 Claude projects), s5QNBNHzFEw (Ben AI, 6 Anthropic features), MLl41Q9p3Ps (AI Foundations, Projects rebuilt), J8l8PhYYzjI (ICOR with Tom, Projects setup); all Filed. Unchecked: Projects and feature claims (no source in sources.md), the Stanford claim, Team-plan gap | Toggle 1: rebuilt Claude Projects setup order, memory and CLAUDE.md panel, skills over MCP. Toggle 2: scoped context, access map by folder. Toggle 12: Q&A-logged answer bot. Toggle 15: Claude apps, chief-of-staff skill | None |
