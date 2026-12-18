@@ -1,8 +1,8 @@
 ---
 title: "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)"
 link: https://www.youtube.com/watch?v=s5QNBNHzFEw
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 15-advanced-automation. Rebuilt Projects, visible CLAUDE.md and memory, skills over MCP, Claude apps. Themes, Claude meetings and the Dream skill left out (not web building; Dream only linked in the creator's free resource page)"
 added: 2026-12-18
 ---
 

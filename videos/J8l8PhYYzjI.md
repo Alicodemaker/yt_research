@@ -1,8 +1,8 @@
 ---
 title: "How I set up Claude Projects so they do the work"
 link: https://www.youtube.com/watch?v=J8l8PhYYzjI
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 15-advanced-automation. Context source choice (repo or folder over upload), @-mention threads, artifacts pinned in project, install as app, Team plan gap. Marketing calendar demo left out"
 added: 2026-12-18
 ---
 

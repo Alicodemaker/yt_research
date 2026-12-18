@@ -1,8 +1,8 @@
 ---
 title: "Claude Projects Just Got Rebuilt (Full Guide)"
 link: https://www.youtube.com/watch?v=MLl41Q9p3Ps
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 02-project-memory-context. Projects setup order (goal, context, instructions, memory, routine), model/effort defaults. Dashboard and YouTube-analytics demo left out"
 added: 2026-12-18
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Stop Watching Tutorials - Build These 5 Projects to 10x Your Claude Setup"
 link: https://www.youtube.com/watch?v=OopVmTQMh_s
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 12-ai-features-inside-your-apps, 15-advanced-automation. Scoped context, access map by folder, Q&A-logged answer bot, chief-of-staff skill. Prompts shown only on screen; feed, board of advisors and desktop-app sponsor read left out (general productivity)"
 added: 2026-12-18
 ---
 
