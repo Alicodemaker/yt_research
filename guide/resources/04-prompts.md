@@ -1,0 +1,72 @@
+# Prompt library
+
+Ready-to-paste prompts collected from videos, as inspiration. Adapt the wording to your project. Each entry says when to use it and where it came from. Add new prompts at the end of the right section.
+
+## AI video editing (Claude Code)
+
+Source: [e4XKBwg70dQ](https://www.youtube.com/watch?v=e4XKBwg70dQ) (Learn With Seb, prompts from the video description). Order of use: install, rough cut, graphics, captions and b-roll. See also toggle 19, AI video editing.
+
+**1. Install the tools**
+```
+I want to edit videos. Can you install Whisper, FFmpeg, HyperFrames, Earshot, yt-dlp, Playwright and ClearerVoice Studio?
+```
+
+**2. Rough cut: remove pauses and repeats**
+```
+Remove every long pause, every um and ah, and every repeated take. If I say a sentence twice, keep the best one. Jump cuts are fine, but don't cut me off in the middle of a sentence.
+```
+
+**3. Motion graphics, with a plan first**
+```
+Add motion graphics now and then, not all the time. Pick the moments where a graphic helps the viewer understand. Add sound effects to the motion, and quiet background music under my voice. Before you edit, go through the whole video and tell me your plan.
+```
+Follow-ups: `Do it.` and `Only add one minute of graphics across the whole video.`
+
+**4. Captions, b-roll and credits**
+```
+Add word-by-word captions with the key words highlighted. Add b-roll from free, royalty-free stock sites. Then give me a list of everything I need to credit in the description.
+```
+
+**5. Build a b-roll folder from your own clips**
+```
+Go through every clip and find the ones I'm in. Rename each one by what's happening, like walking, at my desk, or on stage. Then make me a list I can use for b-roll.
+```
+
+**6. Copy the style of another video**
+```
+Analyse this video and give me a prompt so I can replicate the visual style, editing style and animations of the video.
+```
+```
+Before you edit anything, study this style and tell me what you understood. The pacing, the captions, the graphics and the music.
+```
+Then: `Now edit this in the same style.`
+
+**7. Keep your face visible**
+```
+Don't change my voice or my look. Keep my face visible the whole time, and check the frames afterwards so nothing covers it.
+```
+
+**8. Turn the edit into a skill**
+```
+Turn this whole edit into a skill called my-edit.
+```
+Then: `Learn from what we just did and add it to the skill.` Hit your usage limit mid-edit? `Carry on from where you stopped.`
+
+## Building something you have never built (hardware, non-web)
+
+Source: [7xssoYr5zpc](https://www.youtube.com/watch?v=7xssoYr5zpc) (Ras Mic, Raspberry Pi speaker). Built from a spoken transcript, so the wording is close, not exact. Habits are in toggle 07.
+
+**Start: ask for a parts list and build order**
+```
+I want to build an AI home speaker. I want to load my agent Ruth from this specific repo. How do I DIY?
+```
+
+**Find the parts for your country**
+```
+Can you find me amazon.ca links?
+```
+
+**Each step: send a photo of your progress with**
+```
+I finished the step. What's next?
+```
