@@ -2,7 +2,7 @@
 title: "GPT-6.3 Astra Is the Best Video Editor EVER"
 link: https://www.youtube.com/watch?v=uKhoC9S5zMs
 status: Filed
-note: "Guide: 19-marketing-traffic; AI video editing: Riley Brown extras (plain start, past videos as named templates, watch-own-render loop with a labelled change sheet, record in chunks with a recorder the agent can reach, media sources with a rights check, 3D on rented GPUs). Also 14-models-cost (his per-model split for video). V2 (his tool, v2.video) not read: host blocked"
+note: "Guide: 19-marketing-traffic; AI video editing: Riley Brown extras (plain start, past videos as named templates, watch-own-render loop with a labelled change sheet, record in chunks with a recorder the agent can reach, media sources with a rights check, 3D on rented GPUs). Also 14-models-cost (his per-model split for video). AI tools: v2.video entry (from its llms.txt)"
 added: 2026-12-18
 ---
 
