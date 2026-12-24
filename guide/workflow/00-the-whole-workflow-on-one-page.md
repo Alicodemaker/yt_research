@@ -9,7 +9,7 @@ B --> C["📝 Plan<br>interview me, write spec files"]
 C --> D["🎨 Design<br>design system, HTML mockup"]
 D --> E["🔨 Build<br>1 feature = 1 worktree = 1 PR"]
 E --> F["🔬 Verify<br>agent tests itself + shows proof"]
-F --> G["🔍 Review<br>subagent always, Greptile on risky PRs, then you"]
+F --> G["🔍 Review<br>subagent, checks and Greptile, then the merge gate"]
 G --> H["🚀 Ship<br>merge, auto-deploy"]
 H --> I["📈 Monitor<br>analytics, errors, feedback"]
 I --> E
@@ -32,7 +32,7 @@ I --> E
 4. UI work? Ask for a throwaway HTML mockup first, showing every state.
 5. Build in small steps.
 6. Claude verifies in Chrome (desktop + mobile) and shows you screenshots.
-7. A fresh review subagent checks the diff → open the PR. Risky PR (forms, server, secrets, hooks)? Greptile, max 2 rounds: aim for 5/5, 4/5 + your own review is OK.
-8. You watch the proof, click through it yourself, merge.
+7. A fresh review subagent checks the diff → open the PR. Code PR? Greptile, max 2 rounds to 5/5. Merge only when the gate passes (toggle 9, hands-off build and merge).
+8. The orchestrator merges when the gate passes; you look at the proof, try the preview when you can, and answer one-way-door questions.
 9. Auto-deploy runs. Claude appends to `docs/project-log.md`.
 > 💡 The models and tools change every 2–3 months (in these videos Claude Code, Codex and Cursor all took turns being “the best”). **The loops above are what lasts.** When a new model comes out, keep the loops and re-test the tools.

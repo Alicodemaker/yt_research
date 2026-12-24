@@ -22,7 +22,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Optional: keep a committed `.env.schema` so the coding agent sees variable names and types but never values, and scan with `varlock scan` (OrcDev's pick; see AI tools). Not tested here, and not a replacement for the secret store above.
 - [ ] Spend limit on every AI API key; after a host incident report, rotate all keys stored there
 - [ ] Dependabot alerts + security updates on. Public repos: secret scanning is free. Private personal repos get none, so rely on gitleaks there ([GitHub](../sources.md#github-dependabot--secret-scanning-push-protection))
-  - Easy start (one beginner video, not tested): ask the agent "Enable Dependabot alerts and security updates, then get one fix PR ready for review"; it enabled them, ran `npm audit` and opened a PR bumping an outdated Vite; read the PR, then merge. Dependabot is one layer only; add scheduled automations and a check in GitHub Actions on what merges to main. The video's claim that Dependabot has no schedule and only acts when you open a PR is not used: the Docs say it raises alerts and opens security-update PRs by itself.
+  - Easy start (one beginner video, not tested): ask the agent "Enable Dependabot alerts and security updates, then get one fix PR ready for review"; it enabled them, ran `npm audit` and opened a PR bumping an outdated Vite; merge it through the gate (toggle 9). Dependabot is one layer only; add scheduled automations and a check in GitHub Actions on what merges to main. The video's claim that Dependabot has no schedule and only acts when you open a PR is not used: the Docs say it raises alerts and opens security-update PRs by itself.
 **Pipeline** ([Actions](../sources.md#github-actions-security-hardening))
 - [ ] Actions pinned to a full-length commit SHA; top-level `permissions: contents: read`; no `${{ }}` of PR titles/branch names inside `run:`
 **Client has no domain, hosting or email yet** ([Punktum dk](../sources.md#punktum-dk-dk-ownership-mitid--resellers-from-1-july-2026) · [Simply.com](../sources.md#simplycom-domain-dns-email--account-security) · [Hostinger](../sources.md#hostinger-domain-dns-email--account-security))
@@ -78,7 +78,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Check-then-write on balances, credits or stock happens in one step (conditional update, transaction or lock), so 10 parallel requests can't all pass
 - [ ] Database queries use parameters; user input passed to a shell command or file path is validated first
 - [ ] User text is shown as text (`textContent`), or sanitised before it becomes HTML
-- [ ] Nothing changes on a GET request; session cookies set `SameSite` explicitly; CORS lists your own origins (never "any origin" with cookies)
+- [ ] Nothing changes on a GET request; session cookies set `SameSite` explicitly (the video uses POST + `Lax` and says modern browsers don't send cookies on cross-site POSTs; however, only [some browsers default to `Lax`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie)); CORS lists your own origins (never "any origin" with cookies)
 - [ ] Private pages send `Cache-Control: private, no-store`; CDN cache rules cover the asset folder, not every URL ending in `.css` or `.png`
 - [ ] User uploads: re-encode images to one format such as WebP (an SVG can run script)
 - [ ] Length limit before any regular expression runs on user input

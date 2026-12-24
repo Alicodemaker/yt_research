@@ -26,9 +26,9 @@
   - **Goal:** make the full loop a habit.
   - **Guide toggles:** 7, 8, 9
   - **Watch:** [The 4-Step Agentic Engineering Workflow](https://www.youtube.com/watch?v=8rEAkEvhhcQ) · [I ship more than you](https://www.youtube.com/watch?v=Ju81iK_5OD8)
-  - **Do with Claude:** 3 features, each: worktree → plan → HTML mockup → build → verify with proof → pr-review subagent → PR → greploop if risky → merge.
+  - **Do with Claude:** 3 features, each: worktree → plan → HTML mockup → build → verify with proof → pr-review subagent → PR → merge gate (toggle 9) → merge.
   - **Do alone (no AI):** run the 3rd feature completely by yourself; I only read the log afterwards.
-  - **Done when:** 3 merged PRs, each with proof and a clean review (Greptile 4/5+ on the risky ones, the rest checked by you).
+  - **Done when:** 3 merged PRs, each with proof and a clean review (the merge gate in toggle 9 passed).
 - ▸ **L12 · Payments, email & security** · 3–5 h
   - **Goal:** the parts where mistakes cost money.
   - **Guide toggles:** 6, 12, 17

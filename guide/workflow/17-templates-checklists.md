@@ -15,7 +15,7 @@
   3. Deliver only what was asked. No extra refactors, cleanups or features. Don't build for hypothetical future needs.
   4. Before saying done: run typecheck, lint and tests, and check the UI in Chrome on desktop and mobile with no console errors.
   5. Report exactly which checks passed, failed or were not run. Never claim completion without evidence.
-  6. Open a PR with before/after screenshots, then run greploop until Greptile gives 5/5.
+  6. Open a PR with before/after screenshots and the rollback plan, then run greploop (max 2 rounds; skip on docs/content PRs) and merge only when the whole gate passes: CI green, fresh review, security checks, Greptile 5/5 with no open comments, preview checked. Ask me in one sentence before anything that can't be undone.
   7. At the end of a session, append to docs/project-log.md: what was asked, what was decided and why, what shipped.
   
   ## Design
