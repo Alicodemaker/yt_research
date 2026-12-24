@@ -2,7 +2,7 @@
 title: "How to Get So Many Leads With Claude It Feels ILLEGAL"
 link: https://www.youtube.com/watch?v=tpb4hzSwAXA
 status: Filed
-note: "Guide: 19-marketing-traffic; step 18 cold email to local businesses with Claude (order of use, never guess emails, US law points unchecked)"
+note: "Guide: 19-marketing-traffic; cold email to local businesses, folded into the email step (12) at the user's request"
 added: 2026-12-18
 ---
 

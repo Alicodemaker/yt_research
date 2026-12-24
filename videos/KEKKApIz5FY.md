@@ -2,7 +2,7 @@
 title: "I Built the Same Website 3 Ways with AI: Hostinger vs Codex vs Claude"
 link: https://www.youtube.com/watch?v=KEKKApIz5FY
 status: Filed
-note: "Guide: 13-client-website-playbook, 16-where-the-creators-disagree; HTML-to-WordPress (Elementor + Novamira) conversion order, 3-way comparison, disagreement row"
+note: "Guide: 13-client-website-playbook, 16-where-the-creators-disagree; design-reference and image-upload tips, disagreement row. The video's Elementor + Novamira conversion was replaced by the user's choice: Claude HTML + Pencilino, no Elementor"
 added: 2026-12-18
 ---
 
