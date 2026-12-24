@@ -1,6 +1,39 @@
 # Text
 
 - ▸ guides
+  - ▸ [**From AI prototype to paid MVP**](https://www.startupclub.community/ai-prototype-to-paid-mvp-workflow) (Startup Club, vendor content)
+    - Is it an MVP yet: **not until a real customer can use it safely and you have asked for a payment signal**. A prototype mainly proves the app can exist.
+    - Scope: **one buyer persona and one painful workflow**; remove every feature that does not support the first paid outcome.
+    - Before real users: **review permissions, data storage, the payment text and your support promises**, and give a safe login, data and deletion path.
+    - Asking: **invite a small group and ask for a payment, a pilot or a specific commitment**. Count payment attempts, retained use, buyer replies and pilot commitments, not compliments.
+    - Payment setup: **Stripe Payment Links are often enough** for the first paid pilot, with no custom checkout.
+    - The app is expensive or risky to build: **deliver the result by hand first** (concierge MVP).
+    - Free beta: **use it to find usability bugs**; it is weaker proof that people will pay.
+    - Not ready to charge: **when you don't know who the customer is, data handling is unsafe, or the product needs certification or legal review**.
+  - ▸ [**How to get the first 100 users for an AI app**](https://www.startupclub.community/first-100-users-for-ai-apps) (Startup Club, vendor content)
+    - Where they come from: **repeated one-to-one conversations around a narrow problem**, not one magic channel.
+    - The mix: **20 to 50 direct outreach prospects, 3 to 5 community conversations, one launch directory or Product Hunt-style event**, and one onboarding fix every week from user friction.
+    - The first 10: **recruit them by hand and watch them use the product**.
+    - Content: **write posts and answers in the exact words users used**. On Reddit and Hacker News, follow the community rules.
+    - When to launch wider: **once onboarding is clear enough for strangers**.
+    - Who counts: **people with the problem who activate, pay, reply or come back**; a signup count with no behaviour says little.
+    - Paid ads and SEO: **ads after manual channels prove the offer and onboarding**; SEO takes months, so don't rely on it alone for first users.
+    - Free users: **some can be free for learning, but ask for payment or a pilot commitment early** if it is meant to be a business.
+  - ▸ [**Founder-led SEO for solo SaaS**](https://www.startupclub.community/founder-led-seo-for-solo-saas) (Startup Club, vendor content)
+    - Which pages first: **high-intent ones**: "best X for Y", alternatives and comparisons, pricing and ROI questions, and how to solve the problem with your approach.
+    - Where topics come from: **questions from sales calls, Reddit, support, competitor pages and community threads**, not generic keyword lists.
+    - Writing the page: **answer the decision directly, cite sources and say who should not choose you**.
+    - Using AI: **let it draft and structure, then add your own detail, current sources and judgment**.
+    - Upkeep: **update pages when prices, tools, competitors or your positioning change**.
+    - What to measure: **indexing, impressions, rankings, clicks, assisted signups and which pages bring qualified conversations**.
+    - Not a fit for: **thin pages with swapped variables, posts written only because a keyword exists, or expecting traffic in days**.
+  - ▸ [**Launch directories for AI startups**](https://www.startupclub.community/launch-directories-for-ai-startups) (Startup Club, vendor content)
+    - Before submitting: **have a clear category, homepage, screenshots or a short demo, a working onboarding path and one line saying who it helps and what it does**.
+    - Which one: **BetaList for early or pre-launch, Product Hunt for a prepared launch (assets, maker comment, follow-up), Uneed for extra exposure, Startup Stash for tools founders would use**.
+    - Submitting: **do it by hand and fit the category, description and screenshots to each directory**.
+    - How many: **a few relevant listings beat generic mass submissions**.
+    - Judging it: **add tracking links and count signups, replies, backlinks and search presence**, not the number of listings.
+    - Expectations: **a directory-only launch can be quiet**; it does not replace direct outreach.
   - ▸ [**How to safely add paid AI features to a desktop app**](https://flaviocopes.com/desktop-ai-costs/)
     - You sell a one-time license with hosted AI: **never make AI usage unlimited**. At $0.04 a generation and about 217 a month, a $49 license is used up in under 6 months. Price with: purchase price − lifetime AI cost = gross profit.
     - Where the model API key goes: **only on your server**, never in the app. App → your backend → AI Gateway → provider.
@@ -223,7 +256,7 @@
     - UI and design: shadscan ([shadscan.com](http://shadscan.com/) per his video, not opened here; React only; see toggle 8; deterministic UI audits for shadcn apps: accessibility, state and composition regressions, in the terminal and CI) · [Just Fucking Use shadcn](https://justfuckinguseshadcn.com/) (blunt guide to owning accessible, themeable UI code) · [8bitcn/ui](https://8bitcn.com/) (retro 8-bit components on shadcn/ui, copy-paste)
     - Starters (Next.js + shadcn): [Better Auth Starter](https://github.com/TheOrcDev/better-auth-starter) · [Orcish Dashboard](https://github.com/TheOrcDev/orcish-dashboard) · [Orcish Admin](https://github.com/TheOrcDev/orcish-admin) · [Orcish Fullstack Admin](https://github.com/TheOrcDev/orcish-fullstack-admin) (Drizzle + tRPC)
     - Other tools: [Copybook](https://www.copybook.dev/) (tests the code snippets and agent prompts in your docs so what users copy keeps working) · [Orcanva](https://orcanva.app/) (free open-source Canva alternative for thumbnails and social images; designs made without logging in are public, and its "remove AI metadata" option is not for client work: AI images stay disclosed, toggle 13) · [Videorc](https://videorc.com/) (open-source screen recorder and streaming studio) · [RepoStars](https://repostars.dev/) (GitHub star charts)
-  - Startup Club founder guides: [https://www.startupclub.community/founder-guides](https://www.startupclub.community/founder-guides) — practical guides for solo founders building with AI, by topic: find a founder community, choose AI app-building tools (compare AI app builders, the solo-founder tool stack), launch and find your first customers, set a price and take payment, get feedback. Useful as a checklist next to toggles 3 (idea validation) and 19 (marketing). Startup Club is a paid founder community and many guides compare it with others, so read those as vendor content. Index page read 2026-12-18; the guides themselves were not read.
+  - Startup Club founder guides: [https://www.startupclub.community/founder-guides](https://www.startupclub.community/founder-guides) — practical guides for solo founders building with AI, by topic: find a founder community, choose AI app-building tools (compare AI app builders, the solo-founder tool stack), launch and find your first customers, set a price and take payment, get feedback. Useful as a checklist next to toggles 3 (idea validation) and 19 (marketing). Startup Club is a paid founder community and many guides compare it with others, so read those as vendor content. Index page read 2026-12-18; eight guides read 2026-12-24, four of them filed under guides above.
 - ▸ workflows
   - ▸ client website (Astro + Pages CMS + Cloudflare)
     How a client site goes from idea to something the client edits themselves. The full step-by-step (discovery, copy, design, handoff) is in toggle 13.
