@@ -1,8 +1,8 @@
 ---
 title: "How To Use GitHub Pages For Beginners"
 link: https://www.youtube.com/watch?v=zvMJ86PWFVE
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy - GitHub Pages only for personal or demo pages, limits from GitHub docs"
 added: 2026-12-24
 ---
 

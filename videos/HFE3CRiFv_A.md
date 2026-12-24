@@ -1,8 +1,8 @@
 ---
 title: "I Canceled All My AI Subscriptions for Just One"
 link: https://www.youtube.com/watch?v=HFE3CRiFv_A
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation - morning GitHub briefing across many repos; review loop and skill warnings already covered"
 added: 2026-12-24
 ---
 

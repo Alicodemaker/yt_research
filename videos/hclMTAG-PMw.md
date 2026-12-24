@@ -1,8 +1,8 @@
 ---
 title: "10 Claude Skills That Put You Ahead of 99% of People"
 link: https://www.youtube.com/watch?v=hclMTAG-PMw
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents - scheduled jobs on money or records: dedupe, leave unsure values blank, link sources, spot-check"
 added: 2026-12-24
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Let Claude Handle Your Leads (Stop Losing Sales to Your Competitors)"
 link: https://www.youtube.com/watch?v=bQewlxv2hGM
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook. Used the instant estimate calculator technique; sponsored tool not added."
 added: 2026-12-24
 ---
 

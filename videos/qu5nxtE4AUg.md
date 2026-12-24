@@ -1,8 +1,8 @@
 ---
 title: "10 Free GitHub Repos to 10X ChatGPT Astra in 2027"
 link: https://www.youtube.com/watch?v=qu5nxtE4AUg
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools - added Firecrawl, Superpowers, diagram-design, last30days, skill-creator, SkillSpector; video tools skipped"
 added: 2026-12-24
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "NuboBot vs OpenBot: Which Free Bot Is Really Free?"
 link: https://www.youtube.com/watch?v=2K5wID1IEXU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 15-advanced-automation - OpenBot hosting costs and full-access warning (combined OpenBot entry); NuboBot noted as affiliate-promoted alternative"
 added: 2026-12-24
 ---
 

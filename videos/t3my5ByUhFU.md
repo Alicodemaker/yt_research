@@ -1,8 +1,8 @@
 ---
 title: "This Tool Forces AI To Write Good Code"
 link: https://www.youtube.com/watch?v=t3my5ByUhFU
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification - Fallow audit for dead and duplicated code, order of use"
 added: 2026-12-24
 ---
 

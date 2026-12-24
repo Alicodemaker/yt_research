@@ -1,8 +1,8 @@
 ---
 title: "How To Use GitHub Issues For Beginners"
 link: https://www.youtube.com/watch?v=Vk6GJDxCfEg
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy - agent turns blockers into GitHub issues assigned to you"
 added: 2026-12-20
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)"
 link: https://www.youtube.com/watch?v=LUknbl8bMIQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 12-ai-features-inside-your-apps - agent-experience skill and grading whole conversations"
 added: 2026-12-24
 ---
 

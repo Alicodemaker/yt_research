@@ -1,8 +1,8 @@
 ---
 title: "Unfortunately, Claude Code really is this simple (ignore Opus 5.6)"
 link: https://www.youtube.com/watch?v=s7VmuWUpl-M
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 09-code-review - find which of gather, act or verify failed before adding a rule; three levels of checking"
 added: 2026-12-24
 ---
 

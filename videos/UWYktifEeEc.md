@@ -1,8 +1,8 @@
 ---
 title: "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)"
 link: https://www.youtube.com/watch?v=UWYktifEeEc
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation - overnight skill eval loop, lethal trifecta, spend and turn caps, no double sends; rest already covered"
 added: 2026-12-24
 ---
 

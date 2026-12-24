@@ -1,8 +1,8 @@
 ---
 title: "I Taught GPT-6.3 to CLONE Any Viral Editing Style (FREE Skill)"
 link: https://www.youtube.com/watch?v=Yr_U-o5_LUM
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Used why a style works, the three-second fresh-chat test and a short rule list."
 added: 2026-12-24
 ---
 

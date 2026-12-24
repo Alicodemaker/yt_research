@@ -1,8 +1,8 @@
 ---
 title: "How To Handle Errors Like A Senior Dev"
 link: https://www.youtube.com/watch?v=ovnyeq-Xxrc
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack - service layer, typed error results with satisfies never, redirect outside try"
 added: 2026-12-24
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "AI Is About to Go Insane (6 Predictions for 2027)"
 link: https://www.youtube.com/watch?v=Uw8L2R6Mrbo
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents - visual work log after long runs; the 2027 predictions were left out"
 added: 2026-12-20
 ---
 

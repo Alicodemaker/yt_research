@@ -1,8 +1,8 @@
 ---
 title: "I Stopped Reading Code (Here's Why)"
 link: https://www.youtube.com/watch?v=__04AcpyskA
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context - build order for a checking skill and the chain of skills written in AGENTS.md"
 added: 2026-12-24
 ---
 

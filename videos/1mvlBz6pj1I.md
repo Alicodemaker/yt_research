@@ -1,8 +1,8 @@
 ---
 title: "How To Build A Production Ready RAG AI - My Full AI Coding Workflow"
 link: https://www.youtube.com/watch?v=1mvlBz6pj1I
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. Used RAG recipe (chunking, pgvector search, embeddings), durable ingest jobs, rate limit table, login check in server actions, restricted API key"
 added: 2026-12-24
 ---
 

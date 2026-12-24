@@ -1,8 +1,8 @@
 ---
 title: "Why Your AI App Still Looks Unfinished (And How to Fix It)"
 link: https://www.youtube.com/watch?v=8pTkF3a2p3k
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Used the diagnose, diverge, decide, lock loop for polishing a first draft in Prompting tips."
 added: 2026-12-20
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Claude Just Revealed How They ACTUALLY Use Opus 5.6"
 link: https://www.youtube.com/watch?v=4dgCIiKzS8Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 09-code-review, 14-models-cost - do not let another agents warning stop the work, brief and cap the fresh reviewer, Opus 5.6 behaviour and when to use 5.5"
 added: 2026-12-24
 ---
 

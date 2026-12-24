@@ -1,8 +1,8 @@
 ---
 title: "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow"
 link: https://www.youtube.com/watch?v=PBkk_NYlM38
-status: New
-note: ""
+status: Filed
+note: "Guide: 09-code-review, 02-project-memory-context - two blind reviewers that must both pass (santa-method), testing that a rule is followed (skill-comply)"
 added: 2026-12-24
 ---
 

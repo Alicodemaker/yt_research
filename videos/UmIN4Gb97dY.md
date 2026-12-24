@@ -1,8 +1,8 @@
 ---
 title: "GPT-6.3 Astra Brings Websites to Life (Free Resources)"
 link: https://www.youtube.com/watch?v=UmIN4Gb97dY
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Used the scroll-controlled video hero and its order of use under wow-factor effects."
 added: 2026-12-24
 ---
 

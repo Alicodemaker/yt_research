@@ -1,8 +1,8 @@
 ---
 title: "GitHub: The Free App Store for Your AI Agents"
 link: https://www.youtube.com/watch?v=JUw0z5xuh14
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic - shared repo or free tool as distribution and how to check a repo before installing"
 added: 2026-12-24
 ---
 

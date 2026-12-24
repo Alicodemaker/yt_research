@@ -68,11 +68,34 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 **Cloudflare account** ([details](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Free Managed Ruleset (WAF) turned on
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
+**App code: accounts, payments, AI** (apps with logins or money; from Kyle's attack walkthrough, Web Dev Simplified; access checks, allowed fields, login, uploads, CSRF and prompt injection checked against OWASP and MDN, 2026-12-24; the rest is from the video)
+- [ ] Every read, update and delete checks that the signed-in user owns that record, not only that they're signed in (change an ID in the URL to test). Random IDs help but don't replace the check
+- [ ] Send the browser only the fields the page shows: select those columns, never pass a whole user row (password hash, reset token, Stripe ID) to the client
+- [ ] Updates accept a list of allowed fields (a Zod schema), never the raw request body, or a user sets their own `role` or `credits`
+- [ ] Prices come from the server; quantities must be positive whole numbers
+- [ ] Verify signatures: Stripe webhooks with `constructEvent` on the raw request body; login tokens (JWT) verified, not only decoded
+- [ ] Limit one-time codes and logins per account, not only per IP; cap anything that costs you money per call (SMS, AI)
+- [ ] Check-then-write on balances, credits or stock happens in one step (conditional update, transaction or lock), so 10 parallel requests can't all pass
+- [ ] Database queries use parameters; user input passed to a shell command or file path is validated first
+- [ ] User text is shown as text (`textContent`), or sanitised before it becomes HTML
+- [ ] Nothing changes on a GET request; session cookies set `SameSite` explicitly; CORS lists your own origins (never "any origin" with cookies)
+- [ ] Private pages send `Cache-Control: private, no-store`; CDN cache rules cover the asset folder, not every URL ending in `.css` or `.png`
+- [ ] User uploads: re-encode images to one format such as WebP (an SVG can run script)
+- [ ] Length limit before any regular expression runs on user input
+- [ ] Login and reset give the same message and take about the same time whether the account exists (compare a dummy password hash when it doesn't)
+- [ ] AI with tools: each tool reaches only the data for the current task (this ticket's customer, not all customers), and images in the model's Markdown output are stripped (their URL can carry data out)
 **Dependencies** (OWASP A03:2025, Software Supply Chain)
 - [ ] Every package the AI adds is real and correctly spelled; lockfile committed; CI/deploy uses `npm ci` + `npm audit --audit-level=high`, clean ([npm](../sources.md#npm-audit-ci--lockfiles))
+- [ ] Wait before taking brand-new releases (pnpm `minimumReleaseAge`, in minutes, default 1 day; npm `min-release-age`, in days) and don't let packages run install scripts unless needed ([npm config](https://docs.npmjs.com/cli/v11/using-npm/config), [pnpm settings](https://pnpm.io/settings))
 - [ ] Optional extra scan, not required: OpenAI's Daybreak Defense Factory scans a GitHub repo from ChatGPT/Codex (personal GitHub connection; a local scan can send code to the model provider). Setup and rules: [sources](../sources.md#openai-daybreak-defense-factory-codex-security-setup)
 **Accessibility, privacy & legal** ([WCAG + EAA](../sources.md#wcag-22--eu-accessibility-act) · [cookies](../sources.md#danish-cookie-rules-datatilsynet))
 - [ ] WCAG 2.2 AA; check with axe
+- [ ] Keyboard only, no mouse: everything works, focus order matches what you see (don't reorder content with CSS such as `column-reverse`), a "skip to main content" link comes first
+- [ ] Real `<button>`s, not a `div` with `role="button"`; add ARIA only when no HTML element does the job
+- [ ] Form errors linked to their field with `aria-describedby`; messages that appear later sit in an `aria-live="polite"` region that is already on the page ([MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)); `autocomplete` on name, email, address and password fields
+- [ ] Hidden drawers get `inert`, and so does the page behind an open one; a `<dialog>` opened with `showModal()` does this for you ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inert))
+- [ ] Buttons and other targets at least 24×24 CSS px (WCAG 2.5.8 AA, small ones pass if spaced far enough apart); 44×44 is the stricter AAA size, good for touch ([W3C](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html))
+- [ ] Chrome DevTools: Rendering tab (reduced motion, contrast, colour blindness), 200% text size, contrast ratio in the colour picker, Lighthouse accessibility (catches only the basics)
 - [ ] Motion and hover rules (pause control over 5 s, marquee exception, no hover-only menus): see the lead-gen rules in toggle 13
 - [ ] EU Accessibility Act: applies only to listed consumer services (e-commerce, banking, e-books, electronic communications, audiovisual media, passenger transport). Microenterprises (under 10 staff and ≤ €2M turnover or balance sheet) are exempt under Art. 4(5). WCAG 2.2 AA is our standard either way
 - [ ] Consent before any cookie that isn't technically necessary (statistics, marketing), per Datatilsynet; Cloudflare Web Analytics collects no personal data

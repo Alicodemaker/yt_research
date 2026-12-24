@@ -1,8 +1,8 @@
 ---
 title: "I Will Never Use Shadcn Form Components Again"
 link: https://www.youtube.com/watch?v=gjrXeqgxbas
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack - shadcn Field forms with React Hook Form or TanStack Form and shared form components"
 added: 2026-12-24
 ---
 

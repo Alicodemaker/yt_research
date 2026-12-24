@@ -1,8 +1,8 @@
 ---
 title: "14 Plugins That Will Instantly 10x Your Claude"
 link: https://www.youtube.com/watch?v=3nFkl33KZDw
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context - scan a skill with NVIDIA SkillSpector before installing; other tools from the video not filed from here (links behind an opt-in page)"
 added: 2026-12-24
 ---
 

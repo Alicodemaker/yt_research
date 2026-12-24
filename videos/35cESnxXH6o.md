@@ -1,8 +1,8 @@
 ---
 title: "Strict TypeScript Isn't Enough Anymore"
 link: https://www.youtube.com/watch?v=35cESnxXH6o
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification - stricter tsconfig options on top of strict mode, checked against the TypeScript docs source"
 added: 2026-12-24
 ---
 

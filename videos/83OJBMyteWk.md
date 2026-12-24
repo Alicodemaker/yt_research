@@ -1,8 +1,8 @@
 ---
 title: "Your App Is Less Secure Than You Think"
 link: https://www.youtube.com/watch?v=83OJBMyteWk
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility - new app code checklist for accounts, payments and AI, plus release age and install scripts"
 added: 2026-12-24
 ---
 

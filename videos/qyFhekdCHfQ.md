@@ -1,8 +1,8 @@
 ---
 title: "I Don't Build ANYTHING. Clients Still Pay Me $3,000"
 link: https://www.youtube.com/watch?v=qyFhekdCHfQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook. Used the paid audit order and the four-question money leak check."
 added: 2026-12-24
 ---
 

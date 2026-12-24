@@ -1,8 +1,8 @@
 ---
 title: "What I Learned Moving Websites from WordPress to Static"
 link: https://www.youtube.com/watch?v=q-bkHBkttis
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook. Used when to move WordPress to static, what stays on WordPress, forms and payments."
 added: 2026-12-24
 ---
 

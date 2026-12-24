@@ -1,8 +1,8 @@
 ---
 title: "I Studied This 100 Year Old Ad. (It Made Me Millions)"
 link: https://www.youtube.com/watch?v=YbMaPgfp__o
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Used headline, ad opening and subject line testing with specific claims."
 added: 2026-12-24
 ---
 

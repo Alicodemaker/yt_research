@@ -1,8 +1,8 @@
 ---
 title: "Claude Changed Completely: Here's What Matters (in 2027)"
 link: https://www.youtube.com/watch?v=Ck_0F6BGSP0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 07-building-with-agents - one master folder with a routing CLAUDE.md, sub-agent vs second session vs /btw"
 added: 2026-12-24
 ---
 

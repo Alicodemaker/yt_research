@@ -1,8 +1,8 @@
 ---
 title: "How to Handle Accessibility Like a Senior Dev"
 link: https://www.youtube.com/watch?v=Y7nhXvJ7yH8
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility - keyboard, ARIA, inert, target size and DevTools checks, checked against W3C and MDN"
 added: 2026-12-24
 ---
 

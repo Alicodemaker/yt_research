@@ -1,8 +1,8 @@
 ---
 title: "I Pushed ChatGPT and Claude to Their Absolute Limits..."
 link: https://www.youtube.com/watch?v=LS1bTJ4K4l8
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost - only the blind comparison method; the model head-to-head results are one creators opinion and were left out"
 added: 2026-12-24
 ---
 

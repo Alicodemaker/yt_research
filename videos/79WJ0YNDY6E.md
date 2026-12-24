@@ -1,8 +1,8 @@
 ---
 title: "The Rules of Building Claude Skills Just Changed Forever"
 link: https://www.youtube.com/watch?v=79WJ0YNDY6E
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context - the skill loop: measure a skill, edit a copy, blind judges, where the waste usually is"
 added: 2026-12-24
 ---
 

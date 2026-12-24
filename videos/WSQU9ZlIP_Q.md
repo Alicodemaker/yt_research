@@ -1,8 +1,8 @@
 ---
 title: "Programmers, please don’t end up like this"
 link: https://www.youtube.com/watch?v=WSQU9ZlIP_Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification - only the fuzz testing of server endpoints was new, the rest was already covered or opinion"
 added: 2026-12-24
 ---
 

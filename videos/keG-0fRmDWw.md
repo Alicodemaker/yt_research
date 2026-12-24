@@ -1,8 +1,8 @@
 ---
 title: "How I Use AI to Build and Run a Business"
 link: https://www.youtube.com/watch?v=keG-0fRmDWw
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 19-marketing-traffic. Used last30days research, marketplace listing and fix the narrowest funnel step."
 added: 2026-12-24
 ---
 

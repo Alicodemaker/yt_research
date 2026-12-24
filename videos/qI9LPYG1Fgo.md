@@ -1,8 +1,8 @@
 ---
 title: "How To Become A Better Programmer In 2027"
 link: https://www.youtube.com/watch?v=qI9LPYG1Fgo
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy, 06-architecture-your-default-stack - two sentences and a rollback plan before merging, build or pay"
 added: 2026-12-20
 ---
 

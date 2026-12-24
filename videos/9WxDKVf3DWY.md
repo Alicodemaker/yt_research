@@ -1,8 +1,8 @@
 ---
 title: "I'm Begging You To Start Using Claude's New Projects"
 link: https://www.youtube.com/watch?v=9WxDKVf3DWY
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment - Projects: what cloud threads load, test before using from the phone, one thread per item with approval"
 added: 2026-12-20
 ---
 

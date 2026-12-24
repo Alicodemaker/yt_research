@@ -1,8 +1,8 @@
 ---
 title: "Why people don't trust your beautiful new website"
 link: https://www.youtube.com/watch?v=iEw_jwQGr5s
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Used the remove-the-graphics test, visuals from copy and one real photo session."
 added: 2026-12-24
 ---
 

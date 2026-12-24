@@ -1,8 +1,8 @@
 ---
 title: "The Only Truly Safe Way To Run AI"
 link: https://www.youtube.com/watch?v=7Z7ID5BbZU4
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 15-advanced-automation - Docker Sandboxes (sponsored by Docker): network policy, secrets outside the sandbox, clone mode, kits"
 added: 2026-12-24
 ---
 

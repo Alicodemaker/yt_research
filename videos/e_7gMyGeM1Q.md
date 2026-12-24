@@ -1,8 +1,8 @@
 ---
 title: "I Tested Opus 5.6. What You Need to Know."
 link: https://www.youtube.com/watch?v=e_7gMyGeM1Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost - creator opinion on when Opus 5.5 beats 5.6, and giving 5.6 a reference or a score to beat"
 added: 2026-12-24
 ---
 

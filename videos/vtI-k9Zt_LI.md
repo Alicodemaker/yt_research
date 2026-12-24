@@ -1,8 +1,8 @@
 ---
 title: "Claude Code's Creator Just Revealed How He ACTUALLY Uses It"
 link: https://www.youtube.com/watch?v=vtI-k9Zt_LI
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 07-building-with-agents - principle docs with a threat model, maintenance routines, optimisation runs"
 added: 2026-12-24
 ---
 

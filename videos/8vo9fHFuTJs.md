@@ -1,8 +1,8 @@
 ---
 title: "OpenBot - Full Tutorial & Setup Guide (Free Grok Bot)"
 link: https://www.youtube.com/watch?v=8vo9fHFuTJs
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 15-advanced-automation - OpenBot setup order, VPS option, backup models, routine test run"
 added: 2026-12-24
 ---
 

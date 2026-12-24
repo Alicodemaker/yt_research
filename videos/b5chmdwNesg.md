@@ -1,8 +1,8 @@
 ---
 title: "OpenBot Founder Explains: Stop Paying for GrokBot"
 link: https://www.youtube.com/watch?v=b5chmdwNesg
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 15-advanced-automation - OpenBot founder walkthrough: start with one annoying job, try each routine once"
 added: 2026-12-24
 ---
 

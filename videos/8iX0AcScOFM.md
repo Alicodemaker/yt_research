@@ -1,8 +1,8 @@
 ---
 title: "You HAVE to try OpenBot (goodbye Grokbot)"
 link: https://www.youtube.com/watch?v=8iX0AcScOFM
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools - combined OpenBot entry (own computer as server, phone access); subscription pooling marked as against Docs"
 added: 2026-12-24
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "This Amazing TypeScript Feature Has NO Docs!"
 link: https://www.youtube.com/watch?v=Xm_VGeTpS2Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification - satisfies never for switch statements and satisfies for config objects"
 added: 2026-12-24
 ---
 

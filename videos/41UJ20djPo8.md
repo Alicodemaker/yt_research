@@ -1,8 +1,8 @@
 ---
 title: "Orca Bots: Always-On AI Agents (Free Grok Bot Alternative)"
 link: https://www.youtube.com/watch?v=41UJ20djPo8
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 15-advanced-automation - Orca bots details (triggers, memory files, rooms), few broad bots over many narrow ones"
 added: 2026-12-24
 ---
 

@@ -649,7 +649,8 @@ Unless another link is shown, the bullets below come from [secure use](https://d
 - `opusplan`: "Special mode that uses `opus` during plan mode, then switches to `sonnet` for execution." ([model config](https://code.claude.com/docs/en/model-config))
 - "Each model has its own cache." "Switching models recomputes the entire request even when the content is identical." So every `opusplan` plan↔build switch and every `/model` change starts a cold cache. ([prompt caching](https://code.claude.com/docs/en/prompt-caching))
 - The cache stays warm for one TTL window after the last request. After that, the next request (including `/compact`) re-reads the whole conversation.
-- Effort levels: low, medium, high, xhigh, max. Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 default to `medium`.
+- Effort levels: low, medium, high, xhigh, max. Fable 5.2, Opus 5.5+, Sonnet 5.5+ and Haiku 5.5 default to `medium` in Claude Code.
+- Cloud sessions: with one repository, `.claude/settings.json` hooks and deny/ask rules apply, `allow` rules don't; Project cloud threads load no hooks, permission rules or `env`. ([cloud environments](https://code.claude.com/docs/en/cloud-environments), [projects](https://code.claude.com/docs/en/claude-projects), 2026-12-24)
 - Fable: "No Fable model is the account-type default on any plan or provider. Select one explicitly." Fable usage "can bill to usage credits instead of drawing on your plan's included limits". Fable 5.2 needs v2.1.321+.
 - To run different models in parallel, start each terminal with its own `--model` instead of switching with `/model`.
 

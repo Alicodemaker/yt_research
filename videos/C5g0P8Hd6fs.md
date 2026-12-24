@@ -1,8 +1,8 @@
 ---
 title: "Why Your Codebase SUCKS (and how to fix it)"
 link: https://www.youtube.com/watch?v=C5g0P8Hd6fs
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification, 10-ship-deploy - fail loud on errors, search diffs for mock data, TODO tickets, one command setup"
 added: 2026-12-24
 ---
 
