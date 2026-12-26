@@ -1,8 +1,8 @@
 ---
 title: "You Don't Need To Build Websites Anymore#ai #artificialintelligence #landingpages #copywriting"
 link: https://www.youtube.com/watch?v=ACG0UiQhPEM
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Mostly confirms that a reference beats a description; added the one-sentence page-structure draft with a copying alert"
 added: 2026-12-26
 ---
 

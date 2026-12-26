@@ -1,8 +1,8 @@
 ---
 title: "These 3 skills changed my life"
 link: https://www.youtube.com/watch?v=5Bmp9cz1JN8
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 07-building-with-agents, 09-code-review, 16-where-the-creators-disagree. Used: tstack skills (full stop, full send, sol loop, takeover; read on GitHub), review-converge rules, ask via the question tool, full send merge and word-trigger rows."
 added: 2026-12-26
 ---
 

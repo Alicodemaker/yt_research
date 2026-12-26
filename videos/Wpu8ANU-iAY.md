@@ -1,8 +1,8 @@
 ---
 title: "Claude's New Apps are Amazing (Use These 7)"
 link: https://www.youtube.com/watch?v=Wpu8ANU-iAY
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation. Confirms Claude apps; added Claude Explore, zip installs and the full-access risk. His 7 apps are not listed (toolkit needs an email signup)"
 added: 2026-12-26
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How Claude Fixes It's Own Code"
 link: https://www.youtube.com/watch?v=TFCDWrEBaFM
-status: New
-note: ""
+status: Filed
+note: "Guide: 09-code-review, 08-testing-verification. Used: converge reviews, REVIEW.md, ask for an explainer, fix code then lint then instructions. Rest confirms 09-code-review (layers, risk tiers, rollback, round cap)."
 added: 2026-12-26
 ---
 

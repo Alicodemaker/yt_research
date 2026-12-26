@@ -1,8 +1,8 @@
 ---
 title: "Blood: A Programming Language Made for Humans"
 link: https://www.youtube.com/watch?v=fFLxGBj7UcA
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification. Used: property tests for rules that must always hold (technique only). Blood itself not added: early pre-alpha, not for web apps here."
 added: 2026-12-26
 ---
 

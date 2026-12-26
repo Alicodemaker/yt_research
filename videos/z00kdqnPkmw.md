@@ -1,8 +1,8 @@
 ---
 title: "XQC is better at prompting than you"
 link: https://www.youtube.com/watch?v=z00kdqnPkmw
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 16-where-the-creators-disagree. Used: learn the exact words; swarm warning"
 added: 2026-12-26
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "/swarm is amazing (kinda)"
 link: https://www.youtube.com/watch?v=XR8DKGE-fMM
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 16-where-the-creators-disagree. Used: when a swarm fits, what it needs first, rank by gain and risk, agent count and same-model-family rows."
 added: 2026-12-26
 ---
 

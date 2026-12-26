@@ -1,8 +1,8 @@
 ---
 title: "My New Favorite Skill Is Effortless"
 link: https://www.youtube.com/watch?v=oOSVfJ3PUIs
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 02-ai-tools. Used: the catch up skill (check still needed, drop or update and summarize), clean up by recorded ID, prompt to copy."
 added: 2026-12-26
 ---
 

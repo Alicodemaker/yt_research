@@ -1,8 +1,8 @@
 ---
 title: "It finally happened..."
 link: https://www.youtube.com/watch?v=4I3xRJ5xwtA
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context. Confirms only (turn what you do twice into a skill or rule); the rest is opinion on developer careers."
 added: 2026-12-26
 ---
 

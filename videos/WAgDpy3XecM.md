@@ -1,8 +1,8 @@
 ---
 title: "Claude Engineering Lead: Stop Using Claude Like It's 2026"
 link: https://www.youtube.com/watch?v=WAgDpy3XecM
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 05-design-ui. Used: give the goal behind the task, verbs not nouns, no expert role (docs alert), unreasonable goals, calibrating a judge. Linked article not read (felixrieseberg.com blocked)"
 added: 2026-12-26
 ---
 

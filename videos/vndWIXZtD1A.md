@@ -1,8 +1,8 @@
 ---
 title: "If you have a Claude sub, watch this"
 link: https://www.youtube.com/watch?v=vndWIXZtD1A
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost, 07-building-with-agents, 16-where-the-creators-disagree. Used: the 2x offer (official terms, ends 3 Jan 2027), spare-usage prompts with a stop time, tag PRs from big runs, run several app copies, bold goals, /goal and swarm disagreements"
 added: 2026-12-26
 ---
 
