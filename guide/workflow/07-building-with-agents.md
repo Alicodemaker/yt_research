@@ -47,6 +47,15 @@
 - **Write a /goal in 4 parts:** one end state · the proof Claude must *print* in the chat (the goal judge only sees the chat, not your files) · what must not change · a turn limit.
 - **Speeding up and cheapening an AI tool with a /goal run** (Hoai Nguyen, CritCheck, using Codex's Goal; Claude's equivalent is a loop): first split one big check into small checks that each need less data, then let the agent optimise. Write the rubric together with the agent first (ask it to ask you clarifying questions, using the stronger model with more thinking), give it a test dataset of past cases so cost and speed gains can't quietly cost accuracy, then run the long job on a cheaper model. What the run found: a small code file per check that trims the data that check needs (copy check: no hidden layers), and screenshots only at low resolution for the unclear cases. The run took many hours because each test run was long. Her earlier finding: a model with a small context window needed many sub-agents plus summaries, which cost as much as the bigger model, so check the whole cost, not the price per token. Her figures are not checked here.
 - ▸ 📋 Prompts to copy
+  Build an approved plan:
+  ```javascript
+  /fstack-build Build the approved PLAN.md. Use the tdd skill for prices, forms and permissions. Check each step in the browser on desktop and mobile.
+  ```
+  End a long session (saves what the next session needs):
+  ```javascript
+  /handoff The next session will [next task]. Save it in docs/handoffs/ in the repo.
+  ```
+  A quick task without a plan:
   ```javascript
   Task: [one feature]. Expected behavior: [...]. Files likely involved: [...]. Don't change anything outside this scope.
   When done, verify it in Chrome on desktop and mobile, check the console for errors, and show me screenshots. Keep going until it works.

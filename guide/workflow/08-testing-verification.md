@@ -65,11 +65,16 @@
 - [ ] `project-log.md` and docs updated
 - ▸ 📋 Prompts to copy
   ```javascript
-  First reproduce this bug and show me evidence (screenshot or recording). Then explain the cause, fix it, and prove the fix with a before/after.
+  /diagnosing-bugs [What you did, what you expected, what happened.] First reproduce this bug and show me evidence (screenshot or recording). Then explain the cause, fix it, and prove the fix with a before/after.
   ```
   ```javascript
   Create a testing plan that covers every page and every feature of this app. Run it in the browser, record what passes and fails, then we fix the failures one by one.
   ```
+  Only the changes on this branch (built into Claude Code):
+  ```javascript
+  /security-review
+  ```
+  The whole app:
   ```javascript
   Review this app for security issues against the OWASP Top 10, including a dependency audit. For each finding, show proof it's real before fixing anything.
   ```

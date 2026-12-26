@@ -70,7 +70,9 @@
 - [greptileai/skills](https://github.com/greptileai/skills) — greploop, check-pr, cli-review. Symlink each sub-skill into `~/.claude/skills/` or Claude won't find them.
 - Leon van Zyl's start-an-app / review-an-app / deploy-an-app skills (give Claude the repo link from his video and say "install these skills").
 - **Before running a repo's skills:** review the `allowed-tools` of skills checked into that repository (Claude Code docs). Install third-party skills per project (`.claude/skills/`), not for every project on the machine (`~/.claude/skills/`). Our own vetted starter skills can stay personal. Exception today: the Greptile skills, symlinked personally because Claude won't find them otherwise. [SkillSpector](https://github.com/NVIDIA/SkillSpector) (NVIDIA, Apache 2.0; README read, not tested) scans a skill before you install it and gives a 0–100 risk score; a low score doesn't replace reading it. Before `npm install`, check that the package exists, and pin versions (OWASP LLM03:2025 Supply Chain).
-- Study only: `npx skills@latest add flaviocopes/fstack` — a tiny, well-designed skill pipeline (13 skills of about 150 lines each).
+- **The set the prompts in this guide use** (install inside the project):
+  - `npx skills@latest add flaviocopes/fstack` — the everyday loop: nail, plan, build, check, push, plus roast, interview, design and simplify.
+  - `npx skills@latest add mattpocock/skills` — pick only grill-with-docs, grilling, domain-modeling, tdd, codebase-design, diagnosing-bugs, improve-codebase-architecture and handoff. The rest of his set is a second full workflow (specs and tickets), so leave it out next to fstack.
 - ▸ ⚠️ Pitfalls
   - Pushing on in a slow, auto-compacted session. Ask it for a handoff report (state, what's verified, open problems, remaining steps, processes it started), close it, and start fresh with a prompt built from the report.
   - Stale rules after a model upgrade. Anthropic cut 80% of Claude Code's own system prompt for the newest models with no quality loss.

@@ -45,7 +45,16 @@
   - Never write an error response into the cache (his crashed the whole app until cleared). Add a "clear local cache" button in settings and more specific error messages so support can tell a cache bug from another one.
   - IndexedDB has a schema version: raise the version number on every schema change and write an upgrade function to migrate users' data.
 - **Vercel Hobby is non-commercial only.** Client or paid projects need Vercel Pro ($20/month) or Cloudflare.
+- **When is a codebase "large"?** (our rule of thumb, not from a source) Not at a line count, but when changes get harder: one small change touches many files, the same rule lives in several places, fixing one thing breaks another, or Claude keeps missing files that matter. A brochure site rarely gets there; an app with logins, a database and roles can. Two or more signs → run the architecture prompt below on that part, then turn the pick into a plan with `/fstack-plan`.
 - ▸ 📋 Prompts to copy
+  The code feels bloated (proposes deletions only):
+  ```javascript
+  /fstack-simplify Check [folder or whole project]. List what can be deleted, most useful first, and wait for my OK.
+  ```
+  Changes keep getting harder (writes a report with before/after diagrams; changes nothing until you pick):
+  ```javascript
+  /improve-codebase-architecture Look at the parts we change most. Explain each suggestion in plain language and say which one you'd do first.
+  ```
   ```javascript
   I'm building [X] for [who]. What would be the best stack? Do I need a separate backend and frontend? What database? What's the simplest solution that fits? Compare 2 options with tradeoffs, then recommend one.
   ```

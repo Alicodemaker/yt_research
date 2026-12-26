@@ -30,5 +30,12 @@
   - Juggling several apps: pick one focus app per week for deep work and fit small tasks on the others; switching keeps you from burning out on a hard problem, and what you learn in one carries to the rest (Raroque).
   - Explaining before you show. You only get one first reaction.
   - A landing page that lists features instead of showing the transformation.
+- ▸ 📋 Prompts to copy
+  ```javascript
+  /fstack-roast My idea: [what it does], for [who]. They now use [what they do today]. Push back honestly and give me the smallest version worth building.
+  ```
+  ```javascript
+  /fstack-interview Ask me about the business behind this project and save the answers in AGENTS.md.
+  ```
 - ▸ 📖 Learn more (docs and articles)
   - [From AI prototype to paid MVP](https://www.startupclub.community/ai-prototype-to-paid-mvp-workflow) (Startup Club, vendor content)

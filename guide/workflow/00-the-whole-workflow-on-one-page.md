@@ -25,14 +25,15 @@ I --> E
 8. **Do it by hand 2–3 times, then turn it into a skill.**
 9. **Money, data and permissions are enforced in server code**, never in prompts or the frontend.
 10. **A strong model plans and reviews, cheaper models do the bulk work.**
+**Can't remember the skill names?** You don't have to. Put the "Skills" block from the starter `CLAUDE.md` (toggle 17) in every project and Claude picks the skill itself. The prompts in this guide already start with the right `/skill-name`; they need the skills installed in the project (commands in toggle 2). Or start with one word: `/fstack [what you want]` picks the right fstack skill for you.
 **Your daily loop (cheat sheet)**
 1. Pick the next card from `docs/ROADMAP.md`.
 2. Start a fresh worktree: `claude --worktree <feature-name>`.
-3. Plan: let Claude interview you, write the plan with a "not doing" and a "how we verify" section.
+3. Plan: let Claude interview you, write the plan with a "not doing" and a "how we verify" section (`/fstack-plan`; vague small task first `/fstack-nail`, big feature first `/grill-with-docs`).
 4. UI work? Ask for a throwaway HTML mockup first, showing every state.
-5. Build in small steps.
+5. Build in small steps (`/fstack-build`).
 6. Claude verifies in Chrome (desktop + mobile) and shows you screenshots.
-7. A fresh review subagent checks the diff → open the PR. Code PR? Greptile, max 2 rounds to 5/5. Merge only when the gate passes (toggle 9, hands-off build and merge).
+7. A fresh review subagent checks the diff (`/fstack-check`) → open the PR. Code PR? Greptile, max 2 rounds to 5/5. Merge only when the gate passes (toggle 9, hands-off build and merge).
 8. The orchestrator merges when the gate passes; you look at the proof, try the preview when you can, and answer one-way-door questions.
 9. Auto-deploy runs. Claude appends to `docs/project-log.md`.
 > 💡 The models and tools change every 2–3 months (in these videos Claude Code, Codex and Cursor all took turns being “the best”). **The loops above are what lasts.** When a new model comes out, keep the loops and re-test the tools.

@@ -35,14 +35,15 @@
 - **One-way doors still come to you,** as one plain sentence (what happens, what could go wrong, can it be undone): deleting data; a production migration that drops or rewrites data; payments or spending; messages to real customers; login or permission changes; publishing secrets or making something public. Before asking: a backup made and checked, and a second blind reviewer.
 - ▸ 📋 The orchestrator prompt
   ```javascript
-  You are the orchestrator: plan, brief and check; don't write the code yourself. Task: <task>. 1) Write the acceptance criteria. 2) Give the build to worker sub-agents. 3) Have a fresh sub-agent that didn't write the code review the diff against the criteria and for security. 4) Send findings back to workers. 5) Open a PR and pass the gate: tests, types and lint green; reviewer passes; security checks clean; Greptile 5/5 with no open comments (skip only on docs/content PRs or when out of credits, and say so); preview checked in a browser; rollback written in the PR. Max 3 rounds, then stop and report in plain language. 6) Merge only when everything passes. 7) Before anything that deletes or rewrites data, spends money, messages real customers, changes login or permissions, publishes secrets or makes something public, ask me in one sentence: what happens, what could go wrong, can it be undone.
+  You are the orchestrator: plan, brief and check; don't write the code yourself. Task: <task>. 1) Write the acceptance criteria. 2) Give the build to worker sub-agents; they use the tdd skill for logic that must be right. 3) Have a fresh sub-agent that didn't write the code review the diff with the fstack-check skill, against the criteria and for security. 4) Send findings back to workers. 5) Open a PR and pass the gate: tests, types and lint green; reviewer passes; security checks clean; Greptile 5/5 with no open comments (skip only on docs/content PRs or when out of credits, and say so); preview checked in a browser; rollback written in the PR. Max 3 rounds, then stop and report in plain language. 6) Merge only when everything passes. 7) Before anything that deletes or rewrites data, spends money, messages real customers, changes login or permissions, publishes secrets or makes something public, ask me in one sentence: what happens, what could go wrong, can it be undone.
   ```
 - ▸ 📋 Prompts to copy
   ```javascript
   Comment "@greptile review" on the PR and wait for it to finish. Go through every comment, fix anything that's real, push, and repeat until Greptile gives 5/5 with zero unresolved comments. Max 2 rounds (3 for hooks). If it's still 4/5 after the last round, stop and list the open comments with your verdict on each. Then give me the PR link.
   ```
+  In a fresh session:
   ```javascript
-  Review the current diff with fresh eyes against docs/SPEC.md and the plan. List: 1) acceptance criteria not met, 2) changes nobody asked for, 3) bugs, edge cases and security risks. Don't fix anything yet.
+  /fstack-check Review the current diff with fresh eyes against docs/SPEC.md and the plan. List: 1) acceptance criteria not met, 2) changes nobody asked for, 3) bugs, edge cases and security risks. Don't fix anything yet.
   ```
   ```javascript
   Answer in three parts: 1. Confirmed behavior, with file and function references. 2. Assumptions you could not verify. 3. The smallest commands or tests that would resolve those assumptions.

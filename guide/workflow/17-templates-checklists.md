@@ -18,6 +18,19 @@
   6. Open a PR with before/after screenshots and the rollback plan, then run greploop (max 2 rounds; skip on docs/content PRs) and merge only when the whole gate passes: CI green, fresh review, security checks, Greptile 5/5 with no open comments, preview checked. Ask me in one sentence before anything that can't be undone.
   7. At the end of a session, append to docs/project-log.md: what was asked, what was decided and why, what shipped.
   
+  ## Skills (pick the right one yourself)
+  I won't remember skill names. When a row fits, use that skill without being asked and tell me in one line which one and why. If it isn't installed, say so. If only I can start it, give me the exact line to paste. My approvals still count: stop where the skill says stop.
+  - New idea → fstack-roast. New project → fstack-interview.
+  - Small but unclear task → fstack-nail. Big feature or new project → grilling + domain-modeling (together they are /grill-with-docs).
+  - Clear feature → fstack-plan, and after my OK fstack-build. Typo or one-line fix → no skill.
+  - Prices, forms, permissions or other logic that must be right → tdd, while building.
+  - Bug with no obvious cause → diagnosing-bugs.
+  - New page or site → the design principles skill if installed. Page looks off → fstack-design.
+  - Before you say done → fstack-check. Risky change → also /security-review.
+  - Work approved → fstack-push to the feature branch, then the PR and merge gate above.
+  - Code feels bloated → fstack-simplify. Small changes keep touching many files → suggest /improve-codebase-architecture (I start it).
+  - Long session or I'm stopping → suggest /handoff (I start it).
+  
   ## Design
   - Always use docs/design-system.md. Never invent new colors, fonts, spacing or icons.
   

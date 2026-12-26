@@ -26,9 +26,19 @@
 - A ticket for an agent links the spec, names the files involved and lists acceptance criteria, so it needs no follow-up questions. For a big feature, a parent ticket holds the project context and each child ticket points to it.
 - **Answer interview questions by voice** (Austin Marchese): a voice-to-text tool (WhisperFlow, or Hex as the free open-source option) is about 10 times faster than typing, so you give fuller context. A screenshot of a prompt works as well as typing it.
 - ▸ 📋 Prompts to copy
+  Small but unclear task (at most 5 questions):
   ```javascript
-  Read docs/SPEC.md. Interview me in detail using the AskUserQuestion tool about literally anything: technical implementation, UI/UX, edge cases and tradeoffs. Ask in rounds. When we're done, update SPEC.md.
+  /fstack-nail I want [what you want, in your own words].
   ```
+  Big feature or new project (many rounds; also writes a glossary and the important decisions):
+  ```javascript
+  /grill-with-docs Read docs/SPEC.md. Interview me in detail using the AskUserQuestion tool about literally anything: technical implementation, UI/UX, edge cases and tradeoffs. Ask in rounds. When we're done, update SPEC.md.
+  ```
+  One feature, once it's clear:
+  ```javascript
+  /fstack-plan [feature]. Include how we'll check it on desktop and mobile.
+  ```
+  Several phases (no skill: `/fstack-plan` keeps to one page):
   ```javascript
   This is a multi-phase project. Help me build a spec, plan and phased roadmap in docs/. Every plan has: what we're doing, steps, what we're NOT doing, and how we'll verify each phase. Ask me any clarifying questions. Don't start implementation yet.
   ```
