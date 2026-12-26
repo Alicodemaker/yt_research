@@ -45,9 +45,27 @@ Fixes proposed, none made:
 3. Principles: services as sections on one page. (However, toggle 13 gives each service its own page and title, so the risk is weaker local SEO.)
 4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception.
 
+## Future task: Rino's course (don't start until the user asks)
+The user is taking Rino de Boer's course on building WordPress sites with AI. Saved by the user: a Notion page with transcripts of almost all the videos, the downloaded skills, and copied texts such as audience questions.
+
+**Task:** read all of it and put what's useful in the guide, for websites built **without** WordPress.
+
+**Rino's method, as the user describes it (not checked against the course):** design the HTML with AI and his skills → connect it to WordPress with his plugin Pencilino → perhaps Novamira for the rest. He went back from pure AI sites to WordPress because its key parts (forms, CRM, shop, community, e.g. the Fluent plugins) existed before AI and are battle-tested.
+
+**The user's view:** prefers no WordPress, because of the maintenance and the security risk.
+
+**How to do it:**
+1. Sort each lesson: works anywhere (design, copy, prompts, client work) / needs a non-WordPress replacement / WordPress only (skip, or one line under the WordPress route in toggle 13).
+2. For each WordPress part he relies on, find a proven replacement (form, CRM, shop, community, client editing). Keep his point: don't let AI write critical parts from scratch when a proven service exists. Compare cost, upkeep and who owns the data.
+3. Say honestly when WordPress is the better choice (toggle 13 already has a "decide per site" rule).
+4. Creator's method first, with a "(However, ...)" alert where we differ.
+5. Update the phase table and the Rino fixes above with all 6 skills.
+
+**Rules:** this repo is public and the course is his: no transcripts, copied texts or skill files in it, only short notes in our own words. Audience questions: no names. This Notion page is not the old guide page, so AGENTS.md's "never fetch the old Notion page" doesn't cover it; the user will point to the page. Workers read the transcripts, not the main session.
+
 ## Still open
 - The user's second review of this process.
-- The other 4 Rino skills: overlaps, fixes, place in the table.
+- Rino's course and the other 4 skills (section above). Best done before the start skill is written, since it can change phases 2-5.
 - Write and test the start skill on one real client site.
 - Connectric's codebase size and existing skills: not checked, repo not reachable from here.
 - Then add the final map to the guide.
