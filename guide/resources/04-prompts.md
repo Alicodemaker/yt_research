@@ -52,6 +52,14 @@ Turn this whole edit into a skill called my-edit.
 ```
 Then: `Learn from what we just did and add it to the skill.` Hit your usage limit mid-edit? `Carry on from where you stopped.`
 
+## Get a deeper version of a task
+
+Source: [Felix Rieseberg](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), copied word for word. Add your task above it.
+
+```
+I want a deeper version of this task, not a bigger one. Before rewriting it: (1) say what a top professional in this field would do here that I'm not asking for; (2) name the rawest material they would start from instead of what has already been digested for me; (3) name the specific methods and tools they would use; (4) say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that.
+```
+
 ## Building something you have never built (hardware, non-web)
 
 Source: [7xssoYr5zpc](https://www.youtube.com/watch?v=7xssoYr5zpc) (Ras Mic, Raspberry Pi speaker). Built from a spoken transcript, so the wording is close, not exact. Habits are in toggle 07.

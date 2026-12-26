@@ -1,6 +1,16 @@
 # Text
 
 - ▸ guides
+  - ▸ [**How to be more ambitious: A tutorial for humans with models**](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) (Felix Rieseberg, works on Claude, 13 October 2026)
+    - You give Claude one small task at a time: **ask what the goal behind the goal is and give it that**. He went from "fix this crash" to "keep our apps crash-free". Works best when you're after an outcome, less well for creative work.
+    - Before you hand over a whole goal: **give Claude what it needs to work and check alone**. For crash-free apps that was crash reports, which version matches which commit, and Windows, macOS and Linux computers to test on.
+    - You want expert quality: **insist on the experts' tools and methods** (a database and statistics instead of a Markdown table). Told to "act like a professional", models often change their words but not their method. You don't have to know the tools; Claude usually does.
+    - Performance or other hard targets: **set an unreasonable goal and say it's reasonable**. Want a site to load in 5 s instead of 10 s? Ask for 200 ms.
+    - Something you believe about your business: **give Claude the raw data and ask it to test the belief** ("We believe churn is an onboarding problem. Try to reproduce that from the raw data"), then ask for blind spots.
+    - Checking the result: **never let the model judge itself**. Use an outside judge, ideally a tool it can run for instant feedback.
+    - You want fresh ideas: **describe the job with verbs, not nouns** (not "a deck" but "getting busy people to believe a story and decide in 30 minutes"), then ask which fields could help.
+    - Bringing in other experts: **ask Claude to do what they do, not to write like them** ("do what a short seller does to research their position"). Role play makes the chat weirder without improving the result.
+    - A ready prompt for a deeper answer: [prompt library](04-prompts.md), "Get a deeper version of a task".
   - ▸ [**From AI prototype to paid MVP**](https://www.startupclub.community/ai-prototype-to-paid-mvp-workflow) (Startup Club, vendor content)
     - Is it an MVP yet: **not until a real customer can use it safely and you have asked for a payment signal**. A prototype mainly proves the app can exist.
     - Scope: **one buyer persona and one painful workflow**; remove every feature that does not support the first paid outcome.
