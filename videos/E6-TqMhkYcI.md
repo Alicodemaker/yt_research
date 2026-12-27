@@ -2,7 +2,7 @@
 title: "Anthropic Just Shared the #1 Prompting Hack for 2027"
 link: https://www.youtube.com/watch?v=E6-TqMhkYcI
 status: Filed
-note: "Guide: 19-marketing-traffic, 05-design-ui, 07-building-with-agents, 16-where-the-creators-disagree. Used: image and video prompting steps, four contrasting looks, label your guess"
+note: "Guide: 19-marketing-traffic, 05-design-ui, 07-building-with-agents, 16-where-the-creators-disagree. Used: image and video prompting steps, four contrasting looks, label your guess, 'Make visuals look better'"
 added: 2026-12-27
 ---
 
