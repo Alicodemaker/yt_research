@@ -1,8 +1,8 @@
 ---
 title: "Build this system ONCE and sell it to many businesses"
 link: https://www.youtube.com/watch?v=DQb0sgangYY
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook, 02-ai-tools. Used: demo-first selling of a booking system, OpenTurnly entry, WhatsApp and data alerts"
 added: 2026-12-27
 ---
 

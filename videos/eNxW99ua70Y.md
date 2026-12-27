@@ -1,8 +1,8 @@
 ---
 title: "Every Life-Changing Claude Cheat Code That ACTUALLY Works"
 link: https://www.youtube.com/watch?v=eNxW99ua70Y
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 02-project-memory-context. Used: archify, codebase-to-course, book-to-skill, OpenMontage, social-media-research-skills, darwin-skill (graphify and hallmark were already in)"
 added: 2026-12-27
 ---
 

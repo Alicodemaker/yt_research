@@ -1,8 +1,8 @@
 ---
 title: "Blood team just dropped Bloodshot"
 link: https://www.youtube.com/watch?v=zUuILtMaCNQ
-status: New
-note: ""
+status: On hold
+note: "Bloodshot (code-first video in Blood, MIT) judged on its own: version 0.1.0 with breaking changes expected, Windows only experimental and built by hand, speed figures are its own, and it needs the pre-alpha Blood language. Remotion already covers video as code. Look again at 1.0"
 added: 2026-12-27
 ---
 
