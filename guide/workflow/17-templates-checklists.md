@@ -148,6 +148,51 @@
      | Time & cost savings | Before/after time and cost per run, plus monthly and annual impact |
 
   - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
+- ▸ 📄 Client intake (form for the client + call questions)
+  Use it first on every client project (toggle 13, step 1). Send the form before or after the call; a PDF they already have (for a bank, say) can replace it. Translate it to the client's language. The form and questions are ours, built from Rino's two exercise projects. Done when the folder holds the transcript and the overview, and every other file is there or marked missing.
+  ```markdown
+  # About your business
+  Fill in what you can. Leave a gap rather than guess. Do not include passwords.
+
+  ## The basics
+  - Business name, CVR, address:
+  - Phone, e-mail, social media names:
+  - Opening hours, day by day:
+  - About you, in your own words:
+
+  ## What you offer
+  | Product, service or listing | Price | Can the price change? | Available now? |
+  | --- | --- | --- | --- |
+
+  ## People
+  | Name | Role | Contact to show | Show on the website? |
+  | --- | --- | --- | --- |
+
+  ## Content
+  - Articles or news (titles, and texts if you have them):
+  - Real reviews, and where each one is from:
+  - Anything in your files that must never be published:
+
+  ## Send with this form (write "none" if you have none)
+  - Logo (the best file you have)
+  - Photos of you, your place and your work
+  - Your old website's address
+  - A screenshot of a website you like, and what you like about it
+  ```
+  Ask these on the call:
+  ```markdown
+  1. Who are you, who is on the team, and what makes you different?
+  2. Who are your customers, and which group matters most?
+  3. Why a website now? What is wrong with the current one?
+  4. What should visitors be able to do? How do enquiries reach you today, and do any get lost?
+  5. Who updates what after launch?
+  6. Which pages do you want, and what must be on them?
+  7. What feel and colours? Which sites do you like or hate? What tone of voice? Any taglines?
+  8. Do you have photos and a logo? Which language?
+  9. Which practical rules apply (order notice, payment, delivery), and how should people contact you?
+  10. What do you never want (pop-ups, chat bubble, stock clichés)?
+  11. What does success look like in 3 months and in a year?
+  ```
 - ▸ 📄 Site-launch check (prompt)
   Run it in the client's project before launch, and again after the domain move (links, redirects and addresses can break in a move). It only reports. Done when the verdict is **go**.
   ```javascript
@@ -180,19 +225,20 @@
   Done when the comparison table has no differences I haven't accepted.
   ```
 - ▸ 📄 First prototype (prompt)
-  Put the client files in one folder and install the design skills you use (Rino uses his design principles and CSS framework skills). The start check, the placeholder rule and the contact line are ours; the rest follows Rino's prompt. Done when you have a home page, and a detail page if the plan has one, to show.
+  Put the client files in one folder and install the design skills you use (Rino uses his design principles and CSS framework skills). The start check, the placeholder rule, the contact line, the old-website, no-logo, conflict and internal-data lines are ours; the rest follows Rino's prompt. Done when you have a home page, and a detail page if the plan has one, to show.
   ```javascript
   /rino-design-principles:rino-design-principles You are a professional web designer. This is a real client project; take your time.
 
-  Start check: list the files in this folder and the design skills you found. If anything below is missing, stop and tell me.
+  Start check: list the files in this folder and the design skills you found. If the call transcript, the business facts or a skill is missing, stop and tell me; mark anything else as missing and go on.
   - [call transcript]: what the client wants. Read all of it.
   - [business PDF / notes]: the facts (services, prices, hours).
-  - [logo.svg]: use this logo ([old logo file] is not to be used).
+  - [old website, if any]: content and contact facts.
+  - [logo.svg]: use this logo ([old logo file] is not to be used). No logo: set the business name as the logo.
   - [photo of the client's place or team]: use it.
   - [reference screenshot]: learn from its layout and typography. Do not copy it.
   - Skills: [design principles skill], [CSS framework skill].
 
-  Facts come only from these files. Anything missing is a visible placeholder; never invent reviews, numbers or claims.
+  Facts come only from these files. If they disagree, ask me. Never publish internal data (for example commission). Anything missing is a visible placeholder; never invent reviews, numbers or claims.
   Photos: use the client's first. Fill gaps with free stock photos that fit the style; mark every stock face "placeholder", never present it as staff. Use: [kinds of photo]. Avoid: [kinds]. Don't generate images.
   Contact: [audience 1] reaches us by [form / phone / direct to a person]; [audience 2] by [...].
   Build the home page and one detail page if the plan has one ([e.g. one project]; a service page only if the client buys SEO, toggle 13), HTML with the CSS in a separate file, in a new folder prototype-v1. Show me the plan first.

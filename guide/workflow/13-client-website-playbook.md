@@ -2,7 +2,7 @@
 
 > 🎯 **Goal:** a repeatable way to deliver premium client sites in weeks, not months.
 **Top 10** (details below)
-1. Discovery: the real goal behind the first answer, the ideal customer, competitors and 2 inspiration picks.
+1. Intake first: a call transcript, the client's own overview, logo, photos, old site and one reference screenshot. Then discovery: the real goal behind the first answer, the ideal customer, competitors and 2 inspiration picks.
 2. Copy before design, from a knowledge catalog (the old site first, every fact with a source and date). Never invent reviews, numbers or claims.
 3. A design system from their brand, then 2–3 homepage directions shared as a live preview link.
 4. Sell first: a short screen recording or a concept mockup of their own site before any question list.
@@ -13,7 +13,22 @@
 9. Legal: a data processing agreement for leads, real reviews only, no AI images of real staff, premises or work, opt-in for any newsletter.
 10. The launch guard blocks launch while sample, placeholder or test content remains; a DNS move copies MX first; handover with a CMS guide and an emergency plan (toggle 18, "Backups, and if hacked").
 **Steps**
-1. **Discovery call:** the main goal and *why* (the first answer is rarely the real one), ideal customer, tone of voice, competitors (what they like and dislike), which companies they admire and *why*, and 2 inspiration picks (these shape the design). Before quoting, also ask who edits what ("Qualify the client" below).
+1. **Intake and discovery call.** Once the client has said yes ("Sell first" below is the pitch before that), collect their files in one folder before any design. A call transcript and the client's own overview are the core; the list follows Rino's exercise project (L06, L07):
+
+   | File | What it gives |
+   | --- | --- |
+   | Call transcript | What they want: goal, feeling, problems |
+   | Business overview the client wrote (PDF or the form) | The facts: address, hours, prices, team |
+   | Logo | If there is none, set the business name as the logo and say so (ours) |
+   | Their own photos | If some are missing, mark them and use free stock for now, never as staff or their work |
+   | Old website, if any | Content and contact facts |
+   | A screenshot of a site they like (or you pick one) | Inspiration, not a copy |
+
+   - Ask before you record or transcribe the call. Client files stay in the client's private repo, never a public one.
+   - Send the form and ask the call questions in toggle 17, "Client intake".
+   - Before building, check (ours, from the two exercise projects): where the call and the overview disagree (an opening hour), ask the client; keep internal data (commission) off the site; ask who must not be on the team page; write prices in one format and ask whether they can change; mark missing items as missing.
+   - Done when the transcript and the overview are in the folder, every other file is there or marked missing, and every conflict has an answer or a visible placeholder.
+   - **The call:** the main goal and *why* (the first answer is rarely the real one), ideal customer, tone of voice, competitors (what they like and dislike), which companies they admire and *why*, and 2 inspiration picks (these shape the design). Before quoting, also ask who edits what ("Qualify the client" below).
    - **Then work through the call yourself** (Rino, from the call transcript) before the AI summarises it: goal, problems, gaps, quotes you can use, and "client said → site needs" ("requests get lost in one inbox" → a stored lead list). Settle the contact route per audience: some people want to reach a named person directly, not fill in a form.
 2. **Knowledge catalog:** collect everything in the client folder — brand, services, prices, FAQs, testimonials, policies, photos, common customer questions. Mine the client's old site first (projects, contact facts, opening hours) and note the page + date as the source. Every page is generated from it, so you never re-explain the brand. **Remove internal fields** (commission, margins, private notes) from client files before the AI reads them, then search its output for them (ours). Add a "words we never use" list, and date facts that change (prices, service area). Anything unknown stays a visible placeholder; never invent reviews, numbers or claims. Then **copy before design:** research competitors in the same area, the ideal customer's problems (deep research) and keywords; a Claude project with all of it writes the homepage copy in sections → client feedback → sitemap → design with real copy. Never wait for the client to write it. The questions customers always ask become the FAQ.
 3. **Design system** from their brand (Claude Design or Paper) + an **HTML brand guideline** file in the repo.

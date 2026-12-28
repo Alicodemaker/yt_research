@@ -2,13 +2,13 @@
 
 ## What we're doing
 
-One skill, `new-client-site`, that takes a client from a filled-in `client.md` to a site that is ready to launch. You write "new client site" (no skill name needed) and it runs phases 2 to 7 itself: plan, text, design, build, polish and check. It uses Rino's two fixed skills and the four blocks in toggle 17 (first prototype, prototype to Astro, site-launch check, `HANDOVER.md`).
+One skill, `new-client-site`, that takes a client from the intake files (call transcript and business overview, plus logo, photos, old site and a reference screenshot when they exist) or a filled-in `client.md` to a site that is ready to launch. You write "new client site" (no skill name needed) and it runs phases 2 to 7 itself: plan, text, design, build, polish and check. It uses Rino's two fixed skills and the four blocks in toggle 17 (first prototype, prototype to Astro, site-launch check, `HANDOVER.md`).
 
 It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because each of them stops for you. It does their work itself: `website-plan.md` replaces `PLAN.md`, and a fresh checker replaces the review stop.
 
 | Moment | What the skill does |
 |---|---|
-| Facts missing after reading `client.md` and the old site | **Stops once**: every question in one message |
+| Facts missing or in conflict after reading the intake files, `client.md` and the old site | **Stops once**: every question in one message |
 | Site plan (pages in stages, toggle 13), search topic for each page, content model, homepage design | **Stops once**: you approve all of it together |
 | Design clean-up, page-by-page building, code review, fixing what the checker finds | Passes by itself, and writes it in a log |
 | Form tests | Passes with a test database and your own address |
@@ -17,7 +17,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
 
 ## Steps
 
-1. Write `new-client-site/templates/client.md`: the draft fields, each marked "needed to start" or "needed to launch", with one filled-in example.
+1. Write `new-client-site/templates/client.md`: the draft fields plus those in the intake form (toggle 17, "Client intake"), each marked "needed to start" or "needed to launch", with one filled-in example. The skill fills it from the intake files and marks each fact with its file; internal data stays out.
 2. Write `new-client-site/SKILL.md`, first half: the start check (files, Rino's skills, private repo), reading the old site, the one question message, and the single approval with a homepage preview.
 3. Write the second half: build page by page, the fresh checker, the stop table above, and a `progress.md` so a new session can continue where the last one ended.
 4. Copy the four toggle 17 blocks into `new-client-site/references/`, and add a test that fails if they and the guide drift apart.
