@@ -22,7 +22,7 @@ Ask questions only when information is missing that can't reasonably be decided.
 Social media often makes the first impression, so the website often functions as the final confirmation. It doesn't need to educate from scratch, but it shouldn't lose first-time visitors either. This shapes three things:
 
 - **One main call to action.** Ideally the hero has one button. A second CTA needs a good reason, because every extra button competes with the main one. Repeat the main CTA after proof and at the end instead of adding different actions.
-- **As few pages as possible.** A single well-structured page often converts better than a site people have to click through because scrolling is easier than deciding what to click on. Try to include stuff like Contact, pricing and FAQ into sections, not separate pages. Services grow in stages: (a) start with them as sections on the home page; (b) then, maybe, one services page; (c) one page per main service only when the client buys the SEO/marketing service. (However, one page covers fewer search terms, so the risk is less local search traffic until stage c). Use common sense to decide when other pages or templates are needed, such as single post templates, archives, confirmation pages, etc.
+- **As few pages as possible.** A single well-structured page often converts better than a site people have to click through because scrolling is easier than deciding what to click on. Try to include stuff like Contact, pricing and FAQ into sections, not separate pages. Services grow in stages: (a) start with them as sections on the home page; (b) then, maybe, one services page; (c) one page per main service only when the client buys the SEO/marketing service. Use common sense to decide when other pages or templates are needed, such as single post templates, archives, confirmation pages, etc.
 - **Proof close to the action.** Reviews, numbers, results or client logos build the trust that confirms the choice. Use only real proof the client has supplied. Place them where doubt appears, ideally right before or next to the main call to action.
 
 ## 3. Write for scanners
@@ -41,7 +41,7 @@ Templates and AI tools tend to fall back on the same predictable patterns, which
 
 - **Two-column hero.** Text on the left with an image on the right is the safe default. Consider what suits the brand first: big type with the visual below, full-width media with the headline on top, text and image overlapping, or the product as the main visual. The default split is fine when it's genuinely the best fit.
 - **Layout variety.** Try to vary the layout between neighbouring sections so each one feels like a new beat. For example: an FAQ with the title on the left, services as tabs instead of cards, or testimonials as a mosaic instead of a slider. Don't always do this, but think like this to avoid a repetition.
-- **Highlighted words.** Color a word only when the color carries meaning, such as a status. Never as decoration, and never on a classy or business website. In every heading it starts to feel like a pattern.
+- **Highlighted words.** Decide carefully if colored words are needed for the project. They're fine where they make sense: they can make a design more interesting. If the website is classy or business oriented, mostly avoid them. In every heading it starts to feel like a pattern.
 - **Italic words.** Avoid using italic words in headings.
 - **Left borders.** Avoid adding a border only to the left of containers.
 
@@ -59,9 +59,9 @@ Mobile is often the first version people see, so check it carefully. Change a la
 **Layout**
 
 - Don't turn everything into one column by default.
-- In two-column sections, put the image on top. The hero is the exception: headline and main button first, image below, so both are visible without scrolling.
+- In two-column sections, put the image on top.
 - Some visitors have an urgent job (a leak, a lockout) and know nothing about the business yet. If that fits the client, put a tappable phone number high on the page on mobile.
-- Sections that invite exploring can scroll horizontally. Let the next card stick halfway out of the screen as a hint, but don't rely on that hint alone: add visible previous and next buttons, and make sure every card can be reached with the keyboard. Only hide the scroll bar when those buttons are there.
+- Sections that invite exploring can scroll horizontally. Let the next card stick halfway out of the screen, and hide the scroll bar. Make sure every card can also be reached with the keyboard.
 - The page itself is never wider than the screen. Check every section for overflow issues and fix them.
 
 **Buttons and menu**
@@ -88,7 +88,7 @@ Mobile is often the first version people see, so check it carefully. Change a la
 - **Button hierarchy.** One filled brand-color button for the main action, outlined or neutral buttons for secondary actions, and text links for low emphasis. Don't let every button compete for attention.
 - **Design every state.** Hover, pressed and keyboard focus for buttons and links. Keep the focus state clearly visible.
 - **Icons support the label.** Use one consistent icon size and alignment. Add text to any icon people might not recognize.
-- **Multi step.** Consider a multi step form when there are more than about 4 input fields, to make the experience less overwhelming. This is a rule of thumb: first remove fields nobody needs, and keep a short, simple form on one step.
+- **Multi step.** Design multi step forms if there are more than 4 input fields to make the experience less overwhelming.
 - **Errors.** Prevent double submits and show clear error messages next to the field.
 - **After sending.** Show a clear confirmation message or page with a next step, so people know it worked.
 
@@ -103,7 +103,7 @@ Mobile is often the first version people see, so check it carefully. Change a la
 - **Never invent proof or facts.** No made-up reviews, names, numbers, results, prices, certificates or client logos, and no stock or AI face shown as staff or a customer. Put a visible placeholder where something is missing (`[MISSING: review from a real customer]`), and list every placeholder when you hand over. The site can't launch while one is left.
 - No long dashes in the copy or before headings.
 - Maximum two font families: one for headings, one for body text.
-- Avoid orphan words. Use balanced line wrapping (`text-wrap: balance` on headings, `pretty` on paragraphs), then check the hero and section headings at desktop and mobile widths. Not every width can be perfect; don't force line breaks that break elsewhere.
+- No orphan words in headings or short paragraphs, at desktop and mobile widths. Use `text-wrap: balance` on headings and `text-wrap: pretty` on paragraphs.
 
 ## Final check
 
@@ -111,7 +111,7 @@ Before handing over a design:
 
 - Do the headings alone tell the story?
 - Is there one clear main call to action per page?
-- Did you check it on mobile, with headline and main button visible first?
+- Did you check it on mobile?
 - Is every review, number and claim from the client, and is everything missing listed?
 - Does every text and button color pass the contrast numbers, hover included?
 - Can you reach and use everything with only the keyboard?

@@ -43,7 +43,7 @@ Fixed versions of the design principles and CSS framework: `docs/rino/fixed-skil
 1. LWPR: near-white button text on the brightest brand colour can fail contrast. Require a check.
 2. LWPR: no keyboard focus style, though the principles require one.
 3. Principles: services as sections on one page.  (Replaced: pages in stages, toggle 13.)
-4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception.
+4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception. (Undone on 2026-12-28: Rino's rule stays.)
 
 ## Future task: Rino's course (don't start until the user asks)
 **Status 2026-12-28:** both reports are made, checked and combined in `2026-12-rino-course-comparison.md`. The user approved all 16 changes and they go into the guide. Next: the skill fixes (section 8).

@@ -1,5 +1,7 @@
 # Rino's 7 skills: fixes to make
 
+**Changed by the user on 2026-12-28:** Rino's own methods stay as he wrote them. These proposed fixes are undone: labels in normal case, only the used spacing classes, a stricter rule for coloured words, softer rules for orphan words and multi-step forms, the hero exception on phones, keeping the slogan as H1. Fixes that fill a gap stay (contrast check, focus, form fields, no invented proof, self-hosted fonts).
+
 From the blind check of 2026-12-28. Skill line numbers refer to the files in `original-skills/`. S1 = design principles, S2 = CSS framework, S3 = SEO, S4 = speed. "L10" = lesson 10, "X2" = the ideas section of the course page. The user's decisions in `../plans/2026-12-rino-course-comparison.md` come first (speed: pass Core Web Vitals, preferably up to 99).
 
 ## Attached vs installed (diff run)

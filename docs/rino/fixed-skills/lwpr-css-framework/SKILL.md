@@ -26,11 +26,11 @@ Use the names in this file exactly as written: classes like `title-2`, `heading-
 ### How to build the prototype
 
 1. Decide the per-project values: colors, fonts, type scale (see below).
-2. Write one `<style>` block (or one CSS file) in this order: the `:root` variables, the base tag styles, then the framework classes the page uses, then any project classes. Write all variables, but only the classes you use. Generate the full class set only when the user wants to rebuild the page in a visual builder.
+2. Write one `<style>` block (or one CSS file) in this order: the `:root` variables, the base tag styles, then all framework classes, then any project classes.
 3. Run the contrast check (see "Contrast: checked by script") and fix the colors before you build on them.
 4. Build the page with the classes. Every section follows the same shape (see "How a section is built").
 
-**In Astro or another component framework:** put the `:root` variables and base tag styles in one global file, and write each component's CSS in the component with those same variables. Don't port the utility classes.
+**In Astro or another component framework:** put the `:root` variables, the base tag styles and all framework classes in one global file, and use those classes and variables in the components.
 
 ---
 
@@ -79,7 +79,7 @@ It reads the variables and the color, background, button and form classes, print
 
 How to choose and fix:
 
-- **Text on the brand color:** calculate both `primary-light-1` and `primary-dark-1` on `primary-brand-1`, and point `primary-on-brand-1` at one that passes. Don't assume dark passes: a soft near-black like `#2D2926` reaches only 4.40:1 on `#E06E1C`.
+- **Text on the brand color:** light text is the default. If it fails, use `primary-brand-2` as the button background (see the next point) or dark text. Calculate both `primary-light-1` and `primary-dark-1` on `primary-brand-1`, and point `primary-on-brand-1` at one that passes. Don't assume dark passes: a soft near-black like `#2D2926` reaches only 4.40:1 on `#E06E1C`.
 - **Neither passes, or dark text doesn't suit the brand:** make `primary-dark-1` darker until it passes. Or keep `primary-brand-1` away from text: give `btn-solid` and the `btn-outline` hover the background `primary-brand-2` with `primary-on-brand-2` as text, and use `primary-dark-2` with `primary-light-1` text as the `btn-solid` hover and the `btn-outline` pressed state.
 - **Brand 2** is used as text, so it needs 4.5:1 on every light background you use and on the badge tint. Darken it until it does.
 - **Brand 1 on dark backgrounds** (subtitles, links) needs 4.5:1 too. If it fails, change the color inside that role class.
@@ -126,7 +126,7 @@ Body sizes never shrink on mobile.
 
 **Title sizes: calculated per project.** `title-size-1` to `title-size-6` come from a modular scale. Don't pick sizes by eye; run the calculation.
 
-**Step 1: choose two ratios** that fit the design: one for mobile, one for desktop. Any ratio is fine, as long as every title size comes from the calculation below. Example ratios: 1.067, 1.125, 1.2, 1.225, 1.25, 1.3, 1.333, 1.375, 1.414, 1.5, 1.618. Values in between are fine too. A bigger ratio gives bigger headlines: 1.333 on desktop makes `title-1` about 90px, and going bigger is fine when the design calls for it. Above about 1.414 (`title-1` at 128px) check that the longest word still fits on its line; 1.618 gives 287px, which rarely works. Keep the mobile ratio at or below the desktop ratio, so large titles don't overwhelm small screens.
+**Step 1: choose two ratios** that fit the design: one for mobile, one for desktop. Any ratio is fine, as long as every title size comes from the calculation below. Example ratios: 1.067, 1.125, 1.2, 1.225, 1.25, 1.3, 1.333, 1.375, 1.414, 1.5, 1.618. Values in between are fine too. A bigger ratio gives bigger headlines: 1.333 on desktop makes `title-1` about 90px, and going bigger is fine when the design calls for it. Keep the mobile ratio at or below the desktop ratio, so large titles don't overwhelm small screens.
 
 **Step 2: calculate the pixel sizes.** Base is 16px. For each step n (title-6 is n = 1, title-1 is n = 6):
 
@@ -227,7 +227,7 @@ The title classes control visual size only, independent of the HTML tag. Pick th
 
 - No letter-spacing on titles; that's a per-project design choice.
 - `body-l` is for hero and intro text, `body-m` for normal text, `body-s` for captions and small print.
-- `sub-title`: the eyebrow label above a heading. Size `title-subtitle`, weight 700 (stays bold whatever the body weight), line-height 140%, normal case, no letter-spacing. Use one only where it tells the visitor something the heading doesn't (a category, a place, a step), not above every heading. If the brand calls for uppercase, add letter-spacing 0.12em with it: uppercase needs the tracking, normal case doesn't.
+- `sub-title`: the eyebrow label above a heading. Size `title-subtitle`, weight 700 (stays bold whatever the body weight), line-height 140%, uppercase, letter-spacing 0.12em. The tracking is functional: uppercase needs it. Drop the uppercase, drop the tracking.
 - `text-link`: an inline link. Weight 600, underline. No color: pair it with a link color role.
 - `use-heading-font` / `use-body-font`: set `font-family` to that font variable. Title classes don't set the font, so text that looks like a heading but isn't an `h1` to `h6` (a slogan in a `p`, a big number, a quote) gets the body font unless you add `use-heading-font`.
 
@@ -330,7 +330,7 @@ Every spacing class is named after its pixel value and reads the matching size v
 - `pad-tb-{n}`: padding top and bottom
 - `pad-lr-{n}`: padding left and right
 
-`{n}` is every step of the size scale: 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 160. That makes 45 possible classes; write only the ones you use.
+`{n}` is every step of the size scale: 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128, 160. Generate all 45.
 
 Use the all-sides class or the axis classes on an element, never both. Section rhythm as a starting point: `pad-tb-48` tight, `pad-tb-80` standard, `pad-tb-128` spacious.
 
@@ -355,7 +355,7 @@ Write the phone layout first and add columns as the screen grows. Two breakpoint
 @media (min-width: 64rem) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 ```
 
-Not everything has to stack: two short buttons or small stats can stay side by side. In a stacked hero, the headline and button come before the image in the HTML. Check at 360px, 768px and 1440px that nothing is wider than the screen.
+Not everything has to stack: two short buttons or small stats can stay side by side. Check at 360px, 768px and 1440px that nothing is wider than the screen.
 
 ### Components
 
