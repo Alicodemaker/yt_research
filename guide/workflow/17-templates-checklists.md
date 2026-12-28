@@ -149,36 +149,10 @@
 
   - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
 - ▸ 📄 Client intake (form for the client + call questions)
-  Use it on every client project (toggle 13, step 1): send the link with your first contact. The page is `docs/client-intake/index.html` (English and Danish; add `#da` or `#en` to the link). It is a Claude artifact: open it, share it as anyone with the link, then send that link. The client copies their answers into an e-mail and attaches the files; nothing is stored or sent by the page. The text below is the same form for a document; a PDF they already have (for a bank, say) can replace it. The form and questions are ours, built from Rino's two exercise projects. Done when the folder holds the transcript and the overview, and every other file is there or marked missing.
-  ```markdown
-  # About your business
-  Fill in what you can. Leave a gap rather than guess. Do not include passwords.
-
-  ## The basics
-  - Business name, CVR, address:
-  - Phone, e-mail, social media names:
-  - Opening hours, day by day:
-  - About you, in your own words:
-
-  ## What you offer
-  | Product, service or listing | Price | Can the price change? | Available now? |
-  | --- | --- | --- | --- |
-
-  ## People
-  | Name | Role | Contact to show | Show on the website? |
-  | --- | --- | --- | --- |
-
-  ## Content
-  - Articles or news (titles, and texts if you have them):
-  - Real reviews, and where each one is from:
-  - Anything in your files that must never be published:
-
-  ## Send with this form (write "none" if you have none)
-  - Logo (the best file you have)
-  - Photos of you, your place and your work
-  - Your old website's address
-  - A screenshot of a website you like, and what you like about it
-  ```
+  Use it on every client project (toggle 13, step 1): send the link with your first contact. The form is `docs/client-intake/index.html` (English and Danish; add `#da` or `#en` to the link). It asks only what the website uses. The form and questions are ours, built from Rino's two exercise projects. Done when a test answer with a photo has reached your e-mail, and the folder holds the transcript and the client's answers.
+  - **Set up once (free; the form needs a host that can send it):** (1) make a free Netlify account; (2) drag the `client-intake` folder onto [app.netlify.com/drop](https://app.netlify.com/drop); (3) on the site, open Forms, enable form detection, and deploy the folder again; (4) under Forms, add an email notification with your own address; (5) send a test with a photo and check the answer and the file arrive, and repeat it after any new deploy. If an answer is missing, look in the spam list under Forms. Netlify's docs: form requests are limited to 8 MB, one file per field (the page shrinks up to 8 photos to fit).
+  - **As a Claude artifact it is a preview only:** it cannot send, so it offers the text to copy.
+  - **Client data:** answers are stored in your Netlify account. Delete them when the project ends, and say in your privacy text that you use Netlify.
   Ask these on the call:
   ```markdown
   1. Who are you, who is on the team, and what makes you different?
