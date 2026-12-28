@@ -1,6 +1,32 @@
 # Text
 
 - ▸ guides
+  - ▸ [**Why I chose Pages CMS (and not WordPress) for my blog**](https://www.davefoy.com/blog/choosing-a-cms/) (Dave Foy, 13 November 2026)
+    - Picking a CMS for a client site: **ask "which parts does someone actually need to edit?"**, not "which CMS?". On this site only the blog needed an editing screen.
+    - Repeated structured content that only you update (a tools list): **use Astro content collections with no CMS**. Each item is a small text file with fields, a template lays them out, and the AI adds new items.
+    - One person, one blog: **WordPress (even headless), EmDash, Sanity and Payload were more than needed**: extra hosting, database, account or second app. Headless WordPress is still "perfectly good" for a client with several editors, much content and WordPress habits.
+    - You want to stay fully static: **use Pages CMS** (free, open source, GitHub sign-in, writes back to your text files, works on a phone). Keystatic came a close second: richer editor, but editing away from your own computer needs a small server part.
+    - Setting it up: **one settings file with the fields (title, summary, date, draft switch, body) and an image folder that optimises uploads**. It took one AI session. Then save a test post, add an image, edit an old post, and check the file changes after each save.
+    - An empty optional "updated" date broke the build: **make the site treat an empty date as "not updated"**.
+    - A non-technical editor: **no extra publish step**. Pages CMS saves to the live branch, drafts stay hidden, a small GitHub step copies changes to staging for preview. Code and design changes still wait on staging for approval.
+    - No CMS yet: **decide later**. Keep the rest easy to change; adding one took one session, not a rebuild.
+  - ▸ [**How forms work on my site (no form plugin, no SMTP plugin)**](https://www.davefoy.com/blog/forms/) (Dave Foy, 19 November 2026)
+    - What a form needs: **somewhere to send the data, a way for you to find out, and something to keep spam out**.
+    - Sign-up forms on a static site: **plain HTML form → a Cloudflare Worker → your email platform** (here Bento). The Worker checks the form came from your own pages and has a name and a proper-looking email. Nothing is stored on the site.
+    - Knowing where leads come from: **send the form's name and how the visitor found the page** along with the name and email.
+    - Messages you want to answer: **have the Worker also email you a copy through Resend**, so you hit Reply in your normal inbox. The author's part took about five minutes: sign up, let it add the DNS records to Cloudflare, paste the key into Cloudflare.
+    - Spam: **a honeypot (hidden field; if filled, pretend success and throw it away) and only accept forms from your own pages**. Add Cloudflare Turnstile (free, mostly invisible) if spam gets through.
+    - A simple personal site: **a contact page can be just an email address** hidden from harvesting bots.
+    - Your host can't run code: **use a form service such as Formspree or Basin**, which emails you submissions and keeps a copy.
+    - Working with AI: **decide what each form collects, where it goes, the thank-you message and what happens on failure**. The AI writes the code; test on staging first.
+  - ▸ [**8-Week Cycles: How To Get Shit Done and Make Progress**](https://www.davefoy.com/blog/8-week-cycles/) (Dave Foy, 4 June 2022)
+    - Planning the year: **work in 8-week cycles, about 6 a year**: weeks 1-6 build, week 7 buffer and plan the next one, week 8 off (rest or courses).
+    - Each cycle: **pick ONE project (two at most)** that can be started, finished and delivered in that time.
+    - Running late: **fixed timescale, variable scope**. Keep the deadline, drop "nice to haves", keep the essential core.
+    - Ongoing work (free content, weekly newsletter): **plan it into the cycle** next to the project.
+    - How far ahead: **decide the next cycle as the current one ends**, with only a rough roadmap for the year.
+    - Client work: **it can work, if you decide to run that way and tell clients clearly**. It fits own products better, since client work brings more pressure and variation.
+    - Source of the method: **Shawn Blanc's 8-week schedule and Basecamp's free book Shape Up** (6-week cycles).
   - ▸ [**How to be more ambitious: A tutorial for humans with models**](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) (Felix Rieseberg, works on Claude, 13 October 2026)
     - You give Claude one small task at a time: **ask what the goal behind the goal is and give it that**. He went from "fix this crash" to "keep our apps crash-free". Works best when you're after an outcome, less well for creative work.
     - Before you hand over a whole goal: **give Claude what it needs to work and check alone**. For crash-free apps that was crash reports, which version matches which commit, and Windows, macOS and Linux computers to test on.
@@ -284,6 +310,44 @@
     One simple app to run the whole freelance business. You build it in 🎓 Phase 3 · Project 2 (Next.js + Convex). Claude Code and skills do the repetitive work at each stage; you approve.
     - **The pipeline:** Lead → Qualify → Proposal → Won → Onboard → Build → Review → Handoff → Follow-up.
     - **The starting prompt:** moved to [`03-client-os-starting-prompt.md`](03-client-os-starting-prompt.md). Paste it into Claude Code in an empty repo at the start of Project 2; it asks for an MVP proposal first and builds nothing until you agree.
+  - ▸ AI team and their roles (inspired by Dave Foy's team page)
+    **What the page shows** ([Meet the team](https://www.davefoy.com/team/); it also advertises Dave Foy's course):
+    - One human, who sets direction and makes the calls, and seven named AI agents: chief of staff, customer support, sharing editor, copywriter, video planner, video editor, web developer.
+    - The chief of staff holds the strategy and the current eight-week plan, turns ideas into next actions and passes requirements to the others. It runs from a "Business OS" folder that any AI tool can be pointed at.
+    - Support checks the inbox twice each weekday, drafts replies for approval and never sends. When it writes to customers it says it is an AI.
+    - The sharing editor saves small wins and failed experiments as cards each weekday and drafts a post only when one is picked. The human posts.
+    - The copywriter reads a voice guide and writing examples, and also edits other agents' drafts. The video editor writes preferences into its own role file.
+    - The web developer works in Claude Code (Astro, design tokens) on a staging site. The human pushes changes live.
+    - Tools named: Claude Code, Codex (scheduled runs), ChatGPT, Basecamp, Borumi. No results or costs are given.
+
+    **Our adaptation (not from the page, not tested)**: a one-person web agency that builds client sites and web apps with Claude Code.
+
+    > ⚠️ Define each role by its task, inputs, checklist and tool limits, not by a personality. Toggle 7: "Subagents for tasks, not roles"; role-play agents performed worse. Agent teams cost about 7× the tokens (toggle 14). So these are mostly skills and a few subagents, not a team that chats.
+
+    **The human is you.** Only you: approve plans and designs, talk to the client, send anything, handle money (quotes, invoices, spending) and publish or deploy to the live site. (Toggle 9 lets AI merge after its full gate. Where merging to `main` puts the site live, you say yes before the merge.)
+
+    | Role | Job and checklist | Gets → hands over | Model or tool | Existing skill |
+    | --- | --- | --- | --- | --- |
+    | Planner | Turn a request into next actions; list what we're NOT doing and how to verify | notes, roadmap → `PLAN.md` | main session, strongest model; writes docs only | `/fstack-nail`, `/fstack-plan` |
+    | Builder | Build one approved step; test desktop and mobile | approved plan → branch and preview link | main session; no live deploy | `/fstack-build`, `tdd`, `/fstack-design` |
+    | Checker | Compare the result with the request; test forms, permissions, mobile; report, don't fix | request, diff, preview → list of findings | fresh Sonnet subagent; no edit tools | `/fstack-check` |
+    | Inbox drafter | Sort client mail; draft replies; flag money, deadlines and complaints | inbox, client notes → drafts and a short summary | subagent with mail connector: read and draft only, no send | none |
+    | Copy drafter | Draft site copy from client facts only; mark unknowns; no invented proof | brief, voice notes → draft text | strongest model; writes drafts only | [human-speak](02-ai-tools.md) for the last pass (install first) |
+    | Win collector | Note reusable lessons; draft a post only when you pick one; no client names without OK | session and commit notes → idea list | Sonnet; writes one notes file | none |
+
+    This is the supervised setup. For hands-off build and merge, follow toggle 9: your main session orchestrates and never builds, and workers build.
+
+    Left out: the two video roles. Add them only if video brings you clients.
+
+    **Start with three:** Builder (your normal session), Checker, then Inbox drafter. Add a role only when you have typed the same instructions two or three times.
+    1. Run the next real job with Builder + Checker.
+    2. Save the checker as a subagent with its checklist and read-only tools.
+    3. Add the inbox drafter, and read every draft before you send it yourself.
+
+    Prompt ([fstack](https://flaviocopes.com/fstack/) must be installed):
+    ```
+    /fstack-plan Set up two helpers for my one-person web agency: a checker subagent (read-only; compares the result with my request, tests forms, permissions and mobile; reports, never fixes) and an inbox drafter (reads and drafts only; never sends; flags money, deadlines and complaints). For each, define the task, inputs, checklist, output and tool limits, with no personality. Say how we'll check that the limits really hold.
+    ```
 - ▸ 📚 docs (official sources; they outrank YouTube)
     - ▸ source database
     [📚 Docs: `guide/sources.md`](../sources.md)
