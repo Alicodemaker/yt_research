@@ -500,6 +500,7 @@ Unless another link is shown, the bullets below come from [secure use](https://d
 - "We recommend that local images are kept in `src/` when possible so that Astro can transform, optimize, and bundle them."
 - "Files in the `public/` directory are always served or copied into the build folder as-is, with no processing."
 - Images are only optimised through `<Image />`, `<Picture />` or Markdown images. With a plain `<img>`, "Astro does not perform any processing or optimization of these images."
+- `quality` is a preset (`low`, `mid`, `high`, `max`) or a number 0–100 that is "interpreted differently between formats" ([astro:assets reference](https://docs.astro.build/en/reference/modules/astro-assets/), read 2026-12-28). In the installed Astro 7.5.3 sharp service the presets are 25, 50, 80, 100, and an unset value leaves sharp's default.
 - ⚠️ To check: where Pages CMS saves uploads (`media.input` in `.pages.yml`, [media config](https://pagescms.org/docs/configuration/media/)). If they go to `public/`, either point them at `src/assets/` or optimise images before upload.
 
 ## EU AI Act: Article 50 (AI-generated images)
@@ -569,7 +570,7 @@ Unless another link is shown, the bullets below come from [secure use](https://d
 
 - "Doorway abuse is when sites or pages are created to rank for specific, similar search queries." "They lead users to intermediate pages that aren't as useful as the final destination."
 - The examples include region or city pages that funnel users to one page, and "substantially similar pages" that are closer to search results than to a clear, browsable structure.
-- Rule for area pages: create one only when it has real, unique local content. Otherwise use one service page that lists the areas.
+- Rule for area pages: create one only when it has real, unique local content. Otherwise list the areas on the home page or one services page.
 
 ## Anthropic: harnesses for long-running agents
 
@@ -892,3 +893,17 @@ Rules behind the guide (toggle 18, optional extra to the pre-launch checks; only
 - **Local scans can send relevant code and prompts to the configured model provider.** Local scans with Daybreak Blue need trusted access (apply in the app). "Deep scan" costs more time and tokens.
 - If a scan failed or stopped early, check what it covered before trusting the results.
 - Not read: access and plan requirements, price, data retention, the threat-model, findings and pull-request-review pages. Not tested. What we do: nothing yet; our own scan route is `npm audit`, gitleaks and the OWASP checklist, with safe-anything and security-audit as candidates (AI tools).
+
+## Image quality: sharp, WebP, AVIF
+
+- **Area:** Performance
+- **Source type:** Official docs
+- **Link:** https://raw.githubusercontent.com/lovell/sharp/main/docs/src/content/docs/api-output.md · https://developers.google.com/speed/webp · https://developers.google.com/speed/webp/docs/cwebp · https://web.dev/learn/images/webp · https://web.dev/articles/compress-images-avif
+- **Last checked:** 2026-12-28
+- **Status:** Verified
+- **Version:** sharp main branch docs (tested with 0.35.6)
+
+- sharp's `quality` default is 80 for WebP and 50 for AVIF (scale 1–100). sharp.pixelplumbing.com was blocked, so the docs were read in the GitHub repo.
+- `cwebp -q` runs from 0 to 100, default 75.
+- Lossy WebP is "25-34% smaller than comparable JPEGs at equivalent quality" (SSIM).
+- web.dev's AVIF article sets quality with `avifenc`'s `cq-level` (0–63, lower is better), a different scale from the ones above.
