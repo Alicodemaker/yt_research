@@ -39,7 +39,7 @@ Problem to solve: `fstack-nail`, `fstack-plan`, `fstack-check` and `fstack-desig
 ## Rino's skills
 The user has 7, all attached to the Notion page. All 7 are reviewed: see section 8 of `2026-12-rino-course-comparison.md`. His files may be committed (rule changed 2026-12-28, see below).
 
-Fixes proposed, none made:
+Fixed versions of the design principles and CSS framework: `docs/rino/fixed-skills/` (2026-12-28). The four fixes first proposed, all included:
 1. LWPR: near-white button text on the brightest brand colour can fail contrast. Require a check.
 2. LWPR: no keyboard focus style, though the principles require one.
 3. Principles: services as sections on one page. (However, toggle 13 gives each service its own page and title, so the risk is weaker local SEO.)
@@ -96,6 +96,6 @@ Compare these two reports on Rino's course. Use a fresh checker that doesn't kno
 ## Still open
 - The user's second review of this process.
 - Rino's course and the other 5 skills (section above). Best done before the start skill is written, since it can change phases 2-5.
-- Write and test the start skill on one real client site.
+- Write and test the start skill on one real client site. Plan: `PLAN.md` (waiting for approval).
 - Connectric's codebase size and existing skills: not checked, repo not reachable from here.
 - Then add the final map to the guide.

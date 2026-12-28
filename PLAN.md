@@ -1,28 +1,41 @@
-# PLAN: Move the "Build with AI" guide from Notion to this repo
+# PLAN: Start skill for client websites
 
 ## What we're doing
 
-The guide, the 🎬 YT videos database and the 📚 Docs database move out of Notion into plain Markdown files in this repo, so sessions read and edit one small file at a time instead of fetching a ~110k-token page through the Notion MCP. You keep the Chrome extension: `yt_notion.py` becomes `yt_inbox.py`, which saves each copied video straight to the repo through the GitHub API (no git needed on the PC). After the move, Notion, the MCP and the nightly sync are no longer used. (The finished sync plan is in `docs/plans/2026-12-notion-sync.md`.)
+One skill, `new-client-site`, that takes a client from a filled-in `client.md` to a site that is ready to launch. You write "new client site" (no skill name needed) and it runs phases 2 to 7 itself: plan, text, design, build, polish and check. It uses Rino's two fixed skills and the four blocks in toggle 17 (first prototype, prototype to Astro, site-launch check, `HANDOVER.md`).
+
+It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because each of them stops for you. It does their work itself: `website-plan.md` replaces `PLAN.md`, and a fresh checker replaces the review stop.
+
+| Moment | What the skill does |
+|---|---|
+| Facts missing after reading `client.md` and the old site | **Stops once**: every question in one message |
+| Site plan, search topic per page, content model, homepage design | **Stops once**: you approve all of it together |
+| Design clean-up, page-by-page building, code review, fixing what the checker finds | Passes by itself, and writes it in a log |
+| Form tests | Passes with a test database and your own address |
+| A test mail to the client's inbox, going live, domain or DNS | **Stops** |
+| Costs money, deletes data, writes to real people, or changes the approved design | **Always stops** |
 
 ## Steps
 
-1. ✅ One-time export: `tools/notion_export_all.py` saves (deleted after use) **every** 🎬 YT videos row (not only New) as `videos/<id>.md` with front matter (`title`, `link`, `status`, `note`) and the transcript below it, and the 📚 Docs rows as one table in `guide/sources.md`. Run once through the sync Action, with a fresh `docs/guide.md`.
-2. ✅ `tools/split_guide.py` (one-time, deleted after use): split `docs/guide.md` into one file per top-level toggle (`guide/changelog.md`, `guide/workflow/05-design-ui.md`, `guide/teaching/…`, `guide/projects/…`) plus a `guide/README.md` index. The test checks that no line is lost.
-3. ✅ `yt_inbox.py` (replaces `yt_notion.py`) + tests: same clipboard flow and window, but writes `videos/<id>.md` with `status: New` through the GitHub contents API, using a `YT_GITHUB_TOKEN` env var (not `GITHUB_TOKEN`, which other tools such as `gh` also read) (fine-grained token: this repo only, Contents read/write). It skips videos already in the repo. Standard library only.
-4. ✅ Remove the Notion parts: `.github/workflows/notion-sync.yml`, `tools/notion_api.py`, `tools/guide_snapshot.py`, `tools/yt_export.py`, `yt_notion.py`, their tests, `docs/guide.md`, `inbox/` and the Notion permissions in `.claude/settings.json`.
-5. ✅ Rewrite the Notion rules in `AGENTS.md` for files: filing = edit `status`/`note` in the video file + a row in `guide/changelog.md`; `Remove` files are deleted in the same commit (git keeps them); Sonnet workers get file paths. Update README (setup for the GitHub token, how to read the guide in the GitHub app).
-6. ✅ Freeze Notion: one last MCP edit puts a "Moved to GitHub, read-only" note at the top of the "Build with AI" page. You point the Connectric claude.ai project at this repo (I'll give the steps).
+1. Write `new-client-site/templates/client.md`: the draft fields, each marked "needed to start" or "needed to launch", with one filled-in example.
+2. Write `new-client-site/SKILL.md`, first half: the start check (files, Rino's skills, private repo), reading the old site, the one question message, and the single approval with a homepage preview.
+3. Write the second half: build page by page, the fresh checker, the stop table above, and a `progress.md` so a new session can continue where the last one ended.
+4. Copy the four toggle 17 blocks into `new-client-site/references/`, and add a test that fails if they and the guide drift apart.
+5. Dry run with an invented business, marked as test data and never published. A fresh checker compares the result with this plan. Fix what it finds.
+6. Send you the zip with install steps, and run it on one real client that you choose.
+7. After the real run: fix the skill, then add the final map and the skill to the guide.
 
 ## What we're NOT doing
 
-- No Obsidian, website, GitHub Pages or other viewer: you read files in the GitHub app.
-- No change to the Chrome extension, and no automatic transcript fetching for intake.
-- No rewrite of the guide's content while splitting it: the text moves as it is.
-- No fix of `tools/update_yt_batch.py` / `yt_batch.py` (only when you ask for a batch script).
-- No deletion of the Notion page or its databases (you can do that later).
+- No launch by itself, and no automatic DNS, payments or mails to customers.
+- No client data in this public repo. It stays in the client's private repo.
+- No WordPress, and no rebuild of Rino's other five skills.
+- No CRM, booking, login or calculator inside the skill. Those get their own plan.
+- No changes to the fstack skills or to Rino's skills.
+- No claim that it works before the real client run.
 
 ## How we'll know it works
 
-1. `pytest` passes offline.
-2. On your PC: double-click `yt_inbox.py`, copy a video with the extension, and `videos/<id>.md` with `status: New` shows up in the GitHub app within a few seconds. Copying it again doesn't make a duplicate.
-3. In a fresh session, "file the New videos" finishes with no Notion calls, edits only small files, and leaves no `status: New` behind.
+1. In a fresh session with only a `client.md`, "new client site" starts the skill, and it stops exactly twice before the launch check: once for facts, once for approval.
+2. With a review and a price left out of `client.md`, the site shows `[MISSING: ...]` in both places and the verdict is no-go.
+3. The launch check ends in one table with proof for each point, and nothing went live.
