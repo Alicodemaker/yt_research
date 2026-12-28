@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About your business</title>
+<meta name="claude:search" content="A short questionnaire a business fills in before a website is designed, in English or Danish. Four steps: basics, what you offer, people, and content. At the end you copy your answers and send them by email.">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--text:#1c1b19;--muted:#5c5952;--line:#8a857b;--accent:#1f4d3a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161513;--card:#201f1c;--text:#f2f0ea;--muted:#b9b5ab;--line:#7d786e;--accent:#8fd0b0;--on:#10231a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:2rem;line-height:1.15;margin:.5em 0 .3em}
+h2{font-size:1.25rem;margin:0 0 12px}
+h1,h2{text-wrap:balance}
+p,label{text-wrap:pretty}
+p,.hint{color:var(--muted)}
+.card{background:var(--card);border-radius:12px;padding:20px}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input,textarea,select{width:100%;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+input,select{height:46px}
+textarea{min-height:96px;resize:vertical}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{font:inherit;font-weight:600;min-height:46px;padding:0 20px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--on);cursor:pointer}
+button.ghost{background:none;color:var(--accent)}
+.row{border-top:1px solid var(--line);padding-top:4px;margin-top:16px}
+.nav{display:flex;gap:12px;justify-content:space-between;margin-top:20px}
+.lang{display:flex;gap:8px;justify-content:flex-end}
+.lang button{background:none;color:var(--accent);border-color:transparent}
+.lang button[aria-pressed="true"]{border-color:var(--accent);text-decoration:underline}
+button:hover{filter:brightness(1.15)}
+button:active{transform:translateY(1px)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="lang"><button type="button" data-lang="en">English</button><button type="button" data-lang="da">Dansk</button></div>
+<h1 id="title"></h1>
+<p id="intro"></p>
+<p id="progress" aria-live="polite"></p>
+<form class="card" id="form" novalidate></form>
+</main>
+<script>
+const T={
+en:{title:"About your business",intro:"Fill in what you can. Leave a gap rather than guess. Please do not include passwords.",step:(a,b)=>`Step ${a} of ${b}`,next:"Next",back:"Back",add:"Add another",yes:"Yes",no:"No",
+steps:["The basics","What you offer","People","Content and files"],
+name:"Business name",cvr:"CVR number",address:"Address",contact:"Phone, e-mail and social media",hours:"Opening hours, day by day",about:"About you, in your own words",
+item:"Product, service or listing",price:"Price",change:"Can the price change?",avail:"Available now?",
+person:"Name",role:"Role",pcontact:"Contact details to show",show:"Show on the website?",
+articles:"Articles or news (titles, and texts if you have them)",reviews:"Real reviews, and where each one is from",never:"Anything in your files that must never be published",site:"Your old website's address",like:"A website you like, and what you like about it",
+files:"Attach these to your e-mail (skip what you don't have): your logo (the best file you have), photos of you, your place and your work, and a screenshot of a website you like.",
+copy:"Copy my answers",done:"Copied. Now paste the text into an e-mail to the person who sent you this link, attach your files and send it.",manual:"Copying did not work. Select all the text below, copy it, and paste it into an e-mail to the person who sent you this link.",note:"Nothing is sent from this page. Your answers stay in this browser until you send them yourself."},
+da:{title:"Om jeres virksomhed",intro:"Udfyld det, I kan. Lad hellere et felt stå tomt end at gætte. Skriv ikke adgangskoder.",step:(a,b)=>`Trin ${a} af ${b}`,next:"Næste",back:"Tilbage",add:"Tilføj en til",yes:"Ja",no:"Nej",
+steps:["Det grundlæggende","Det I tilbyder","Personer","Indhold og filer"],
+name:"Virksomhedens navn",cvr:"CVR-nummer",address:"Adresse",contact:"Telefon, e-mail og sociale medier",hours:"Åbningstider, dag for dag",about:"Om jer, med jeres egne ord",
+item:"Produkt, ydelse eller annonce",price:"Pris",change:"Kan prisen ændre sig?",avail:"Er den tilgængelig nu?",
+person:"Navn",role:"Rolle",pcontact:"Kontaktoplysninger, der må vises",show:"Skal personen vises på hjemmesiden?",
+articles:"Artikler eller nyheder (overskrifter og gerne tekster)",reviews:"Ægte anmeldelser, og hvor hver enkelt stammer fra",never:"Noget i jeres filer, der aldrig må offentliggøres",site:"Adressen på jeres gamle hjemmeside",like:"En hjemmeside, I kan lide, og hvad I kan lide ved den",
+files:"Vedhæft dette i din e-mail (spring over, hvad I ikke har): jeres logo (den bedste fil, I har), billeder af jer, jeres sted og jeres arbejde, og et skærmbillede af en hjemmeside, I kan lide.",
+copy:"Kopiér mine svar",done:"Kopieret. Sæt nu teksten ind i en e-mail til den, der sendte jer linket, vedhæft filerne og send.",manual:"Kopiering virkede ikke. Markér hele teksten herunder, kopiér den, og sæt den ind i en e-mail til den, der sendte jer linket.",note:"Der sendes intet fra denne side. Jeres svar bliver i denne browser, indtil I selv sender dem."}};
+const FIELDS=[
+ ["name","cvr","address","contact:area","hours:area","about:area"],
+ {list:"offers",cols:["item","price","change:yn","avail:yn"]},
+ {list:"people",cols:["person","role","pcontact","show:yn"]},
+ ["articles:area","reviews:area","never:area","site","like:area"]];
+let S={offers:[{}],people:[{}]},step=0,lang;
+try{Object.assign(S,JSON.parse(localStorage.getItem("intake"))||{})}catch(e){}
+lang=location.hash==="#da"?"da":location.hash==="#en"?"en":S.lang||(navigator.language.startsWith("da")?"da":"en");
+const form=document.getElementById("form"),$=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem("intake",JSON.stringify(S))}catch(e){}};
+function el(tag,props={},...kids){const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n}
+function field(obj,spec,id){
+ const [k,type]=spec.split(":"),t=T[lang];
+ const input=type==="area"?el("textarea"):type==="yn"?el("select",{},el("option",{value:""},""),el("option",{value:"yes"},t.yes),el("option",{value:"no"},t.no)):el("input");
+ input.id=id;input.value=obj[k]||"";
+ input.addEventListener("input",()=>{obj[k]=input.value;save()});
+ return el("div",{},el("label",{htmlFor:id},t[k]),input);
+}
+function answers(){
+ const t=T[lang],out=[t.title];
+ const line=(o,spec)=>{const [k,type]=spec.split(":");const v=o[k];return v?`${t[k]}: ${type==="yn"?t[v]:v}`:null};
+ FIELDS.forEach((f,i)=>{out.push("",`## ${t.steps[i]}`);
+  if(f.list)S[f.list].forEach(r=>{const l=f.cols.map(c=>line(r,c)).filter(Boolean);if(l.length)out.push("- "+l.join(" | "))});
+  else f.forEach(c=>{const l=line(S,c);if(l)out.push(l)})});
+ return out.join("\n");
+}
+function render(focus){
+ const t=T[lang],f=FIELDS[step],last=step===FIELDS.length-1;
+ document.documentElement.lang=lang;document.title=t.title;
+ $("title").textContent=t.title;$("intro").textContent=t.intro;$("progress").textContent=t.step(step+1,FIELDS.length);
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+ const h=el("h2",{tabIndex:-1},t.steps[step]);form.replaceChildren(h);
+ if(f.list){
+  S[f.list].forEach((row,i)=>form.append(el("div",{className:"row"},...f.cols.map(c=>field(row,c,`${f.list}-${i}-${c.split(":")[0]}`)))));
+  form.append(el("p",{},el("button",{type:"button",className:"ghost",onclick:()=>{S[f.list].push({});save();render();$(`${f.list}-${S[f.list].length-1}-${f.cols[0]}`).focus()}},t.add)));
+ }else f.forEach(c=>form.append(field(S,c,c.split(":")[0])));
+ const status=el("p",{role:"status"}),box=el("textarea",{hidden:true,readOnly:true});box.setAttribute("aria-label",t.copy);
+ const go=d=>{step+=d;render(true);scrollTo(0,0)};
+ const nav=el("div",{className:"nav"},step?el("button",{type:"button",className:"ghost",onclick:()=>go(-1)},t.back):el("span"),
+  last?el("button",{type:"button",onclick:async()=>{const text=answers();try{await navigator.clipboard.writeText(text);status.textContent=t.done;box.hidden=true}catch(e){status.textContent=t.manual;box.value=text;box.hidden=false;box.select()}}},t.copy)
+  :el("button",{type:"button",onclick:()=>go(1)},t.next));
+ if(last)form.append(el("p",{},t.files));
+ form.append(nav,status,box,el("p",{className:"hint"},t.note));
+ if(focus)h.focus({preventScroll:true});
+}
+form.addEventListener("submit",e=>e.preventDefault());
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=S.lang=b.dataset.lang;save();render()});
+render();
+</script>
+</body>
+</html>

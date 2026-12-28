@@ -149,7 +149,7 @@
 
   - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
 - ▸ 📄 Client intake (form for the client + call questions)
-  Use it first on every client project (toggle 13, step 1). Send the form before or after the call; a PDF they already have (for a bank, say) can replace it. Translate it to the client's language. The form and questions are ours, built from Rino's two exercise projects. Done when the folder holds the transcript and the overview, and every other file is there or marked missing.
+  Use it on every client project (toggle 13, step 1): send the link with your first contact. The page is `docs/client-intake/index.html` (English and Danish; add `#da` or `#en` to the link). It is a Claude artifact: open it, share it as anyone with the link, then send that link. The client copies their answers into an e-mail and attaches the files; nothing is stored or sent by the page. The text below is the same form for a document; a PDF they already have (for a bank, say) can replace it. The form and questions are ours, built from Rino's two exercise projects. Done when the folder holds the transcript and the overview, and every other file is there or marked missing.
   ```markdown
   # About your business
   Fill in what you can. Leave a gap rather than guess. Do not include passwords.
