@@ -1,6 +1,8 @@
 # Rino's course: report A and report B compared
 
-Status: 2026-12-28. **Waiting for the user's approval. The guide has not been changed.**
+Status: 2026-12-28. **All 16 changes approved by the user**, with two decisions that override the text below:
+- **Leads:** stored in the client's own database. A CRM is an option: a handmade front end on that database, with automations. (However, 18 says a custom CRM is your responsibility.)
+- **Speed:** Core Web Vitals must pass, and preferably a score up to 99.
 
 **How it was checked:** the reports got neutral names, swapped order and no clues about who wrote them. Five fresh checkers read all 37 transcripts, the ideas section, the brief and PDFs, the 7 skill files, the guide passages and official web pages. The main session looked up the passages behind some of the disputes itself.
 

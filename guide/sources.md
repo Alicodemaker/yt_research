@@ -600,14 +600,14 @@ Unless another link is shown, the bullets below come from [secure use](https://d
 
 - **Source type:** Official docs
 - **Link:** https://support.claude.com/en/articles/14604416
-- **Last checked:** 2026-11-27
+- **Last checked:** 2026-12-28
 - **Status:** Search-checked
 - **Version:** Help Center
 
 - Launched on 17 April 2026 as an Anthropic Labs research preview. ([announcement](https://www.anthropic.com/news/claude-design-anthropic-labs))
 - It now works inside every Claude conversation. ([product page](https://claude.com/product/claude-design))
-- The standalone [claude.ai/design](http://claude.ai/design) site closes on **14 December 2026**, so move design systems over before then. Enterprise orgs have it off by default.
-- ⚠️ Search-checked only. Open the Help Center article to confirm the closing date.
+- The standalone [claude.ai/design](http://claude.ai/design) site closed on **14 December 2026** ([changelog](https://claude.com/changelog/claude-design-has-moved-into-claude), [moving over](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)). Enterprise orgs have it off by default.
+- ⚠️ Search-checked only: the closing was confirmed from search results; neither linked page was opened.
 
 ## Claude Code: Code Mode (experimental)
 

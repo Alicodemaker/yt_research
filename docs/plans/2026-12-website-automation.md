@@ -46,7 +46,7 @@ Fixes proposed, none made:
 4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception.
 
 ## Future task: Rino's course (don't start until the user asks)
-**Status 2026-12-28:** both reports are made, checked and combined in `2026-12-rino-course-comparison.md`. Next: the user approves the list (section 7), then the guide is edited.
+**Status 2026-12-28:** both reports are made, checked and combined in `2026-12-rino-course-comparison.md`. The user approved all 16 changes and they go into the guide. Next: the skill fixes (section 8).
 
 The user is taking Rino de Boer's course on building WordPress sites with AI. Saved by the user: a Notion page with transcripts of almost all the videos, the downloaded skills, and copied texts such as audience questions.
 

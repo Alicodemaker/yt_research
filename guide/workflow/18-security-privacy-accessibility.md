@@ -65,6 +65,11 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] HSTS: start with a short max-age; add preload last
 - [ ] Every CDN `&lt;script&gt;`/`&lt;link&gt;` has `integrity="sha384-…"` + `crossorigin="anonymous"`, or is self-hosted ([SRI](../sources.md#mdn-subresource-integrity-sri))
 - [ ] MDN HTTP Observatory grade A (90+) or better on the live site ([Observatory](../sources.md#mdn-http-observatory-header-scanner))
+**AI access to a live client site** (ours)
+- [ ] The AI gets its own user or token with only the rights the job needs, never your login or the client's admin
+- [ ] Try the change on a test copy first (preview with test data); back up before touching live
+- [ ] Set an end date, and remove the access at handover
+- [ ] Form entries and comments are untrusted input: anyone can write instructions in them. An AI that reads leads gets no send, delete or deploy rights in the same session
 **Cloudflare account** ([details](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Free Managed Ruleset (WAF) turned on
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
@@ -101,10 +106,15 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Consent before any cookie that isn't technically necessary (statistics, marketing), per Datatilsynet; Cloudflare Web Analytics collects no personal data
 - [ ] Every US service on the site (embeds, fonts, forms, analytics) is on the DPF participant list, or EU-hosted instead. Embeds and statistics that set cookies or similar need consent: you're responsible for what you embed
 - **Client needs data kept in the EU?** Check where the database lives before you promise it (D1's location options in Cloudflare's docs, or Supabase with an EU region).
-- **A custom CRM or email tool is your responsibility:** there's no SOC 2 behind it. Email-code login, a DNS check, consent recorded per contact, unsubscribe in every mail.
+- **Leads live in the client's own database** (D1 in their Cloudflare account), saved before any mail is sent (toggle 13, "Never lose a lead"). When they need statuses, notes and follow-up, add a **CRM: a handmade front end on that same database**, with automations (instant alert, confirmation, follow-up reminder, weekly summary). For several salespeople a hosted CRM is the fallback. (However, a custom CRM or email tool is your responsibility, with no SOC 2 behind it, so the risk is a leaked or lost lead list.) It needs: login on the server (Cloudflare Access, email code), access rules for who sees and changes what (the "App code" list above), backups (below), upkeep, a DNS check before sending mail, consent recorded per contact and unsubscribe in every marketing mail.
 - **Make the product match the privacy policy:** strip personal data in the browser before upload, say plainly what isn't stored, warn before closing the tab loses the chat.
 - [ ] Apps that take payments: test success, failure, refund and cancellation before launch ([Startup Club checklist](https://www.startupclub.community/ai-app-builder-security-checklist-for-founders), vendor content)
 - [ ] Apps with accounts: users can delete their account and data themselves (GDPR right to erasure). Agents rarely add this unless asked.
 - [ ] Fonts self-hosted (no Google Fonts CDN); YouTube/maps/video load only after consent (click to load; `youtube-nocookie.com` is no exception, which follows from the joint guidance that you answer for third-party content you embed; use a click-to-load facade or a compressed self-hosted video; maps: static image; footer social feeds are embeds too, use a static image grid that links to the profile); embedded third parties named in the cookie/privacy text ([guidance](../sources.md#datatilsynet-transfers-to-the-us-data-privacy-framework)) ([transfers](../sources.md#datatilsynet-transfers-to-the-us-data-privacy-framework))
+**Backups, and if hacked** (mostly ours)
+- [ ] The lead database is backed up: rolling back code does not bring leads back. [D1 Time Travel](https://developers.cloudflare.com/d1/reference/time-travel/) goes back 7 days on Free, 30 on Paid. It overwrites the database, so export first or newer leads are lost
+- [ ] A copy outside the provider on a fixed schedule (`wrangler d1 export <database> --remote --output=backup.sql`, plus uploaded files; code is already in Git). It holds personal data: keep it private and delete old copies
+- [ ] One tested restore before handover: load the export into an empty test database. Done when the row counts match and the date is written down
+- **If hacked, in this order:** (1) take the site offline or roll back (the "Roll back" steps in `HANDOVER.md`, toggle 17) → (2) change all keys and passwords → (3) find and close the way in → (4) restore → (5) check whether personal data leaked → (6) tell the client without undue delay. You are their data processor; the 72 hours to report to Datatilsynet is the client's deadline, as data controller
 **Performance** ([web.dev](../sources.md#webdev-core-web-vitals))
-- [ ] LCP ≤ 2.5 s · INP ≤ 200 ms · CLS ≤ 0.1 (check with Lighthouse)
+- [ ] LCP ≤ 2.5 s · INP ≤ 200 ms · CLS ≤ 0.1 (Lighthouse shows LCP and CLS; it can't measure INP, so click through the page or use real-visitor data)

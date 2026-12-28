@@ -148,4 +148,89 @@
      | Time & cost savings | Before/after time and cost per run, plus monthly and annual impact |
 
   - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
-- ▸ ✅ Pre-launch checklist: the launch items are in toggle 11 and the security items in toggle 18. Also check: Lighthouse 90–100 on key pages, backups/export of data possible, custom domain + HTTPS.
+- ▸ 📄 Site-launch check (prompt)
+  Run it in the client's project before launch, and again after the domain move (links, redirects and addresses can break in a move). It only reports. Done when the verdict is **go**.
+  ```javascript
+  Check this website before launch. Report only: change nothing and fix nothing. The one exception is form tests: tell me first and wait, because they reach the client's inbox and lead list, and mark them "TEST" so they can be told from real leads.
+  Site: [URL]. Client's lead address: [email]. Old site, if there is one: [URL].
+
+  Check each point on the whole site:
+  1. Forms: each one stores the lead in the database, the owner mail goes to the client's address (not mine) and arrives, the visitor mail arrives, and both come from the client's own domain.
+  2. Content: broken links, typos, test or sample text, stock or AI faces shown as staff, links to a preview or staging address.
+  3. Pages: favicon, own 404 page (open a made-up address), thank-you page, legal pages, share preview (image, title, description).
+  4. Search: public pages can be indexed; thank-you, internal and other utility pages are noindex; Search Console is set up and the sitemap submitted.
+  5. Old site: every old address still works or redirects.
+  6. Before any DNS move: every mail record (MX, SPF, DKIM, DMARC) is listed and will be copied.
+  7. Safety: how we roll back the site, where the backup is, and when a restore was last tested.
+  8. Legal: company name, address and CVR are shown; no non-essential cookie or tracking runs before consent; the privacy text matches what the site really does.
+  9. Quality: Core Web Vitals pass (run Lighthouse locally 3 times and take the middle score: LCP 2.5 s or less, CLS 0.1 or less; Lighthouse can't measure INP, so ask me to click through the site, or use real-visitor data for the 200 ms limit), text and button contrast, and the site works in Safari, Firefox and on an iPhone.
+
+  Answer with one table: point, pass / fail / not checked / does not apply (say why), and the proof (result file, screenshot, command output or URL) with its date. What you can't test yourself (inboxes, a real iPhone, Search Console) is "not checked": tell me exactly what to do and what to send you. Then one verdict: go or no-go. Any fail or not checked means no-go. List the fixes in order of damage, and wait for my OK.
+  ```
+- ▸ 📄 HTML prototype to Astro (prompt)
+  Use it when the client has approved the HTML prototype. Do the "Content model" step first (toggle 13). Done when the comparison table has no differences you haven't accepted.
+  ```javascript
+  /fstack-plan Turn the approved HTML prototype in [folder] into an Astro site. It must look and behave like the prototype; add nothing I haven't asked for. Plan these steps in this order and wait for my OK:
+  1. Design tokens (colours, type, spacing, radius) into one file.
+  2. The shared layout: header, footer, page head.
+  3. One component per section, built one page at a time.
+  4. Content collections from the content model in [file], so repeated items and facts (phone, address, hours) are data, not fixed text, and .pages.yml describes every field (Pages CMS drops the others on save).
+  5. Forms: the Worker saves each lead in the client's D1 database before it sends any mail.
+  6. Compare the build with the prototype and show a table: item counts per list, every interaction (menu, filters, slider, form), every category and link clicked, fixed text that should be data, and anything added that I didn't ask for. Check desktop and mobile and drag the window slowly from wide to narrow.
+  Done when the comparison table has no differences I haven't accepted.
+  ```
+- ▸ 📄 First prototype (prompt)
+  Put the client files in one folder and install the design skills you use (Rino uses his design principles and CSS framework skills). The start check, the placeholder rule and the contact line are ours; the rest follows Rino's prompt. Done when you have a home page and one detail page you can show.
+  ```javascript
+  You are a professional web designer. This is a real client project; take your time.
+
+  Start check: list the files in this folder and the design skills you found. If anything below is missing, stop and tell me.
+  - [call transcript]: what the client wants. Read all of it.
+  - [business PDF / notes]: the facts (services, prices, hours).
+  - [logo.svg]: use this logo ([old logo file] is not to be used).
+  - [photo of the client's place or team]: use it.
+  - [reference screenshot]: learn from its layout and typography. Do not copy it.
+  - Skills: [design principles skill], [CSS framework skill].
+
+  Facts come only from these files. Anything missing is a visible placeholder; never invent reviews, numbers or claims.
+  Photos: use the client's first. Fill gaps with free stock photos that fit the style; mark every stock face "placeholder", never present it as staff. Use: [kinds of photo]. Avoid: [kinds]. Don't generate images.
+  Contact: [audience 1] reaches us by [form / phone / direct to a person]; [audience 2] by [...].
+  Build the home page and one detail page ([e.g. one service]), HTML with the CSS in a separate file, in a new folder prototype-v1. Show me the plan first.
+  ```
+- ▸ 📄 HANDOVER.md template
+  Keep it as `docs/HANDOVER.md` in the client's private repo (Rino's skill makes a private page on the WordPress site; the file is our version for sites without WordPress). Done when someone new can deploy and restore using only this file. Never put passwords, keys or tokens in it, only where to ask for them. First save the template below as that file, then run the prompt under it.
+  ```markdown
+  # Handover: <site> (updated YYYY-MM-DD)
+  ## Run it
+  <install and local dev commands>
+  ## Deploy
+  <what triggers a deploy, and how to check it worked>
+  ## Roll back
+  <steps to return to the last good version; this rolls back code, not data>
+  ## Restore
+  <steps to restore the database and files from backup; date last tested>
+  ## Forms, email and tracking
+  <each form, where leads are stored, who gets the mail, sending service and domain, statistics and other outside services>
+  ## Hosting
+  <where the site, database (leads) and mail sending live>
+  ## DNS
+  <registrar, where DNS is managed, the mail records that must not be lost>
+  ## Backups
+  <what, how often, where the copy outside the provider is; see toggle 18, "Backups, and if hacked">
+  ## Account owners
+  | Account | Owner | Who else has access |
+  | --- | --- | --- |
+  ## Content types
+  | Type | Where it lives | Who edits it, with what | Where it shows |
+  | --- | --- | --- | --- |
+  ## Known problems
+  -
+  ## Unknowns
+  <write "Unknown" instead of guessing>
+  ## My own notes
+  <Written by me. Claude keeps this section unchanged when it updates the file.>
+  ```
+  ```javascript
+  Update docs/HANDOVER.md (if the file is missing, stop and ask me to paste the template). Fill each heading using only what you can read in this repo and the connected accounts. Write "Unknown" where you can't check. Keep "My own notes" unchanged. No passwords, keys or tokens. Set today's date. Done when every heading is filled or says "Unknown".
+  ```
+- ▸ ✅ Pre-launch checklist: the launch items are in toggle 11 and the security items in toggle 18. For a website, run the Site-launch check (prompt) above. Also check: Core Web Vitals pass and Lighthouse is as high as reasonable (up to about 99) on key pages, backups/export of data possible, custom domain + HTTPS.
