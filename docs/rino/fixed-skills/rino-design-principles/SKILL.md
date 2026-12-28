@@ -88,7 +88,7 @@ Mobile is often the first version people see, so check it carefully. Change a la
 - **Button hierarchy.** One filled brand-color button for the main action, outlined or neutral buttons for secondary actions, and text links for low emphasis. Don't let every button compete for attention.
 - **Design every state.** Hover, pressed and keyboard focus for buttons and links. Keep the focus state clearly visible.
 - **Icons support the label.** Use one consistent icon size and alignment. Add text to any icon people might not recognize.
-- **Multi step.** Design multi step forms if there are more than 4 input fields to make the experience less overwhelming. This is a default, not a hard rule.
+- **Multi step.** Design multi step forms if there are more than 6 input fields to make the experience less overwhelming. This is a default, not a hard rule.
 - **Errors.** Prevent double submits and show clear error messages next to the field.
 - **After sending.** Show a clear confirmation message or page with a next step, so people know it worked.
 
