@@ -37,7 +37,7 @@ Rino's plan (`website-plan.md`) covers the whole site; `fstack-plan` (`PLAN.md`)
 Problem to solve: `fstack-nail`, `fstack-plan`, `fstack-check` and `fstack-design` each stop for the user, and Rino's skill waits for plan approval. The start skill must say which stops it may pass by itself. `grill-with-docs`, `improve-codebase-architecture`, `handoff` and `unslop` can't be started by Claude (`disable-model-invocation: true`); `grilling` + `domain-modeling` replace the first.
 
 ## Rino's skills
-The user has 6; 2 were readable here (`rino-design-principles`, `lwpr-css-framework`). The other 4 will come later. This repo is public: don't commit Rino's skill files. Send improved versions to the user as files.
+The user has 7, all attached to the Notion page. Only `rino-design-principles` and `lwpr-css-framework` have been reviewed so far. This repo is public: don't commit Rino's skill files. Send improved versions to the user as files.
 
 Fixes proposed, none made:
 1. LWPR: near-white button text on the brightest brand colour can fail contrast. Require a check.
@@ -47,6 +47,8 @@ Fixes proposed, none made:
 
 ## Future task: Rino's course (don't start until the user asks)
 The user is taking Rino de Boer's course on building WordPress sites with AI. Saved by the user: a Notion page with transcripts of almost all the videos, the downloaded skills, and copied texts such as audience questions.
+
+**Checked 2026-12-28 from a `yt_research` session:** the page opens in full, about 84,000 words: 37 course videos (10 on YouTube, 27 course-only), 7 skill files (design principles, CSS framework, SEO, speed, launch checklist, security check, handover) and an "ideas" section. One attached skill file was opened as a test. It is too big for one reading: split it over about 5 workers, by lesson.
 
 **Task:** read all of it and put what's useful in the guide, for websites built **without** WordPress.
 
@@ -59,16 +61,16 @@ The user is taking Rino de Boer's course on building WordPress sites with AI. Sa
 2. For each WordPress part he relies on, find a proven replacement (form, CRM, shop, community, client editing). Keep his point: don't let AI write critical parts from scratch when a proven service exists. Compare cost, upkeep and who owns the data.
 3. Say honestly when WordPress is the better choice (toggle 13 already has a "decide per site" rule).
 4. Creator's method first, with a "(However, ...)" alert where we differ.
-5. Update the phase table and the Rino fixes above with all 6 skills.
+5. Update the phase table and the Rino fixes above with all 7 skills.
 
 **Rules:** this repo is public and the course is his: no transcripts, copied texts or skill files in it, only short notes in our own words. Audience questions: no names. This Notion page is not the old guide page, so AGENTS.md's "never fetch the old Notion page" doesn't cover it; the user will point to the page. Workers read the transcripts, not the main session.
 
 ### Prompts: run the course in two chats and compare
-The user wants the full course done twice, in a new `yt_research` session and a new Connectric project chat, then compared. Both only write a report; neither changes the guide. Use the same model in both if possible, attach the 6 skills in both, and paste the Notion link yourself (it stays out of this public repo). If the Connectric chat can't open the page, export it from Notion and attach the same file in both. No skill name: none fits.
+The user wants the full course done twice, in a new `yt_research` session and a new Connectric project chat, then compared. Both only write a report; neither changes the guide. Use the same model in both if possible, and paste the Notion link yourself (it stays out of this public repo). If the Connectric chat can't open the page, export it from Notion and attach the same file in both. No skill name: none fits.
 
 **1. Paste in both chats**
 ```text
-Go through ALL of Rino's course: every lesson and copied text in my Notion page [link], plus the 6 attached skills. First read "Future task: Rino's course" in https://raw.githubusercontent.com/Alicodemaker/yt_research/main/docs/plans/2026-12-website-automation.md and follow its rules.
+Go through ALL of Rino's course: every lesson and copied text in my Notion page [link], plus the 7 skill files attached inside that page and the "ideas" section at the end. First read "Future task: Rino's course" in https://raw.githubusercontent.com/Alicodemaker/yt_research/main/docs/plans/2026-12-website-automation.md and follow its rules.
 
 I build websites without WordPress. First list every lesson, then work through them one by one and tick each off. If you can't finish in one go, stop and tell me which lesson is next. Never skip or guess.
 
@@ -78,7 +80,7 @@ Give me one downloadable report, in your own words:
 3. What needs a replacement outside WordPress, and which one you suggest.
 4. What to skip, and why.
 5. Where Rino disagrees with the guide.
-6. The 6 skills: overlaps, mistakes, suggested fixes, and the phase each belongs in.
+6. The 7 skills: overlaps, mistakes, suggested fixes, and the phase each belongs in.
 7. Your 10 most valuable changes to the guide, best first.
 
 Name the lesson behind each point. Say what you couldn't check. Don't change the guide, and don't commit or save anything to a repo.
@@ -91,7 +93,7 @@ Compare these two reports on Rino's course. Use a fresh checker that doesn't kno
 
 ## Still open
 - The user's second review of this process.
-- Rino's course and the other 4 skills (section above). Best done before the start skill is written, since it can change phases 2-5.
+- Rino's course and the other 5 skills (section above). Best done before the start skill is written, since it can change phases 2-5.
 - Write and test the start skill on one real client site.
 - Connectric's codebase size and existing skills: not checked, repo not reachable from here.
 - Then add the final map to the guide.
