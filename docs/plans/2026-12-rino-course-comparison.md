@@ -24,7 +24,7 @@ Neither report invented a lesson. Most flagged claims were overstated, had the w
 5. L13's transcript sits under the wrong heading. Trivial, and not so.
 
 **Wrong in A**
-1. "Doubtful that all four free security plugins scan files." The skill says "file *or* malware scan", and that holds (from search results, not the plugin pages).
+1. "Doubtful that all four free security plugins scan files." The skill says "file *or* malware scan", and that holds (confirmed on three of the plugin pages; the fourth, AIOS, scans for file changes free and for malware only in the paid version).
 
 **Overstated, worth knowing**
 - A: CloudCannon is $55 a month ($49 paid yearly), not "$10-55".
@@ -115,12 +115,13 @@ Best first. Each number can be approved or dropped by itself.
 - **Don't rebuild 3-7 one by one.** Write one launch check (change 5) and one handover template (change 13). SEO and speed rules go in the guide (changes 7 and 15).
 - Don't copy skill 3's advice to make the small label the H1 when the headline is a slogan. Rewrite the headline so it names the service.
 - The installed CSS skill has a useful extra rule that the Notion copy lacks. Don't overwrite it.
-- Rino said he would look at improving contrast in the CSS skill. Check for a newer version before editing.
+- Rino said he would look at improving contrast in the CSS skill. On 2026-12-28 the published version was still the same as the user's copy.
 - Phases: 1 in 2-4, 2 in 4-5, SEO in 2, 3, 5 and 7, speed in 7 and 9, launch in 8, security in 7 and 9, handover in 8-9.
 
 ## 9. Not checked
 - Anything shown only on screen, and Rino's own scores and prices.
 - Nothing was built or tested, and no skill was run.
-- Prices for shop, community, Basin and Tally. HubSpot and OpenFreeMap facts come from search results.
+- Prices for shop, community, Basin and Tally.
 - Whether cookieless statistics need consent in Denmark: no official answer found.
-- Blocked by the network rules: `livingwithprompts.com` (skill files read from Notion instead), `wordpress.org`, `cdn.jsdelivr.net`, `knowledge.hubspot.com`, `openfreemap.org`.
+
+**Checked later, after the user allowed the blocked sites (2026-12-28):** all 7 published skill files match the Notion copies (design principles differs by one line). HubSpot free: 2 users and 1,000 contacts on seat-based pricing, but its newer pricing says up to 3,000 records. OpenFreeMap: commercial use allowed, credit required, no uptime guarantee.
