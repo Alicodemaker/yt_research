@@ -54,6 +54,7 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 - [Client OS starting prompt](resources/03-client-os-starting-prompt.md)
 - [Design recipes](resources/design-recipes.md)
 - [Prompt library](resources/04-prompts.md)
+- [WordPress route: Rino's method](resources/05-wordpress-route.md)
 
 ## How this guide works
 
