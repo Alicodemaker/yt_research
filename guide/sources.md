@@ -898,12 +898,13 @@ Rules behind the guide (toggle 18, optional extra to the pre-launch checks; only
 
 - **Area:** Performance
 - **Source type:** Official docs
-- **Link:** https://raw.githubusercontent.com/lovell/sharp/main/docs/src/content/docs/api-output.md · https://developers.google.com/speed/webp · https://developers.google.com/speed/webp/docs/cwebp · https://web.dev/learn/images/webp · https://web.dev/articles/compress-images-avif
+- **Link:** https://sharp.pixelplumbing.com/api-output/ · https://developers.google.com/speed/webp · https://developers.google.com/speed/webp/docs/cwebp · https://web.dev/learn/images/webp · https://web.dev/articles/compress-images-avif
 - **Last checked:** 2026-12-28
 - **Status:** Verified
-- **Version:** sharp main branch docs (tested with 0.35.6)
+- **Version:** sharp's official docs site, no version stated on the page (tested with 0.35.6)
 
-- sharp's `quality` default is 80 for WebP and 50 for AVIF (scale 1–100). sharp.pixelplumbing.com was blocked, so the docs were read in the GitHub repo.
+- sharp's `quality` default is 80 for WebP and 50 for AVIF (scale 1–100). `effort` defaults to 4 for both, and AVIF's `chromaSubsampling` defaults to `4:4:4`.
 - `cwebp -q` runs from 0 to 100, default 75.
 - Lossy WebP is "25-34% smaller than comparable JPEGs at equivalent quality" (SSIM).
 - web.dev's AVIF article sets quality with `avifenc`'s `cq-level` (0–63, lower is better), a different scale from the ones above.
+- Our test photos (not in the repo), each at `https://images.unsplash.com/photo-<id>`: 1494790108377-be9c29b29330 (portrait), 1507003211169-0a1dd7228f2d (portrait), 1506905925346-21bda4d32df4 (mountains), 1441974231531-c6227db76b6e (forest), 1519681393784-d120267933ba (night sky), 1486406146926-c627a92ad1ab (city), 1504674900247-0877df9cc836 (food), 1542291026-7eec264c27ff (shoe), 1555041469-a586c61ea9bc (sofa). Expected licence: the [Unsplash License](https://unsplash.com/license), not checked: unsplash.com is blocked here, so photographers are not recorded either.
