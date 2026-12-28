@@ -63,6 +63,32 @@ The user is taking Rino de Boer's course on building WordPress sites with AI. Sa
 
 **Rules:** this repo is public and the course is his: no transcripts, copied texts or skill files in it, only short notes in our own words. Audience questions: no names. This Notion page is not the old guide page, so AGENTS.md's "never fetch the old Notion page" doesn't cover it; the user will point to the page. Workers read the transcripts, not the main session.
 
+### Prompts: run the course in two chats and compare
+The user wants the full course done twice, in a new `yt_research` session and a new Connectric project chat, then compared. Both only write a report; neither changes the guide. Use the same model in both if possible, attach the 6 skills in both, and paste the Notion link yourself (it stays out of this public repo). If the Connectric chat can't open the page, export it from Notion and attach the same file in both. No skill name: none fits.
+
+**1. Paste in both chats**
+```text
+Go through ALL of Rino's course: every lesson and copied text in my Notion page [link], plus the 6 attached skills. First read "Future task: Rino's course" in https://raw.githubusercontent.com/Alicodemaker/yt_research/main/docs/plans/2026-12-website-automation.md and follow its rules.
+
+I build websites without WordPress. First list every lesson, then work through them one by one and tick each off. If you can't finish in one go, stop and tell me which lesson is next. Never skip or guess.
+
+Give me one downloadable report, in your own words:
+1. Checklist: every lesson, marked read, partly read or couldn't open.
+2. What works on any website, and which part of the guide it belongs in.
+3. What needs a replacement outside WordPress, and which one you suggest.
+4. What to skip, and why.
+5. Where Rino disagrees with the guide.
+6. The 6 skills: overlaps, mistakes, suggested fixes, and the phase each belongs in.
+7. Your 10 most valuable changes to the guide, best first.
+
+Name the lesson behind each point. Say what you couldn't check. Don't change the guide, and don't commit or save anything to a repo.
+```
+
+**2. Then in a third session, in `yt_research`** (attach the reports as `report-A` and `report-B`)
+```text
+Compare these two reports on Rino's course. Use a fresh checker that doesn't know who wrote which. Check the claims against the transcripts in my Notion page: [link]. Show me what only A found, what only B found, where they disagree and who is right, and any mistakes. Then combine the best of both into one list of guide changes. Don't change the guide until I approve.
+```
+
 ## Still open
 - The user's second review of this process.
 - Rino's course and the other 4 skills (section above). Best done before the start skill is written, since it can change phases 2-5.
