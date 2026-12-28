@@ -37,7 +37,7 @@ Rino's plan (`website-plan.md`) covers the whole site; `fstack-plan` (`PLAN.md`)
 Problem to solve: `fstack-nail`, `fstack-plan`, `fstack-check` and `fstack-design` each stop for the user, and Rino's skill waits for plan approval. The start skill must say which stops it may pass by itself. `grill-with-docs`, `improve-codebase-architecture`, `handoff` and `unslop` can't be started by Claude (`disable-model-invocation: true`); `grilling` + `domain-modeling` replace the first.
 
 ## Rino's skills
-The user has 7, all attached to the Notion page. Only `rino-design-principles` and `lwpr-css-framework` have been reviewed so far. This repo is public: don't commit Rino's skill files. Send improved versions to the user as files.
+The user has 7, all attached to the Notion page. All 7 are reviewed: see section 8 of `2026-12-rino-course-comparison.md`. His files may be committed (rule changed 2026-12-28, see below).
 
 Fixes proposed, none made:
 1. LWPR: near-white button text on the brightest brand colour can fail contrast. Require a check.
@@ -46,6 +46,8 @@ Fixes proposed, none made:
 4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception.
 
 ## Future task: Rino's course (don't start until the user asks)
+**Status 2026-12-28:** both reports are made, checked and combined in `2026-12-rino-course-comparison.md`. Next: the user approves the list (section 7), then the guide is edited.
+
 The user is taking Rino de Boer's course on building WordPress sites with AI. Saved by the user: a Notion page with transcripts of almost all the videos, the downloaded skills, and copied texts such as audience questions.
 
 **Checked 2026-12-28 from a `yt_research` session:** the page opens in full, about 84,000 words: 37 course videos (10 on YouTube, 27 course-only), 7 skill files (design principles, CSS framework, SEO, speed, launch checklist, security check, handover) and an "ideas" section. One attached skill file was opened as a test. It is too big for one reading: split it over about 5 workers, by lesson.
@@ -63,7 +65,7 @@ The user is taking Rino de Boer's course on building WordPress sites with AI. Sa
 4. Creator's method first, with a "(However, ...)" alert where we differ.
 5. Update the phase table and the Rino fixes above with all 7 skills.
 
-**Rules:** this repo is public and the course is his: no transcripts, copied texts or skill files in it, only short notes in our own words. Audience questions: no names. This Notion page is not the old guide page, so AGENTS.md's "never fetch the old Notion page" doesn't cover it; the user will point to the page. Workers read the transcripts, not the main session.
+**Rules:** (changed by the user 2026-12-28) Rino has said in his community that his course material may be published, so transcripts, copied texts and skill files may be saved in this public repo. No names of students or commenters. The Notion link stays out. This Notion page is not the old guide page, so AGENTS.md's "never fetch the old Notion page" doesn't cover it; the user will point to the page. Workers read the transcripts, not the main session.
 
 ### Prompts: run the course in two chats and compare
 The user wants the full course done twice, in a new `yt_research` session and a new Connectric project chat, then compared. Both only write a report; neither changes the guide. Use the same model in both if possible, and paste the Notion link yourself (it stays out of this public repo). If the Connectric chat can't open the page, export it from Notion and attach the same file in both. No skill name: none fits.
