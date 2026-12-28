@@ -9,7 +9,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
 | Moment | What the skill does |
 |---|---|
 | Facts missing after reading `client.md` and the old site | **Stops once**: every question in one message |
-| Site plan, search topic per page, content model, homepage design | **Stops once**: you approve all of it together |
+| Site plan (pages in stages, toggle 13), search topic for each page, content model, homepage design | **Stops once**: you approve all of it together |
 | Design clean-up, page-by-page building, code review, fixing what the checker finds | Passes by itself, and writes it in a log |
 | Form tests | Passes with a test database and your own address |
 | A test mail to the client's inbox, going live, domain or DNS | **Stops** |

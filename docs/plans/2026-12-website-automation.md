@@ -42,7 +42,7 @@ The user has 7, all attached to the Notion page. All 7 are reviewed: see section
 Fixed versions of the design principles and CSS framework: `docs/rino/fixed-skills/` (2026-12-28). The four fixes first proposed, all included:
 1. LWPR: near-white button text on the brightest brand colour can fail contrast. Require a check.
 2. LWPR: no keyboard focus style, though the principles require one.
-3. Principles: services as sections on one page. (However, toggle 13 gives each service its own page and title, so the risk is weaker local SEO.)
+3. Principles: services as sections on one page.  (Replaced: pages in stages, toggle 13.)
 4. Principles: image on top on phones. In the hero this can push the headline and button down; make the hero an exception.
 
 ## Future task: Rino's course (don't start until the user asks)

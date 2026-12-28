@@ -31,7 +31,7 @@ Phases are from the plan's table (1 Discover ... 9 Maintain).
 
 **S1 design principles: phase 2** (also 3, 4)
 - Never invent proof or facts; mark what is missing and block launch.
-- Searchable services get their own page (matches 13); keep "few pages" for the rest.
+- Pages in stages (matches 13): services as home page sections first; a page per service only with paid SEO.
 - Hero exception to "image on top": headline and button first.
 - Sideways rows: don't rely on a hidden scrollbar; visible controls, keyboard access.
 - Accessibility numbers: 4.5:1 normal text (3:1 large), targets 24px minimum / 44px touch, pause for motion over 5 s.

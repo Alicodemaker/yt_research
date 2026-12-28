@@ -113,7 +113,7 @@ Best first. Each number can be approved or dropped by itself.
 **Leave out:** WordPress setup and plugins, approvals switched off, repairing a live site directly, newsletters from your own account, 50% image quality, bought links, his unsourced figures.
 
 ## 8. The 7 skills
-- **Keep 1 (design principles) and 2 (CSS framework) apart** and fix them. Fixes for 1: never invent proof, own page per searched service, hero exception on phones, accessible sideways rows. Fixes for 2: contrast of button pairs, focus/pressed/disabled, form fields, reduced motion, self-hosted fonts.
+- **Keep 1 (design principles) and 2 (CSS framework) apart** and fix them. Fixes for 1: never invent proof, own page per searched service, hero exception on phones, accessible sideways rows. Fixes for 2: contrast of button pairs, focus/pressed/disabled, form fields, reduced motion, self-hosted fonts. (Replaced: pages in stages, toggle 13.)
 - **Don't rebuild 3-7 one by one.** Write one launch check (change 5) and one handover template (change 13). SEO and speed rules go in the guide (changes 7 and 15).
 - Don't copy skill 3's advice to make the small label the H1 when the headline is a slogan. Rewrite the headline so it names the service.
 - The installed CSS skill has a useful extra rule that the Notion copy lacks. Don't overwrite it.

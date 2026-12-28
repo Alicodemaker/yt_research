@@ -17,6 +17,6 @@
 - Pages CMS so the client can edit services, FAQ, reviews and contact info (L5)
 - Connect [connectric.dk](http://connectric.dk/) through DNS; the preview is live (L6)
 - Local SEO: Google Business Profile, schema, meta tags, sitemap, analytics (L7)
-- Subpages: one per service, area pages, Om os, Kontakt, privacy policy
+- Pages in stages (toggle 13): services as home page sections first, one page per main service only if Connectric buys SEO/marketing. Also: area pages only with real local content, Om os and Kontakt if needed, privacy policy
 
 **References:** [kbh-el-service.dk](https://kbh-el-service.dk/) · [uggerly.dk](https://uggerly.dk/) · [kehgruppen.dk](https://www.kehgruppen.dk/)

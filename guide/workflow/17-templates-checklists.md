@@ -180,9 +180,9 @@
   Done when the comparison table has no differences I haven't accepted.
   ```
 - ▸ 📄 First prototype (prompt)
-  Put the client files in one folder and install the design skills you use (Rino uses his design principles and CSS framework skills). The start check, the placeholder rule and the contact line are ours; the rest follows Rino's prompt. Done when you have a home page and one detail page you can show.
+  Put the client files in one folder and install the design skills you use (Rino uses his design principles and CSS framework skills). The start check, the placeholder rule and the contact line are ours; the rest follows Rino's prompt. Done when you have a home page, and a detail page if the plan has one, to show.
   ```javascript
-  You are a professional web designer. This is a real client project; take your time.
+  /rino-design-principles:rino-design-principles You are a professional web designer. This is a real client project; take your time.
 
   Start check: list the files in this folder and the design skills you found. If anything below is missing, stop and tell me.
   - [call transcript]: what the client wants. Read all of it.
@@ -195,7 +195,7 @@
   Facts come only from these files. Anything missing is a visible placeholder; never invent reviews, numbers or claims.
   Photos: use the client's first. Fill gaps with free stock photos that fit the style; mark every stock face "placeholder", never present it as staff. Use: [kinds of photo]. Avoid: [kinds]. Don't generate images.
   Contact: [audience 1] reaches us by [form / phone / direct to a person]; [audience 2] by [...].
-  Build the home page and one detail page ([e.g. one service]), HTML with the CSS in a separate file, in a new folder prototype-v1. Show me the plan first.
+  Build the home page and one detail page if the plan has one ([e.g. one project]; a service page only if the client buys SEO, toggle 13), HTML with the CSS in a separate file, in a new folder prototype-v1. Show me the plan first.
   ```
 - ▸ 📄 HANDOVER.md template
   Keep it as `docs/HANDOVER.md` in the client's private repo (Rino's skill makes a private page on the WordPress site; the file is our version for sites without WordPress). Done when someone new can deploy and restore using only this file. Never put passwords, keys or tokens in it, only where to ask for them. First save the template below as that file, then run the prompt under it.
