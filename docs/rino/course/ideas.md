@@ -1,17 +1,10 @@
-Rino de Boer's course, ideas page. Saved with permission stated by the user; names of students removed.
+Rino de Boer's course, ideas page. Saved with permission stated by the user. Students' comments are summarised in our own words; answers and tips that read as Rino's are kept as written (the page doesn't always say who wrote what).
 
 ideas
 
 make it faster and easier?
 
-Do you think we could combine the seven skills I counted in the challenge into one or two and cut down on the number of prompts? I imagine a simpler workflow built around four main stages of creating a website.
-
-1. <b>Client brief.</b> Understand the client’s needs, expectations, and goals.
-2. <b>HTML prototype.</b> Present an initial version of the site so the client can review and approve the design, site structure, pages, copy, and images together.
-3. <b>Development and WordPress setup.</b> Turn the HTML prototype into a WordPress theme, then configure the admin area, dynamic fields, SEO, forms, and security.
-4. <b>Testing and launch.</b> Test the site from a visitor’s perspective and go through the checklist before it goes live.
-
-Each stage would bring together the instructions, the essential prompts, and a checklist. The idea is to approach every project in a consistent way, take out some of the guesswork, and deliver polished websites faster while keeping track of the details.
+A student suggests merging the seven skills into one or two, with fewer prompts, around four stages: client brief, HTML prototype (approved by the client), development and WordPress setup, and testing and launch. Each stage would have its own instructions, main prompts and checklist.
 
 some questions to ask clients
 
@@ -49,58 +42,43 @@ some stuff like the ray light effect may not work on all browsers (fx safari)
 
 other security wp plugins
 
-patchstack and better shield
+Students mention Patchstack and Better Shield as other options.
 
 the default admin user on a new wp install
 
-Whenever the default "admin" is set up by auto-installers, I add a new username with admin rights. After it is working, I delete the "admin" user.
+A student adds a new user with admin rights on a fresh install, checks that it works, and then deletes the default "admin" user.
 
 seo in wp tips
 
-Nice episodes, some good SEO up-selling points in part 1 i can give to clients in the future. and not chaotic in part 2 at all haha.
-
-I use Slim SEO as it sits in the background, is barely noticeable and isn't aggressive at all. especially when a client wants full backend access, they get really hung up on the scores. Although i do see the positives of having a visual representation of actual improvements or missing elements, but i'll probably ask ai to check all of these once live, and then ask it to show the improvements i've made in a pdf that i can send to the client as proof of improvements along with my invoice!
-
-If you don't use facebook or x like me then you can use whatsapp to test the social media title, desc and image by sending the link to myself or the client once i've double checked.
+A student prefers Slim SEO because it stays in the background, and clients with full access don't fixate on scores. The student has AI check the SEO once the site is live and make a PDF of the improvements to send with the invoice. To test the share title, description and image without Facebook or X, the student sends the link on WhatsApp, to themselves or the client.
 
 resizing images
 
-- Q: I'm curious if you resize images before uploading them (while making the site). Like with that huge Unsplash one, for example. Obviously the client won't do it, but would you have pre-resized it down to 1000px or something (depending on how big the image is meant to be on the website) and then let the website compress it further? Or would you have just uploaded it at its full size and be okay with the 2500px Wordpress does? I always resize it beforehand... but I would like to have permission to not do that, if possible
+- Q (summary): a student asks whether large photos should be resized before uploading, or uploaded at full size and left to WordPress and the compression plugin.
 - A: yeah that's a good question. For big images I think the default compression back to 2560 that Wordpress is doing is fine, but Pencilino already has instructions built in that it will look at how big the image is being used on the website and then resize it to 2x that size (so that even on retina screens it's still sharp). So that's why I'm not sure if we need a resizing option inside of Compressino as well. You just need to make sure that before you publish it, you use the cleanup prompt so that Pencilino checks those image sizes
 
 comment abt the handover skill
 
-Super clear and very practical, @rino. My own documentation has a pesky habit of drifting, and I often struggle to make sense of what I actually did in the code, or what I wrote in the documentation years (or even months !) later.
-
-I think it would be great to add a feature that generates a nice "User Guide" page for the client. That’s what I deliver to them, and the quality has improved significantly since I started letting AI handle it, though you do have to keep an eye on it to ensure it doesn't get too wordy.
+A student finds the skill clear and practical, because documentation tends to drift from the code. The student suggests a "User Guide" page for the client as well: AI makes it much better, but it has to be kept from getting too wordy.
 
 proposal to edit a section in handover skill
 
-- Maybe add a separate overview with post types, repeaters an option pages?
-  Claude suggests:
-
-  Proposal to replace section 6:
-
-  <b>6. Dynamic fields</b>
-
-  Give a separate overview (one table each) for:
-
-  - Post types: name, slug, purpose, where shown.
-  - Taxonomies: name, slug, linked post types, where shown.
-  - Custom fields: name, key, what it belongs to, where shown.
-  - Repeaters: name, key, where it is edited, sub-fields, where shown.
-  - Option pages: name, where to find it in the admin, what it stores, option name, where used.Also include custom admin screens that store settings. If a type does not exist on the site, say "None".
-- another proposal: I use the handover skill cuz I forget what I did a year or more earlier. Is it possible to add a section so I can add notes?
+- A student suggests replacing section 6 with one table each for post types, taxonomies, custom fields, repeaters and option pages. Each table has the name, the slug or key, what it belongs to and where it is shown. Write "None" if a type doesn't exist.
+- A student asks for a section for their own notes, because after a year they forget what they did.
 
 1 long scroll page vs breakout pages
 
-This is interesting because I recently moved back from the long for page design (because we love our scroll) to having dedicated breakout pages. So now my main page has all the key information but then I have their top 2-3 services as break out service pages and I added back an about/contact page as I was lead to believe this helps more with SEO. What are your thoughts?
+A student went back from one long page to a main page with the key information, separate pages for the top 2-3 services and an about/contact page, because it should help SEO, and asks what Rino thinks.
+
+Rino's answer:
 
  yes, this is also true. It is good to have dedicated pages for SEO, but in this phase, I am mainly focusing on the user experience. An SEO optimization comes later. At that point, you can decide to add more pages, but starting with many pages does require users to click more, which increases decision-making, so that's why I start out in this clean way.
 
 proposal abt css framework skill
 
-I just checked again the Design and CSS Framework skill. Wouldn't it be nice, to put in a section there to only propose color and font combinations, that fit the WCAG 2.0 AA Standard? Or is it already in anywhere?
+A student asks whether the skill could propose only colour and font combinations that meet the WCAG 2.0 AA standard.
+
+Rino's answer:
 
 Thanks so much for the positive words, and yes, you're totally right. I think the CSS frameworks code should do a little bit of a better job with that.
 
@@ -112,33 +90,16 @@ Novamira Pro's memory helps the AI remember things about your site. But it only 
 
 wp default link structure and novamira
 
-<b>Quick tip for everyone setting up Novamira on a fresh WordPress installation!</b>
-
-By default, WordPress often has its permalink structure set to "Plain". This means you'll get a connector URL that looks like this:
-
-<code>/index.php?rest_route=/mcp/novamira-oauth</code>
-
-Instead of the preferred URL:
-
-<code>/wp-json/mcp/novamira-oauth</code>
-
-The first URL format doesn't always work properly.
-
-To avoid this issue:
-
-1. Go to Settings → Permalinks in your WordPress dashboard.
-2. Change the permalink structure to "Post name" or "Custom Structure".
-3. Click "Save Changes".
-4. Continue setting up your Novamira connection.
-
-Hopefully, this saves someone some troubleshooting time!
+A student's tip: a fresh WordPress install often uses the "Plain" link structure. The Novamira connector address then looks like `/index.php?rest_route=/mcp/novamira-oauth`, which doesn't always work, instead of `/wp-json/mcp/novamira-oauth`. Fix: Settings → Permalinks → choose "Post name" or "Custom Structure" → Save Changes, then continue the setup.
 
 novamira update
 
-The recent update of NovaMira (maybe it's the Pro version) you have to go under the AI Activities in WordPress too if you want to change permissions.
+A student notes that after a recent update, permissions also have to be changed under AI Activities in WordPress.
 
 ai questions while building
 
-Claude asks me some informations that you have not talked about : "Some optional skills fit this job. Which ones should I use? lwpr-css-framework matches the CSS framework the prototype already uses (boxed-l, title-1, heading-on-light…). Novamira's custom-theme-build is a guide for coding a WordPress theme.”
+A student was asked by Claude which optional skills to use: the CSS framework, or Novamira's custom theme build.
 
-but Claude can ask different questions based on how you set up your system, so we may see different questions. The CSS framework is already in the HTML files, so you don't have to use that one again. Novamira's custom theme build, you shouldn't use because Pencilino takes over that role.
+The answer:
+
+Claude can ask different questions based on how you set up your system, so we may see different questions. The CSS framework is already in the HTML files, so you don't have to use that one again. Novamira's custom theme build, you shouldn't use because Pencilino takes over that role.
