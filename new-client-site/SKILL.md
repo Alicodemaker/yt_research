@@ -149,6 +149,7 @@ Start only after Stop 3. Follow `references/prototype-to-astro.md`, with the ove
 2. One section component at a time, **one page at a time**. Compare each page with the prototype, both screenshots and the visible text, and commit before the next.
 3. Content in `src/content/`, following the content model, with `.pages.yml` describing every field. Every text, mail texts too, lives in content, so placeholders and sample flags never sit in components or the Worker.
 4. Forms, if the site has one: a Worker saves the lead in the client's D1 database **before** it sends any mail, then sends the owner and visitor mail through Resend from the client's own domain. Keep how to test the form locally (stubs too) in the repo.
+Serve photos as resized WebP files (Astro's `<Image>` or `<Picture>`), or the speed check fails.
 5. Own 404 page, favicon, share image, sitemap, a thank-you page if there is a form, and `noindex` on utility pages.
 6. A privacy page that says only what the site really does, and the company name, address and CVR. It also says why the data is used, how long it is kept, how to get it deleted and that one can complain to Datatilsynet. List it for the user to check.
 7. Text the prototype doesn't have (privacy, thank-you, 404, mails): write it without new facts or promises, and list it in the hand-over for approval.
@@ -162,7 +163,7 @@ The build is `noindex` on every page unless `LAUNCH=true`, which only the `deplo
 ### Launch guard
 
 1. Copy `templates/launch-guard.mjs` to `scripts/launch-guard.mjs`.
-2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler d1 migrations apply DB --remote && wrangler deploy"` (leave the migrations out if there is no form). Add `wrangler.jsonc` to the guard command. List the Worker secrets and `MAIL_FROM` as launch steps. Previews only build, so they still work with placeholders.
+2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler d1 migrations apply DB --remote && wrangler deploy"` (leave the migrations out if there is no form). Add `wrangler.jsonc` to the guard command. List the database ID, the Worker secrets, the Turnstile keys and `MAIL_FROM` as first-time launch steps under **Deploy** in the handover. An empty `MAIL_FROM` means no mail is sent: say so in the launch table. Previews only build, so they still work with placeholders.
 3. Mark every sample: `sample: true` on a content entry, and a file name starting `sample-` for every stock or sample image.
 4. If the host deploys by itself on a push to the main branch, its build command must include `npm run guard`.
 5. Run the guard once and check that it names each placeholder you know of.
@@ -184,7 +185,7 @@ Look at every page at 360, 390, 768 and 1280 px, and drag from wide to narrow. F
 3. **Fresh checker.** Start a subagent that didn't build the site. Give it `client.md`, `website-plan.md`, the approved prototype, the built site and this skill. It reports, and changes nothing: facts with no source, internal data, differences from the approved design, missing pages or links, form security, and what looks broken on phone or desktop. Fix what it finds, then have it check the fixes. If you can't start a subagent, don't stop: mark "fresh check: not checked" in the launch table, which keeps the verdict no-go.
 4. **Handover.** Follow `references/handover.md`.
 5. **Preview.** Put the built site on a Cloudflare Workers preview with `X-Robots-Tag: noindex` and the test database. Without Cloudflare access, check the local build and mark what needs a real address "not checked".
-6. **Launch check.** Run `references/launch-check.md` on that preview. The `noindex` is expected: mark point 4 "not checked: indexing is turned on at launch". Also, outside the block: search every built page and every mail text for `[MISSING` and run `npm run guard`. Any hit is a fail. Old addresses come from `old-urls.md`.
+6. **Launch check.** Run `references/launch-check.md` on that preview. The `noindex` is expected: mark point 4 "not checked: indexing is turned on at launch". Also, outside the block: search every built page and every mail text for `[MISSING` and run `npm run guard`. Any hit is a fail. Old addresses come from `old-urls.md`. Save the table and verdict in `docs/launch-check.md`. If you change code after the fresh check, have the checker check that change too.
 
 **Verdict.** It stays **no-go** while the guard fails and, if there is a form, until the client's own inbox is tested.
 
