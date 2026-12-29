@@ -225,3 +225,13 @@ Example: reference.png (or: none)
 Answer:
 
 Source:
+
+## Decisions and accounts (the skill fills this in)
+
+Contact form (yes/no):
+
+Content choices:
+
+Cloudflare account (ready/later):
+
+Resend team (ready/later/not needed):

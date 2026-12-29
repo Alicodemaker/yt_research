@@ -31,6 +31,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
    **Done** (2026-12-29).
 2. Write `new-client-site/SKILL.md`, first half: the start check (files, Rino's skills in their current version, private repo), reading the old site, the one question message, your approval, and the client's approval of the preview.
    Done when a test folder gives one question message, then one preview to approve.
+   **Done** (2026-12-29): tested by a fresh worker on an invented folder; skill gaps it found are fixed.
 3. Write the second half: build page by page, a launch guard that blocks placeholders, sample and test content from the live site (previews still build), a `[MISSING` search added to the launch check outside the copied block, a security check of the forms, the fresh checker, the stop table above, and a `progress.md`.
    Done when a new session continues from `progress.md` without asking again.
 4. Copy the four toggle 17 blocks into `new-client-site/references/`, and add a test that fails if they and the guide drift apart.
