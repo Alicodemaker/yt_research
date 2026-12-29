@@ -1,5 +1,7 @@
 # PLAN: Start skill for client websites
 
+Status: approved by the user on 2026-12-29. Not built yet.
+
 ## What we're doing
 
 One skill, `new-client-site`, that takes a client from the intake files (call transcript and the client's answers from the intake form, plus logo, photos, old site and a reference screenshot when they exist) or a filled-in `client.md` (a complete one is enough without a transcript) to a site that is ready to launch. You write "new client site" (no skill name needed) and it runs phases 2 to 7 itself: plan, text, design, build, polish and check. It uses Rino's two fixed skills and the four blocks in toggle 17 (first prototype, prototype to Astro, site-launch check, `HANDOVER.md`). The blocks are copied word for word; `SKILL.md` lists what it overrides: their own waits (not the launch check's wait before form tests that reach the client), the `/fstack-plan` start and the stop on a missing transcript.
