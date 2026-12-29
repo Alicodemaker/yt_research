@@ -7,7 +7,28 @@ description: Takes a client's intake files (call transcript, intake form answers
 
 The current folder is the client folder: the client's own private repo. Talk to the user in English. Write the site in the language in `client.md`.
 
-"Stop" means: send one message, then wait. Don't stop anywhere else in the phases below.
+"Stop" means: send one message, then wait. Stop only where a phase below or the stop table says so.
+
+**Start here.** If `progress.md` exists, read it first and run checks 2 and 3 of the start check, then continue from its **Next** line. Don't ask again what it or `client.md` already answers, and don't ask for an approval it already records. Otherwise start at phase 1, and create `progress.md` as soon as the start check passes.
+
+## progress.md
+
+Keep it at the root of the client folder. Update and commit it at every stop and after every page.
+
+```markdown
+# Progress
+Next: <the one next action>
+Waiting for: <nothing, or what and from whom>
+
+## Approvals (date, what, who)
+## Client feedback rounds used: 0 of 2
+## Accounts and addresses (no passwords or keys)
+## Pages and steps (done / not done)
+## Log: decided without asking
+- <date>: <what was decided, and why>
+```
+
+Every time you pass something by yourself that would normally stop (design clean-up, page order, a code review fix, a checker fix), add one line to the log.
 
 ## Rules that always apply
 
@@ -118,3 +139,66 @@ Ask: approve, or what to change. Nothing goes to the client before the approval.
 The client has up to **2 feedback rounds**. Make their changes and update the preview without asking the user, unless a change alters the design direction or the page plan. Then ask the user first. After the second round, ask the user what to do with further changes.
 
 Build nothing beyond the prototype until the user says the client approved it.
+
+## 9. Build
+
+Start only after Stop 3. Follow `references/prototype-to-astro.md`, with the overrides above. Build an Astro site for Cloudflare Workers (static assets), in this order:
+
+1. Design tokens in one file, then the shared layout.
+2. One section component at a time, **one page at a time**. Compare each page with the prototype and commit before the next.
+3. Content in `src/content/`, following the content model, with `.pages.yml` describing every field. Every text, mail texts too, lives in content, so placeholders and sample flags never sit in components or the Worker.
+4. Forms, if the site has one: a Worker saves the lead in the client's D1 database **before** it sends any mail, then sends the owner and visitor mail through Resend from the client's own domain.
+5. Own 404 page, favicon, share image, sitemap, a thank-you page if there is a form, and `noindex` on utility pages.
+6. A privacy page that says only what the site really does, and the company name, address and CVR. List it for the user to check.
+
+With no domain yet, keep the site address as one setting, use the preview address, and report it in the launch table.
+
+The build is `noindex` on every page unless `LAUNCH=true`, which only the `deploy` script below sets.
+
+**Test data only.** Forms are tested against a test database, with the user's own address as receiver. Never the production database, never a customer. Deleting your own test rows there is fine.
+
+### Launch guard
+
+1. Copy `templates/launch-guard.mjs` to `scripts/launch-guard.mjs`.
+2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler deploy"`. Previews only build, so they still work with placeholders.
+3. Mark every sample: `sample: true` on a content entry, and a file name starting `sample-` for every stock or sample image.
+4. If the host deploys by itself on a push to the main branch, its build command must include `npm run guard`.
+5. Run the guard once and check that it names each placeholder you know of.
+
+## 10. Polish
+
+Look at every page at 360, 390, 768 and 1280 px, and drag from wide to narrow. Fix what looks off without asking: spacing, alignment, orphan words, overlapping or overflowing text, a part that doesn't match the design tokens. A change to the approved design is not clean-up: stop.
+
+## 11. Check
+
+1. **Code review.** Read the whole diff for bugs and fix them.
+2. **Forms security** (each point is pass, fail or does not apply):
+   - the server validates every field, accepts only the expected fields and limits the body size;
+   - Turnstile is verified on the server, and the form path is rate limited;
+   - posts from other sites are refused (keep Astro's `security.checkOrigin` on; a JSON endpoint checks the origin itself);
+   - database queries use bound parameters, and visitor text is never put into HTML unescaped;
+   - no key or password is in the repo or the built files.
+   Run `/security-review` too if it is available.
+3. **Fresh checker.** Start a subagent that didn't build the site. Give it `client.md`, `website-plan.md`, the approved prototype, the built site and this skill. It reports, and changes nothing: facts with no source, internal data, differences from the approved design, missing pages or links, form security, and what looks broken on phone or desktop. Fix what it finds, then have it check the fixes.
+4. **Handover.** Follow `references/handover.md`.
+5. **Preview.** Put the built site on a Cloudflare Workers preview with `X-Robots-Tag: noindex` and the test database. Without Cloudflare access, check the local build and mark what needs a real address "not checked".
+6. **Launch check.** Run `references/launch-check.md` on that preview. The `noindex` is expected: mark point 4 "not checked: indexing is turned on at launch". Also, outside the block: search every built page and every mail text for `[MISSING` and run `npm run guard`. Any hit is a fail. Old addresses come from `old-urls.md`.
+
+**Verdict.** It stays **no-go** while the guard fails and, if there is a form, until the client's own inbox is tested.
+
+## 12. Hand over to the user
+
+Send the launch check's table and verdict, the preview link, every `[MISSING: ...]`, what you decided without asking (from the log), and what is left to do, in order. **Don't launch.** Going live, the domain and DNS are the user's decision.
+
+## Stop table
+
+| Moment | What you do |
+|---|---|
+| Facts or accounts missing, or facts in conflict | Stop 1 |
+| Plan, content model and homepage design | Stop 2 |
+| Client's approval of the preview | Stop 3 |
+| Design clean-up, building page by page, code review, fixing what the checker finds | Do it, and log it |
+| Form tests with a test database and the user's own address | Do them |
+| A test mail to the client's inbox | **Stop** |
+| Going live, or any domain or DNS change | **Stop** |
+| Costs money, deletes data, writes to real people, or changes the approved design | **Always stop** |

@@ -34,6 +34,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
    **Done** (2026-12-29): tested by a fresh worker on an invented folder; skill gaps it found are fixed.
 3. Write the second half: build page by page, a launch guard that blocks placeholders, sample and test content from the live site (previews still build), a `[MISSING` search added to the launch check outside the copied block, a security check of the forms, the fresh checker, the stop table above, and a `progress.md`.
    Done when a new session continues from `progress.md` without asking again.
+   **Done** (2026-12-29): a fresh worker resumed from `progress.md` with no questions; launch guard has tests.
 4. Copy the four toggle 17 blocks into `new-client-site/references/`, and add a test that fails if they and the guide drift apart.
    Done when the test fails after one line in a copy is changed.
 5. First you upload the current Rino skill zips (`docs/rino/fixed-skills/`) on claude.ai. Then a dry run with an invented business, marked as test data and never published. A fresh checker compares the result with this plan. Fix what it finds.
