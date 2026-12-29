@@ -165,6 +165,7 @@ The build is `noindex` on every page unless `LAUNCH=true`, which only the `deplo
 1. Copy `templates/launch-guard.mjs` to `scripts/launch-guard.mjs`.
 2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler d1 migrations apply DB --remote && wrangler deploy"` (leave the migrations out if there is no form). Add `wrangler.jsonc` to the guard command. List the database ID, the Worker secrets, the Turnstile keys and `MAIL_FROM` as first-time launch steps under **Deploy** in the handover. An empty `MAIL_FROM` means no mail is sent: say so in the launch table. Previews only build, so they still work with placeholders.
 3. Mark every sample: `sample: true` on a content entry, and a file name starting `sample-` for every stock or sample image.
+   A stock photo may stay on the live site only when the user approves that photo. Check its licence on its source page first. Then drop `sample-`, `sample: true` and the placeholder label, and log the photo, source, licence and date in `progress.md`. Never do this for a face shown as staff. In the hand-over, ask which stock photos to keep.
 4. If the host deploys by itself on a push to the main branch, its build command must include `npm run guard`.
 5. Run the guard once and check that it names each placeholder you know of.
 
