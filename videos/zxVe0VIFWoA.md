@@ -1,8 +1,8 @@
 ---
 title: "People Are Doing INSANE Things With Opus 5.6 (21 use cases)"
 link: https://www.youtube.com/watch?v=zxVe0VIFWoA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui - exploded-view clip from two stills for a scroll hero"
 added: 2026-12-29
 ---
 

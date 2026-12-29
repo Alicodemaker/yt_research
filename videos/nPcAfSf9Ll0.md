@@ -1,8 +1,8 @@
 ---
 title: "My T3 Code Workflow Feels Unfair Now"
 link: https://www.youtube.com/watch?v=nPcAfSf9Ll0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools - Capy from T3 Code (ACP, MCP, review MCP), Executor, SkillSync"
 added: 2026-12-29
 ---
 

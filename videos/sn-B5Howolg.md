@@ -1,8 +1,8 @@
 ---
 title: "The Neuroscience Behind Tiny Apps That Got Insanely Addictive"
 link: https://www.youtube.com/watch?v=sn-B5Howolg
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation - move a proven hook onto a dull task, with dark-pattern caution"
 added: 2026-12-29
 ---
 

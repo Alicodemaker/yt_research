@@ -1,8 +1,8 @@
 ---
 title: "These 5 Claude Skills Are the New SEO"
 link: https://www.youtube.com/watch?v=koGxM6asj0U
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools - new step 25, get named by AI assistants (money prompts, readability check, weekly tracking, cited pages)"
 added: 2026-12-29
 ---
 

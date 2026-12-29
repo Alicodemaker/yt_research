@@ -70,6 +70,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Try the change on a test copy first (preview with test data); back up before touching live
 - [ ] Set an end date, and remove the access at handover
 - [ ] Form entries and comments are untrusted input: anyone can write instructions in them. An AI that reads leads gets no send, delete or deploy rights in the same session
+- [ ] Sorting form entries with AI (Bart Slodyczka, in n8n): form → one AI step that only answers "lead, support or spam" → fixed workflow steps route it. The AI step has no tools (no email, database or files), so a message can't make it send or delete anything
 **Cloudflare account** ([details](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Free Managed Ruleset (WAF) turned on
 - [ ] SSL mode Full (strict) · API tokens, never the Global API key · 2FA on Cloudflare and GitHub · admin pages behind Cloudflare Access (Zero Trust Free plan)
@@ -98,6 +99,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Keyboard only, no mouse: everything works, focus order matches what you see (don't reorder content with CSS such as `column-reverse`), a "skip to main content" link comes first
 - [ ] Real `<button>`s, not a `div` with `role="button"`; add ARIA only when no HTML element does the job
 - [ ] Form errors linked to their field with `aria-describedby`; messages that appear later sit in an `aria-live="polite"` region that is already on the page ([MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)); `autocomplete` on name, email, address and password fields
+- [ ] One `<main>`, and the site header and footer are real `<header>` and `<footer>` tags, not `div`s. Check in DevTools after using a page builder or visual editor: you may have to set the tag yourself (The Admin Bar, in GeneratePress)
 - [ ] Hidden drawers get `inert`, and so does the page behind an open one; a `<dialog>` opened with `showModal()` does this for you ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inert))
 - [ ] Buttons and other targets at least 24×24 CSS px (WCAG 2.5.8 AA, small ones pass if spaced far enough apart); 44×44 is the stricter AAA size, good for touch ([W3C](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html))
 - [ ] Chrome DevTools: Rendering tab (reduced motion, contrast, colour blindness), 200% text size, contrast ratio in the colour picker, Lighthouse accessibility (catches only the basics)

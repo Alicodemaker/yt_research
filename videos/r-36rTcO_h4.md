@@ -1,8 +1,8 @@
 ---
 title: "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)"
 link: https://www.youtube.com/watch?v=r-36rTcO_h4
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools - compare models on one edit and hand each part to the stronger one; search past T3 Code sessions for your style"
 added: 2026-12-28
 ---
 

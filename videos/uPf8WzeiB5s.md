@@ -1,8 +1,8 @@
 ---
 title: "How I Got My AI Agents to Talk to Each Other (Full Setup)"
 link: https://www.youtube.com/watch?v=uPf8WzeiB5s
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation - agents on several machines handing work to each other (Cohall, Tailscale)"
 added: 2026-12-29
 ---
 

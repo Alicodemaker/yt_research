@@ -1,8 +1,8 @@
 ---
 title: "This GitHub Repo is Blowing Up Right Now (I Tested it)"
 link: https://www.youtube.com/watch?v=dqE1uD8wJlU
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps, 02-ai-tools - generative UI with OpenUI"
 added: 2026-12-29
 ---
 

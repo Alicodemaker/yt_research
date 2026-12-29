@@ -1,8 +1,8 @@
 ---
 title: "Create a Professional App Color Palette in 3 Minutes"
 link: https://www.youtube.com/watch?v=KNGwVmpjxHc
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui - light and dark from one set of CSS variables (Realtime Colors export, Tailwind v4)"
 added: 2026-12-29
 ---
 

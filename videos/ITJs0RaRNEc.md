@@ -1,8 +1,8 @@
 ---
 title: "AI Agents for Marketing FULL COURSE (2027)"
 link: https://www.youtube.com/watch?v=ITJs0RaRNEc
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 02-ai-tools - Google search ads loop (step 11), outreach list from post engagement with legal alert (step 12), ready-made marketing skills and AI-search tracker (step 25)"
 added: 2026-12-29
 ---
 

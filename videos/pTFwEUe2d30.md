@@ -1,8 +1,8 @@
 ---
 title: "10 GitHub Repos That Will Kill Every Subscription You Still Pay For"
 link: https://www.youtube.com/watch?v=pTFwEUe2d30
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility, 02-ai-tools - AI sorting step without tools for form entries; DeepSeek Harness as a free open-source coding agent (Handy and HyperFrames already there)"
 added: 2026-12-29
 ---
 

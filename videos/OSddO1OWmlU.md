@@ -1,8 +1,8 @@
 ---
 title: "Productivity Game with Claude Code, GitHub, Supabase, and Vercel"
 link: https://www.youtube.com/watch?v=OSddO1OWmlU
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs, 10-ship-deploy - nothing new: interview and written plan (04, Steps 3-4), branch to PR to preview to merge (10, Flow), connectors doing the ops (10, Let Claude do the ops)"
 added: 2026-12-29
 ---
 

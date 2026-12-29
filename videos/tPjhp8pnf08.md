@@ -1,8 +1,8 @@
 ---
 title: "AI Finally Learned When to Shut Up..."
 link: https://www.youtube.com/watch?v=tPjhp8pnf08
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps - test speech to text with silence; Cohere Transcribe 2 Nano"
 added: 2026-12-29
 ---
 

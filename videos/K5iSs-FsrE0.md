@@ -1,8 +1,8 @@
 ---
 title: "The Tech Stack I'm Using For My New App | Building An App From Scratch EP 1"
 link: https://www.youtube.com/watch?v=K5iSs-FsrE0
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 11-launch-monitoring, 19-marketing-traffic, 16-where-the-creators-disagree - TanStack Start + Cloudflare for hosting outside Vercel; error-triggered fix agent that proves the fix in the running app, launch video for an app"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "My AI Design Workflow To Make Beautiful Apps (And I Respect Your Time)"
 link: https://www.youtube.com/watch?v=ZQuQWn6B2DM
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui - step 5: UX before building, variants at desktop and phone width, same exploration on other providers' models"
 added: 2026-12-29
 ---
 

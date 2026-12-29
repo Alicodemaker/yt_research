@@ -1,8 +1,8 @@
 ---
 title: "The Truth About Higgsfield AI Is Worse Than You Think"
 link: https://www.youtube.com/watch?v=0Qh3dhp17LE
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui - before paying for video credits: cost per usable clip, refund rule, creator codes are ads"
 added: 2026-12-29
 ---
 

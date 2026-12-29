@@ -1,8 +1,8 @@
 ---
 title: "They're killing off my favorite feature"
 link: https://www.youtube.com/watch?v=GjG-B9s8jGI
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility - check main, header and footer are real tags after using a visual builder; the GeneratePress specifics are not used"
 added: 2026-12-29
 ---
 

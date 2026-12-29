@@ -1,8 +1,8 @@
 ---
 title: "Why Everyone Is Switching Back to Claude"
 link: https://www.youtube.com/watch?v=u712GzxK5yE
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost - already covered: the 'Opus 5.6 and Sonnet 5.6' line (price, release) and the 'Double usage' line"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Mission Control for all of your Claude Code processes in Orca"
 link: https://www.youtube.com/watch?v=SwRgATfOoSU
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 02-ai-tools - one page showing which session needs you (Mission Control)"
 added: 2026-12-29
 ---
 

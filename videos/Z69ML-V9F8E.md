@@ -1,8 +1,8 @@
 ---
 title: "How I Built a Profitable App SOLO at 19 (uni student / beginner friendly / with AI)"
 link: https://www.youtube.com/watch?v=Z69ML-V9F8E
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 19-marketing-traffic, 11-launch-monitoring, 16-where-the-creators-disagree - proven-revenue idea sources, one-sentence idea, store page and organic-before-paid (step 26), hard paywall with alert"
 added: 2026-12-29
 ---
 

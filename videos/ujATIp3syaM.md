@@ -1,8 +1,8 @@
 ---
 title: "Why Is Everyone Talking About Blood?"
 link: https://www.youtube.com/watch?v=ujATIp3syaM
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification - model checking of TypeScript with TLA-ts"
 added: 2026-12-29
 ---
 

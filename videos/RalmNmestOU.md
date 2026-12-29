@@ -1,8 +1,8 @@
 ---
 title: "What Engineers Should Learn in 2027"
 link: https://www.youtube.com/watch?v=RalmNmestOU
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs, 10-ship-deploy, 09-code-review, 02-project-memory-context - decision records (ADRs) with the reason; stacked PRs for big changes, have the change drawn, plain-English summaries"
 added: 2026-12-29
 ---
 

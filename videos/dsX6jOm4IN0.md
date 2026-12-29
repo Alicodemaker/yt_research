@@ -1,8 +1,8 @@
 ---
 title: "Pi Roam: Every AI Lab Is Going To Copy This... It's Brilliant"
 link: https://www.youtube.com/watch?v=dsX6jOm4IN0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools - Pi Roam added under the Pi entry"
 added: 2026-12-29
 ---
 

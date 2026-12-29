@@ -1,8 +1,8 @@
 ---
 title: "Someone Built Figma, but for Coding Agents"
 link: https://www.youtube.com/watch?v=fb1tnXO9Bow
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools - OpenPencil (open-source .fig editor with agent tools; save can lose edits)"
 added: 2026-12-29
 ---
 

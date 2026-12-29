@@ -1,8 +1,8 @@
 ---
 title: "4 Free Claude Video Skills Worth Installing"
 link: https://www.youtube.com/watch?v=o9QFG9y33jU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 19-marketing-traffic - ffmpeg-skill, youtube-agent-skill, awesome-claude-video-skills list; a simple promo may need no skill"
 added: 2026-12-29
 ---
 

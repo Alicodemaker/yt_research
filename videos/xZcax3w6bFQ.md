@@ -1,8 +1,8 @@
 ---
 title: "The Best Image Component for Every Framework"
 link: https://www.youtube.com/watch?v=xZcax3w6bFQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 13-client-website-playbook - Unpic image component for images on a CDN or CMS"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "5 GitHub Repos That Feel Illegal to Give Your Coding Agent"
 link: https://www.youtube.com/watch?v=a94Zy6YfrsQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 15-advanced-automation, 14-models-cost, 12-ai-features-inside-your-apps, 05-design-ui, 02-ai-tools - credential proxy (Agent Vault), autoresearch loop pattern, oMLX, OpenUI, Figma MCP order for building from a design"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Started Making Apps for Myself, Here's How"
 link: https://www.youtube.com/watch?v=HrtU1SuVIMc
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs - search GitHub for similar open-source projects before the plan; say if the app is internal or public"
 added: 2026-12-29
 ---
 

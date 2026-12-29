@@ -1,8 +1,8 @@
 ---
 title: "Stop Using Vercel: Deploy anything easily with Hetzner + Dokploy"
 link: https://www.youtube.com/watch?v=CjyuYgp0PJI
-status: New
-note: ""
+status: Filed
+note: "Guide: 10-ship-deploy, 16-where-the-creators-disagree - own server with Hetzner + Dokploy (order of setup, firewall, backups)"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Programming skills you should bet on for 2027"
 link: https://www.youtube.com/watch?v=NAiYZyhL9Gs
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-text - learning resources for security, reliability and architecture (text, sources)"
 added: 2026-12-28
 ---
 

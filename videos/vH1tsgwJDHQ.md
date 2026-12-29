@@ -1,8 +1,8 @@
 ---
 title: "10 Cool GitHub Repos You'll Actually Use (No, Seriously)"
 link: https://www.youtube.com/watch?v=vH1tsgwJDHQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 01-text - Repomix and MarkItDown; awesome-selfhosted list"
 added: 2026-12-29
 ---
 

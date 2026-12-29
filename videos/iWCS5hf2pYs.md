@@ -1,8 +1,8 @@
 ---
 title: "My Local AI Setup"
 link: https://www.youtube.com/watch?v=iWCS5hf2pYs
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost - local model setup for one-off and private tasks"
 added: 2026-12-29
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "This AI clones any app and fixes what its users hate"
 link: https://www.youtube.com/watch?v=n1gDVylxplQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 02-ai-tools - Replica skill that ranks complaints about an app"
 added: 2026-12-29
 ---
 
