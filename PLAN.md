@@ -1,6 +1,6 @@
 # PLAN: Start skill for client websites
 
-Status: approved by the user on 2026-12-29. Not built yet.
+Status: approved by the user on 2026-12-29. Steps 1-5 done.
 
 ## What we're doing
 
@@ -40,6 +40,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
    **Done** (2026-12-29): `tests/test_skill_references.py`; changing one line in a copy fails it.
 5. First you upload the current Rino skill zips (`docs/rino/fixed-skills/`) on claude.ai. Then a dry run with an invented business, marked as test data and never published. A fresh checker compares the result with this plan. Fix what it finds.
    Done when all three tests under "How we'll know it works" pass.
+   **Done** (2026-12-29): dry run on an invented business ended at no-go, nothing published; "new client site" started the skill in a fresh session; a fresh checker re-checked the fixes. Not tried: a real Cloudflare preview, real mail, Turnstile, and the transcript, old-site and photo inputs.
 6. Send you the zip with install steps, and run it on one real client that you choose at this step.
    Done when the launch table is filled in and nothing went live.
 7. After the real run: fix the skill, then add the final map and the skill to the guide.
