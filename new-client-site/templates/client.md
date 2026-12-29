@@ -160,6 +160,14 @@ Answer:
 
 Source:
 
+### How long enquiries are kept
+*needed to launch*
+Example: 12 months
+
+Answer:
+
+Source:
+
 ### Current website and social media
 *needed to start* · form field `links`
 Example: https://example.com (old site). No social media.

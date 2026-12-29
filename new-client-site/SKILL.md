@@ -33,7 +33,7 @@ Every time you pass something by yourself that would normally stop (design clean
 ## Rules that always apply
 
 - Facts about the business come only from the intake files, `client.md`, the old site and the user's answers. Never invent a review, price, name, number, photo or claim. A missing fact shows as `[MISSING: what is needed]` on the page.
-- `none` in `client.md` means there is nothing: leave that part out. An empty answer means not known: show `[MISSING: ...]`. Where only part is unknown (one price), put `[MISSING: ...]` in that place. For a conflict, leave `Answer:` empty and write both values under `Source:`.
+- `none` in `client.md` means there is nothing: leave that part out. An empty answer means not known: show `[MISSING: ...]`. Where only part is unknown (one price), put `[MISSING: ...]` in that place. For a conflict, leave `Answer:` empty and write both values under `Source:`. When the user answers "later", write `later` under `Answer:` so you don't ask again. On pages keep the word `MISSING` as it is (the guard searches for it) and describe the fact in the site's language.
 - Internal data (commission, margins, private notes) goes into no file you write. Before each approval, search your files for the actual figures and notes. The client's own raw files may stay in their private repo.
 - Before every stop, commit your work and push the current branch, so nothing is lost while you wait. If the push fails, say so in the stop message.
 - Client data stays in the client's private repo.
@@ -68,19 +68,19 @@ Do all three before you write anything.
 
 ## 2. Read everything
 
-1. Copy `templates/client.md` to the client folder. If a `client.md` exists, keep its answers and add only the missing fields.
+1. If there is no `client.md`, copy `templates/client.md` to the client folder. If there is one, keep its answers and add only the missing fields.
 2. Read every intake file in full. Fill each field and put the file name under `Source:`.
 3. **Old site.** Read every page you can reach. Record facts with the page address and today's date. Save the list of old addresses in `old-urls.md`, for redirects at launch. If the network blocks the site, name the host in your question message.
-4. Work through the transcript yourself: the goal and why, the problems, quotes you can use, and "client said, so the site needs". Settle the contact route per audience.
+4. Work through the transcript yourself (without one, use `client.md`): the goal and why, the problems, quotes you can use, and "client said, so the site needs". Settle the contact route per audience.
 5. Where two sources disagree (an opening hour, a price), don't choose. It goes in the question message.
 
 **WordPress.** If the client needs it (they must keep editing in WordPress, several people may each change only their own records, or a shop or community is the core), stop and point to https://github.com/Alicodemaker/yt_research/blob/main/guide/resources/05-wordpress-route.md. This skill doesn't build WordPress.
 
 ## 3. Stop 1: the questions
 
-Skip this stop only if no fact is missing or in conflict and every account is confirmed (the user said so, or a command shows you have access). Otherwise send **one** message with everything:
+Skip this stop only if no fact is missing or in conflict and every account is confirmed or marked `later` (the user said so, or a command shows you have access). Otherwise send **one** message with everything:
 
-- each missing "needed to start" fact;
+- each missing "needed to start" fact (where only a part is missing, such as one price, the user may answer "later");
 - each conflict, with both values and their sources;
 - each missing "needed to launch" fact, saying the user may answer "later" (the page then shows `[MISSING: ...]`);
 - whether the site needs a contact form, with your recommendation;
@@ -120,8 +120,9 @@ Write the real text before any design, in `copy.md`: every section of the homepa
 Follow `references/first-prototype.md`, with the overrides above, and use the text from `copy.md`.
 
 - Make **one** homepage direction when the brief and the reference screenshot are clear, otherwise (for example with no screenshot) **two**. One direction goes in `prototype-v1/`. Two go in `prototype-v1/a/` and `prototype-v1/b/`.
+- If the form or footer needs a privacy link, the prototype may link to a one-line placeholder page.
 - Run the CSS skill's `check_contrast.py` on each stylesheet and fix what fails.
-- `none` for photos means the client has none: still fill gaps as the block says, with free stock marked "placeholder".
+- `none` for photos means the client has none: still fill gaps as the block says, with free stock marked "placeholder". Take it from unsplash.com or pexels.com and note each photo's page under **Accounts and addresses** in `progress.md`. If the network blocks them, say so.
 - Open each page in a browser at 360, 390, 768 and 1280 px wide. Save screenshots in `screenshots/` and **look at them**: overlapping text doesn't always show as overflow. Click every link and button. Fix overflow, orphan words and broken images.
 
 ## 7. Stop 2: the user approves
@@ -136,7 +137,7 @@ Ask: approve, or what to change. Nothing goes to the client before the approval.
 2. Open the link and click through it yourself.
 3. Give the user the link and a short message to the client, in the client's language, asking them to approve it or list changes.
 
-The client has up to **2 feedback rounds**. Make their changes and update the preview without asking the user, unless a change alters the design direction or the page plan. Then ask the user first. After the second round, ask the user what to do with further changes.
+The client has up to **2 feedback rounds**. Make their changes and update the preview without asking the user, unless a change alters the design direction or the page plan (a change inside an existing section alters neither). Then ask the user first. After the second round, ask the user what to do with further changes.
 
 Build nothing beyond the prototype until the user says the client approved it.
 
@@ -145,11 +146,12 @@ Build nothing beyond the prototype until the user says the client approved it.
 Start only after Stop 3. Follow `references/prototype-to-astro.md`, with the overrides above. Build an Astro site for Cloudflare Workers (static assets), in this order:
 
 1. Design tokens in one file, then the shared layout.
-2. One section component at a time, **one page at a time**. Compare each page with the prototype and commit before the next.
+2. One section component at a time, **one page at a time**. Compare each page with the prototype, both screenshots and the visible text, and commit before the next.
 3. Content in `src/content/`, following the content model, with `.pages.yml` describing every field. Every text, mail texts too, lives in content, so placeholders and sample flags never sit in components or the Worker.
-4. Forms, if the site has one: a Worker saves the lead in the client's D1 database **before** it sends any mail, then sends the owner and visitor mail through Resend from the client's own domain.
+4. Forms, if the site has one: a Worker saves the lead in the client's D1 database **before** it sends any mail, then sends the owner and visitor mail through Resend from the client's own domain. Keep how to test the form locally (stubs too) in the repo.
 5. Own 404 page, favicon, share image, sitemap, a thank-you page if there is a form, and `noindex` on utility pages.
-6. A privacy page that says only what the site really does, and the company name, address and CVR. List it for the user to check.
+6. A privacy page that says only what the site really does, and the company name, address and CVR. It also says why the data is used, how long it is kept, how to get it deleted and that one can complain to Datatilsynet. List it for the user to check.
+7. Text the prototype doesn't have (privacy, thank-you, 404, mails): write it without new facts or promises, and list it in the hand-over for approval.
 
 With no domain yet, keep the site address as one setting, use the preview address, and report it in the launch table.
 
@@ -160,14 +162,14 @@ The build is `noindex` on every page unless `LAUNCH=true`, which only the `deplo
 ### Launch guard
 
 1. Copy `templates/launch-guard.mjs` to `scripts/launch-guard.mjs`.
-2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler deploy"`. Previews only build, so they still work with placeholders.
+2. In `package.json`, add `"guard": "node scripts/launch-guard.mjs dist src/content"` and `"deploy": "LAUNCH=true npm run build && npm run guard && wrangler d1 migrations apply DB --remote && wrangler deploy"` (leave the migrations out if there is no form). Add `wrangler.jsonc` to the guard command. List the Worker secrets and `MAIL_FROM` as launch steps. Previews only build, so they still work with placeholders.
 3. Mark every sample: `sample: true` on a content entry, and a file name starting `sample-` for every stock or sample image.
 4. If the host deploys by itself on a push to the main branch, its build command must include `npm run guard`.
 5. Run the guard once and check that it names each placeholder you know of.
 
 ## 10. Polish
 
-Look at every page at 360, 390, 768 and 1280 px, and drag from wide to narrow. Fix what looks off without asking: spacing, alignment, orphan words, overlapping or overflowing text, a part that doesn't match the design tokens. A change to the approved design is not clean-up: stop.
+Look at every page at 360, 390, 768 and 1280 px, and drag from wide to narrow. Fix what looks off without asking: spacing, alignment, orphan words, overlapping or overflowing text, a part that doesn't match the design tokens. An accessibility fix that keeps the look is clean-up. A change to the approved design is not: stop.
 
 ## 11. Check
 
@@ -178,8 +180,8 @@ Look at every page at 360, 390, 768 and 1280 px, and drag from wide to narrow. F
    - posts from other sites are refused (keep Astro's `security.checkOrigin` on; a JSON endpoint checks the origin itself);
    - database queries use bound parameters, and visitor text is never put into HTML unescaped;
    - no key or password is in the repo or the built files.
-   Run `/security-review` too if it is available.
-3. **Fresh checker.** Start a subagent that didn't build the site. Give it `client.md`, `website-plan.md`, the approved prototype, the built site and this skill. It reports, and changes nothing: facts with no source, internal data, differences from the approved design, missing pages or links, form security, and what looks broken on phone or desktop. Fix what it finds, then have it check the fixes.
+   Run `/security-review` too if it can run on this repo.
+3. **Fresh checker.** Start a subagent that didn't build the site. Give it `client.md`, `website-plan.md`, the approved prototype, the built site and this skill. It reports, and changes nothing: facts with no source, internal data, differences from the approved design, missing pages or links, form security, and what looks broken on phone or desktop. Fix what it finds, then have it check the fixes. If you can't start a subagent, don't stop: mark "fresh check: not checked" in the launch table, which keeps the verdict no-go.
 4. **Handover.** Follow `references/handover.md`.
 5. **Preview.** Put the built site on a Cloudflare Workers preview with `X-Robots-Tag: noindex` and the test database. Without Cloudflare access, check the local build and mark what needs a real address "not checked".
 6. **Launch check.** Run `references/launch-check.md` on that preview. The `noindex` is expected: mark point 4 "not checked: indexing is turned on at launch". Also, outside the block: search every built page and every mail text for `[MISSING` and run `npm run guard`. Any hit is a fail. Old addresses come from `old-urls.md`.

@@ -1,5 +1,5 @@
 // Blocks a live deploy while placeholder, sample or test content remains.
-// Use: node launch-guard.mjs dist src/content   (previews don't run it)
+// Use: node launch-guard.mjs dist src/content wrangler.jsonc   (previews don't run it)
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { basename, join } from "node:path";
 
@@ -7,7 +7,11 @@ const MARKERS = [
   ["missing fact", /\[MISSING/i],
   ["sample content", /["']?\bsample\b["']?\s*:\s*true/i],
   ["sample file", /\bsample-[\w.-]*\.(?:avif|gif|jpe?g|png|svg|webp|mp4)\b/i],
-  ["test address", /@(?:[\w-]+\.)*(?:example\.(?:com|org|net)|resend\.dev)\b/i],
+  ["test address", /@(?:[\w-]+\.)*(?:example\.(?:com|org|net)|resend\.dev|[\w-]+\.(?:test|invalid|example|localhost))\b/i],
+  ["local address", /https?:\/\/(?:localhost|127\.0\.0\.1)\b/i],
+  ["unset database", /\b0{8}-0{4}-0{4}-0{4}-0{12}\b/],
+  ["empty sender", /["']?MAIL_FROM["']?\s*[:=]\s*(?:""|'')/],
+  ["dummy phone or CVR", /\+45[ -]?(?:00[ -]?){3}00\b|\bCVR\D{0,12}0{8}\b/i],
   ["test key", /\b[123]x0{18,}[A-Z]{2}\b/],
 ];
 const TEXT = /\.(?:html|md|mdx|json|jsonc|ya?ml|toml|js|mjs|ts|astro|txt|xml|css|svg)$/i;
