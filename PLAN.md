@@ -28,6 +28,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
 
 1. Write `new-client-site/templates/client.md`: every field of the intake form (`docs/client-intake/index.html`) and of the draft fields in `docs/plans/2026-12-website-automation.md`, plus language, whether SEO is bought, who edits, who receives leads and who owns the domain. Each is marked "needed to start" or "needed to launch", with one filled-in example. The skill fills it from the intake files and marks each fact with its file; internal data stays out.
    Done when every intake form field is in it and every field is marked.
+   **Done** (2026-12-29).
 2. Write `new-client-site/SKILL.md`, first half: the start check (files, Rino's skills in their current version, private repo), reading the old site, the one question message, your approval, and the client's approval of the preview.
    Done when a test folder gives one question message, then one preview to approve.
 3. Write the second half: build page by page, a launch guard that blocks placeholders, sample and test content from the live site (previews still build), a `[MISSING` search added to the launch check outside the copied block, a security check of the forms, the fresh checker, the stop table above, and a `progress.md`.
