@@ -1,0 +1,9 @@
+---
+title: "This AI clones any app and fixes what its users hate"
+link: https://www.youtube.com/watch?v=n1gDVylxplQ
+status: New
+note: ""
+added: 2026-12-29
+---
+
+For years, I've told founders not to try to invent a whole new category. Find an app people already pay for, read what its users complain about, and build a better version. It's called Replicar, 11 skills that clone any app. And since it came out in October, it's picked up almost 12,000 stars. One of them is called the entrepreneur. It reads what the app's users hate and fixes it in your version. And Replica copies what an app does, never its code, its logo, or its text. It takes about a minute to install. Then we give it Calendly, the booking tool, and ask it to rebuild the core of it. About 20 minutes later, our own version of Calendly opens in the browser. It gave itself a name, Slotwise, and its own colors, and you can actually book a meeting in it. Then the entrepreneur reads what Calendly's users complain about and fixes seven of the top complaints. My favorite comes from Hacker News, where people say getting a booking link feels rude. One of them wrote, it does feel like I'm being pushed [music] aside. So now you can pick a few times yourself, add a personal note, and send that instead. And it catches typos in the guest's email now because someone missed a meeting over one. The loudest complaints were about support, billing, and price. It didn't build anything for those because our version has no account, no subscription, and no support queue. In its own words, that's a selling point rather than a fix. A booking tool that runs on your own machine with nothing to cancel. I kind of love that. Just know that a lot of review sites blocked [music] it. It worked from 110 [gasps] reviews and most of the fixes rest on only a handful of them.
