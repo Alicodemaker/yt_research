@@ -37,6 +37,7 @@ It does not run `fstack-nail`, `-plan`, `-build`, `-check` or `-design`, because
    **Done** (2026-12-29): a fresh worker resumed from `progress.md` with no questions; launch guard has tests.
 4. Copy the four toggle 17 blocks into `new-client-site/references/`, and add a test that fails if they and the guide drift apart.
    Done when the test fails after one line in a copy is changed.
+   **Done** (2026-12-29): `tests/test_skill_references.py`; changing one line in a copy fails it.
 5. First you upload the current Rino skill zips (`docs/rino/fixed-skills/`) on claude.ai. Then a dry run with an invented business, marked as test data and never published. A fresh checker compares the result with this plan. Fix what it finds.
    Done when all three tests under "How we'll know it works" pass.
 6. Send you the zip with install steps, and run it on one real client that you choose at this step.
