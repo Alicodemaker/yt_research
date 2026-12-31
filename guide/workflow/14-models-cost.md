@@ -13,6 +13,7 @@
 - **Switching models costs a cold cache:** each model has its own prompt cache, and a switch (`/model`, or `opusplan` flipping from plan to build) recomputes the whole request. Pick the model at session start. Use `/model opus` as a deliberate fresh session for merge and fix work. Need a cheap model for one small job? Hand it to a subagent (its own context and cache) instead of switching.
 - **Save tokens:** short `CLAUDE.md` · CLI instead of MCP · /clear between tasks · concise output style · specific prompts · plan before building.
 - Agent teams cost about 7× the tokens. A 15-minute security audit with a team cost one creator about $80.
+- **Don't pay for speed you don't need** (ThePrimeagen, watching a streamer burn money on fast mode): `/fast` costs more per token and on a subscription bills to usage credits, not your plan's limits ([docs](https://code.claude.com/docs/en/fast-mode)). Keep it off for long unattended runs.
 - **Cache lifetime** (prompt-caching docs): 1 hour on a subscription within included usage. 5 minutes with an API key, on usage credits (so Fable on credits: don't leave it idle), over the limit, and for subagents. Coming back after the cache expires re-pays for the whole context, so start fresh with a handoff instead.
 - Don't `/compact` a long chat after its cache has expired: compacting rereads the whole chat at full price. Write a handoff and /clear instead.
 - A /loop, /goal or scheduled task re-sends the whole chat each time it fires, so run them in small sessions.

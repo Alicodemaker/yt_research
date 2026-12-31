@@ -1,8 +1,8 @@
 ---
 title: "Sitereal Just Made Managing Astro Websites Much Easier"
 link: https://www.youtube.com/watch?v=dCCT4YzuQU0
-status: On hold
-note: "Sitereal dashboard for updating several Astro sites at once; sitereal.app is blocked, so price and docs are unchecked. Revisit when there are several Astro client sites."
+status: Filed
+note: "Guide: 02-ai-tools. Sitereal: Health view that updates Astro on several sites at once, with price, access and order of use (pages read 2026-12-31, not tested)."
 added: 2026-12-31
 ---
 
