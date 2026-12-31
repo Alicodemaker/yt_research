@@ -2,7 +2,7 @@
 title: "ThePrimeagen reviews xQc's vibecoding"
 link: https://www.youtube.com/watch?v=qpUW5fdBcLQ
 status: Filed
-note: "Guide: 05-design-ui, 07-building-with-agents, 14-models-cost. Cut added labels, your computer is a limit, fast mode cost."
+note: "Guide: 02-ai-tools, 05-design-ui, 07-building-with-agents, 14-models-cost. Cut added labels, your computer is a limit, fast mode cost, Tripo for 3D models."
 added: 2026-12-31
 ---
 
