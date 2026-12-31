@@ -1,8 +1,8 @@
 ---
 title: "12 Free Tools That Make AI INSANE at Video Editing"
 link: https://www.youtube.com/watch?v=vvGdsaCJWgA
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 05-design-ui, 19-marketing-traffic. Scarlet, Tesseract, Remotion licence; recording and posting tips."
 added: 2026-12-31
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "I Tested World Monitor Without API Keys. One Earthquake Disappeared."
 link: https://www.youtube.com/watch?v=MPsWq4DbHqA
-status: New
-note: ""
+status: Filed
+note: "Guide: 08-testing-verification. Testing pages that show outside data."
 added: 2026-12-31
 ---
 

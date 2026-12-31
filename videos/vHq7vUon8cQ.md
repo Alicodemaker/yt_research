@@ -1,8 +1,8 @@
 ---
 title: "Onlook is back (Part II): the open-source dev tool for designers"
 link: https://www.youtube.com/watch?v=vHq7vUon8cQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Onlook."
 added: 2026-12-31
 ---
 

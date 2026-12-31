@@ -1,8 +1,8 @@
 ---
 title: "Is your site AI made? 11 signs that give it away"
 link: https://www.youtube.com/watch?v=e9ojOTcuFs0
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. New AI tells and how to pick fonts."
 added: 2026-12-31
 ---
 

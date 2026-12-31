@@ -1,8 +1,8 @@
 ---
 title: "Apple’s Apps Annoyed Me, So I Made My Own"
 link: https://www.youtube.com/watch?v=DuTKgf84VKg
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation. Used change one thing in an app that annoys you, or in an open-source one."
 added: 2026-12-31
 ---
 

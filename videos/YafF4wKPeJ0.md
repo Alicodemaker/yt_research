@@ -1,8 +1,8 @@
 ---
 title: "These Popular Claude Tricks Waste Your Money"
 link: https://www.youtube.com/watch?v=YafF4wKPeJ0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context. Anthropic's harness post now read; delegation, time limits, audit questions."
 added: 2026-12-31
 ---
 

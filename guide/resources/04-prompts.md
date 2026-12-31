@@ -52,6 +52,21 @@ Turn this whole edit into a skill called my-edit.
 ```
 Then: `Learn from what we just did and add it to the skill.` Hit your usage limit mid-edit? `Carry on from where you stopped.`
 
+## Landing page for links from Instagram (apps)
+
+Source: [I9hVPNFH-5w](https://www.youtube.com/watch?v=I9hVPNFH-5w) (Takashi Murakami, from the video description, word for word). Use it when a DM should lead to your app in the stores. See toggle 19, step 28.
+
+```
+Make me a one-page website that I can link to from Instagram DMs.
+Show my app's icon and name, a big "App Store" button that goes to [your App Store link], and a "Google Play" button that goes to [your Google Play link].
+Under the buttons, add a small text link that says "App Store not opening?"
+When someone taps it, slide up a card with the title "Open in your browser" and the text "Tap the three dots in the top-right corner, then choose Open in browser", with an arrow pointing at that corner.
+On the card, add two buttons.
+The first one says "Try opening Safari again", and on iPhone it goes to a page with a meta refresh to instagram://extbrowser/?url= followed by this page's own encoded address.
+The second one says "Copy App Store link", and copies my App Store link.
+Make it load fast and look good on a phone.
+```
+
 ## Get a deeper version of a task
 
 Source: [Felix Rieseberg](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), copied word for word. Add your task above it.

@@ -1,8 +1,8 @@
 ---
 title: "My App Made $84,392 in 6 months: My Exact Playbook (SOLO at 19 / organic marketing / step by step)"
 link: https://www.youtube.com/watch?v=I9hVPNFH-5w
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic, 04-prompts. Used app store search and review steps, repeated format, DM automation, one-page site for Instagram links and its prompt."
 added: 2026-12-31
 ---
 

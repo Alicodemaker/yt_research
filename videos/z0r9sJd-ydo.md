@@ -1,8 +1,8 @@
 ---
 title: "Claude Opus 5.6 + Blood = Disgustingly Good 3D Videos"
 link: https://www.youtube.com/watch?v=z0r9sJd-ydo
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 05-design-ui. Bloodshot limits; code render as the base for a video model."
 added: 2026-12-31
 ---
 

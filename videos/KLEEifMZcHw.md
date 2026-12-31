@@ -1,8 +1,8 @@
 ---
 title: "Telegram Just Open-Sourced a Speech AI in Pure Rust"
 link: https://www.youtube.com/watch?v=KLEEifMZcHw
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. tinyasr on-device speech to text, Apache 2.0 (the video says GPL 3)."
 added: 2026-12-31
 ---
 

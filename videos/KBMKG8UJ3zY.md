@@ -1,8 +1,8 @@
 ---
 title: "How I design with Claude: from slop to stunning"
 link: https://www.youtube.com/watch?v=KBMKG8UJ3zY
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Five ways to push a design away from the average."
 added: 2026-12-31
 ---
 

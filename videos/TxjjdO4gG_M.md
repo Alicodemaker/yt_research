@@ -1,8 +1,8 @@
 ---
 title: "I Gave Claude 7 GitHub Repos. Now It Animates Like a Pro."
 link: https://www.youtube.com/watch?v=TxjjdO4gG_M
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Lemo-Opuscar and video-shotcraft."
 added: 2026-12-31
 ---
 

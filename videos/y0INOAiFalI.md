@@ -1,8 +1,8 @@
 ---
 title: "How I Scaled My App to $5K/Month Using Only AI-Generated Social Media Content"
 link: https://www.youtube.com/watch?v=y0INOAiFalI
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Used the AI hook plus real demo video workflow, with labelling rules."
 added: 2026-12-31
 ---
 

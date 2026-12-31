@@ -1,8 +1,8 @@
 ---
 title: "How I'd Build a Profitable App SOLO If I Could Start Over (step by step / with AI, Niche Tips)"
 link: https://www.youtube.com/watch?v=D-5fHjfGuaI
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 16-where-the-creators-disagree, 19-marketing-traffic. Used subscription money settings (Small Business Program, trial test, country prices, billing grace period, privacy link), long onboarding, repeated-format short video with DM automation."
 added: 2026-12-31
 ---
 

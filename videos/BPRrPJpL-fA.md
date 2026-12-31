@@ -1,8 +1,8 @@
 ---
 title: "Opus 5.6 + C++ Changed AI Video Forever (FULL Guide)"
 link: https://www.youtube.com/watch?v=BPRrPJpL-fA
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 02-ai-tools. Build a video in code first and pay a video model last; C++ Motion Guide."
 added: 2026-12-31
 ---
 

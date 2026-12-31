@@ -1,8 +1,8 @@
 ---
 title: "Anthropic Just Hit the Panic Button"
 link: https://www.youtube.com/watch?v=9Fh08Al6QiA
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment. Claude Desktop device-check test: what it collected and what to do, checked against Anthropic's notice."
 added: 2026-12-31
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "ArkType Got 5x Smaller Than Zod Overnight"
 link: https://www.youtube.com/watch?v=SgeFuI7ba8c
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack. Keep Zod; when ArkType 3 is worth a look."
 added: 2026-12-31
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "The 4 Best AI Startup Ideas to Make $2,740/day in 2027"
 link: https://www.youtube.com/watch?v=HXrD7kddf9A
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 16-where-the-creators-disagree. Used barrier-to-entry test, AI twist on old categories for ordinary people, web vs mobile app."
 added: 2026-12-31
 ---
 

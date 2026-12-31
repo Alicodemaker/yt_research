@@ -1,8 +1,8 @@
 ---
 title: "Opus 5.6 + Bloodshot Just DESTROYED Expensive AI Video"
 link: https://www.youtube.com/watch?v=bpJUsJ5tkkU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 05-design-ui. Bloodshot and its ask, refine, restyle order."
 added: 2026-12-31
 ---
 

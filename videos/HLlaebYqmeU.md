@@ -1,8 +1,8 @@
 ---
 title: "I Got Claude Code to Write Less. Then My Test Failed."
 link: https://www.youtube.com/watch?v=HLlaebYqmeU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Ponytail: name the features you want, and what its band logs."
 added: 2026-12-31
 ---
 

@@ -629,13 +629,13 @@ Unless another link is shown, the bullets below come from [secure use](https://d
 - **Area:** Security
 - **Source type:** Official docs
 - **Link:** https://code.claude.com/docs/en/skills
-- **Last checked:** 2026-11-27
+- **Last checked:** 2026-12-31
 - **Status:** Verified
 - **Version:** Claude Code docs
 
 - Personal skills (`~/.claude/skills/<name>/SKILL.md`) load in "All your projects on this machine". Project skills (`.claude/skills/<name>/SKILL.md`) load only in "Sessions in this repository".
 - "review the `allowed-tools` of skills checked into a repository before you run Claude Code there." A project skill's `allowed-tools` apply "even in a `-p` run in a folder you've never trusted".
-- To stop skills from running shell commands, set `"disableSkillShellExecution": true`. Block a skill with a deny rule such as `Skill(deploy *)`.
+- To stop skills from running shell commands, set `"disableSkillShellExecution": true`. It replaces the `!` command lines a skill runs as it loads; bundled and managed skills are not affected (read 2026-12-31). Block a skill with a deny rule such as `Skill(deploy *)`.
 - House rule (proposed): read [SKILL.md](http://skill.md/) and its scripts before installing. Install third-party skills per project and pin their versions.
 
 ## Claude Code: model config & prompt caching

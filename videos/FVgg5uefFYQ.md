@@ -1,8 +1,8 @@
 ---
 title: "This fundamentally changed the way I build agents"
 link: https://www.youtube.com/watch?v=FVgg5uefFYQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. Long AI jobs survive a page refresh (durable agents)."
 added: 2026-12-31
 ---
 

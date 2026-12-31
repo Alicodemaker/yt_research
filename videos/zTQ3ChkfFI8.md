@@ -1,8 +1,8 @@
 ---
 title: "T3 Code Updated Review After 30 Days Of Using It"
 link: https://www.youtube.com/watch?v=zTQ3ChkfFI8
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. T3 Code MCP lets another agent start tasks on your linked computers."
 added: 2026-12-31
 ---
 

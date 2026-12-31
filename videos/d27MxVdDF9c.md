@@ -1,8 +1,8 @@
 ---
 title: "Vercel's Skill Directory Just Got Hijacked"
 link: https://www.youtube.com/watch?v=d27MxVdDF9c
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, sources. Fake skills on skills.sh: how to install safely."
 added: 2026-12-31
 ---
 

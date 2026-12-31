@@ -1,8 +1,8 @@
 ---
 title: "OpenCode got hacked"
 link: https://www.youtube.com/watch?v=9OahTki4cPA
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility. After a tool or gateway breach, revoke AI keys and check usage; stolen keys are resold."
 added: 2026-12-31
 ---
 
