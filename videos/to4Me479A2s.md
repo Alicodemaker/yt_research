@@ -1,8 +1,8 @@
 ---
 title: "Grok Bot + Claude Code, Why is Everyone Switching to This?"
 link: https://www.youtube.com/watch?v=to4Me479A2s
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 09-code-review. Manager-bot rule and Lauren Tan's timed auto-merge loop with our alert; the trust order was already in 08."
 added: 2027-01-01
 ---
 

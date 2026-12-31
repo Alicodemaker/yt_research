@@ -1,8 +1,8 @@
 ---
 title: "Fast Anything: Can AI Remove Bottlenecks in Your App With Rust?"
 link: https://www.youtube.com/watch?v=YAKpdrNTxWU
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 08-testing-verification. Added Fast Anything and a find-the-bottleneck-before-rewriting rule."
 added: 2027-01-01
 ---
 

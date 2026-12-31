@@ -166,7 +166,11 @@
   9. Which practical rules apply (order notice, payment, delivery), and how should people contact you?
   10. What do you never want (pop-ups, chat bubble, stock clichés)?
   11. What does success look like in 3 months and in a year?
+  12. How will people find the site (search, social, ads, referrals), and who does the marketing?
+  13. If you had a website builder or agency before: what went wrong, and why not them again?
   ```
+  - **12:** ask it even of clients who only want a site (Jeffrey, Lytbox). If they haven't thought about it, say plainly that a site alone won't bring customers, and offer what you can do. If they have a marketing person or agency, ask to work with them.
+  - **13:** the answer shows what to avoid and which worries to answer before you quote (Jeffrey).
 - ▸ 📄 Site-launch check (prompt)
   Run it in the client's project before launch, and again after the domain move (links, redirects and addresses can break in a move). It only reports. Done when the verdict is **go**.
   ```javascript

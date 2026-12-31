@@ -1,8 +1,8 @@
 ---
 title: "How to \"Vibe Edit\" for Your Church"
 link: https://www.youtube.com/watch?v=T96AFzABoJM
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Timeline markers as feedback for agent video edits. Teaching taste with references was already there."
 added: 2027-01-01
 ---
 

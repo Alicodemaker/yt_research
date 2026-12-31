@@ -1,8 +1,8 @@
 ---
 title: "Your 10,000 Hours of Design Don't Matter Anymore"
 link: https://www.youtube.com/watch?v=yIyz4OPi4CE
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring, 13-client-website-playbook. Prune before shipping more and test with real users; hand client developers working code in their stack and say it is not production-ready."
 added: 2027-01-01
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How to Make People Pay for Your App (Using Psychology)"
 link: https://www.youtube.com/watch?v=XTY94FZR7fA
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring. Paywall tests: fewer plans, show the first days, use onboarding answers, test timing."
 added: 2027-01-01
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Y Combinator CEO: AI Just Changed the Rules for Building a Company"
 link: https://www.youtube.com/watch?v=7act2C9Vwm0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context. Skills from real runs and saving corrections were already there; only the liked/disliked examples and the smart-intern check are new."
 added: 2027-01-01
 ---
 

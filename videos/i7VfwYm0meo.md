@@ -1,8 +1,8 @@
 ---
 title: "Grok Bot + T3 Code: my 5-minute voice coding setup"
 link: https://www.youtube.com/watch?v=i7VfwYm0meo
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents. Added a chat bot or main thread as manager of coding threads, also by voice, with the access warning."
 added: 2027-01-01
 ---
 

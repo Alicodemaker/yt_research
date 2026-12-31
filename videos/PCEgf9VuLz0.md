@@ -1,8 +1,8 @@
 ---
 title: "Copy My AI Setup: How I Run 100+ Projects"
 link: https://www.youtube.com/watch?v=PCEgf9VuLz0
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 10-ship-deploy, 18-security-privacy-accessibility. Backup alerts and deploy monitoring added in 10 and 18. Car voice bot, T3 Code setup and key-in-skill habit not used; his post (nimrodnagy.com) was blocked"
 added: 2027-01-01
 ---
 

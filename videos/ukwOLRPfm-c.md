@@ -1,8 +1,8 @@
 ---
 title: "Claude Code Mastered in Exactly 6:39"
 link: https://www.youtube.com/watch?v=ukwOLRPfm-c
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 07-building-with-agents already cover it (outcome prompts, CLAUDE.md, skills tested with and without, cloud scheduled tasks, one folder per client). Nothing new added"
 added: 2027-01-01
 ---
 

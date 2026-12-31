@@ -116,6 +116,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 **Backups, and if hacked** (mostly ours)
 - [ ] The lead database is backed up: rolling back code does not bring leads back. [D1 Time Travel](https://developers.cloudflare.com/d1/reference/time-travel/) goes back 7 days on Free, 30 on Paid. It overwrites the database, so export first or newer leads are lost
 - [ ] A copy outside the provider on a fixed schedule (`wrangler d1 export <database> --remote --output=backup.sql`, plus uploaded files; code is already in Git). It holds personal data: keep it private and delete old copies
+- [ ] A failed backup tells you: the backup job sends you a message (e.g. a Telegram bot) when it fails (Nimrod). Done when you have broken it once on purpose and the message arrived (ours)
 - [ ] One tested restore before handover: load the export into an empty test database. Done when the row counts match and the date is written down
 - **If hacked, in this order:** (1) take the site offline or roll back (the "Roll back" steps in `HANDOVER.md`, toggle 17) → (2) change all keys and passwords → (3) find and close the way in → (4) restore → (5) check whether personal data leaked → (6) tell the client without undue delay. You are their data processor; the 72 hours to report to Datatilsynet is the client's deadline, as data controller
 **Performance** ([web.dev](../sources.md#webdev-core-web-vitals))

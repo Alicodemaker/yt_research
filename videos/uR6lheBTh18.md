@@ -1,8 +1,8 @@
 ---
 title: "I Analyzed 1,240 App Onboarding Flows. Here's What Actually Works"
 link: https://www.youtube.com/watch?v=uR6lheBTh18
-status: New
-note: ""
+status: Filed
+note: "Guide: 11-launch-monitoring. Judge onboarding by activation, not completion. Try before sign-up and permission timing already in 05-design-ui."
 added: 2027-01-01
 ---
 

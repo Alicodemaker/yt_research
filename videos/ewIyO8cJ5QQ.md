@@ -1,8 +1,8 @@
 ---
 title: "How I Edit Videos with AI Agents in Premiere Pro (Part 1)"
 link: https://www.youtube.com/watch?v=ewIyO8cJ5QQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Rough cut in an editable editor project over MCP, animatic before motion graphics. B-roll folder and reusable style were already there."
 added: 2027-01-01
 ---
 

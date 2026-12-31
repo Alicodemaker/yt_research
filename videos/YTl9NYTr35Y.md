@@ -1,8 +1,8 @@
 ---
 title: "I Found 4 Hidden Features in Claude Code"
 link: https://www.youtube.com/watch?v=YTl9NYTr35Y
-status: New
-note: ""
+status: Filed
+note: "Guide: 14-models-cost (limit resets, checked against the help page). Hidden feature flags (/limit-reset, /low-priority, resume warning, grace period) left out: experimental, can vanish"
 added: 2027-01-01
 ---
 

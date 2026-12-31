@@ -1,8 +1,8 @@
 ---
 title: "Floorplan: Finally Understand the Code Your AI Wrote"
 link: https://www.youtube.com/watch?v=MGnMmHcIEZE
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Added Floorplan (codebase map and health check) under AI tools and AI Skills."
 added: 2027-01-01
 ---
 

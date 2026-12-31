@@ -1,8 +1,8 @@
 ---
 title: "They Wouldn't Give Me an API, So I Took It Instead"
 link: https://www.youtube.com/watch?v=9WFBhUnXikQ
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Added Reverse API Engineer with its risks."
 added: 2027-01-01
 ---
 

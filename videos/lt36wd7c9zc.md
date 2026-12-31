@@ -1,8 +1,8 @@
 ---
 title: "I Tested Claude Code Alone vs Paraframe on My Real App (Same Model)"
 link: https://www.youtube.com/watch?v=lt36wd7c9zc
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 05-design-ui. Added Paraframe and how to hand a picked design to the coding agent."
 added: 2027-01-01
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "My Old Phone Now Monitors Claude, Codex & My Whole Desk (PhoneBox)"
 link: https://www.youtube.com/watch?v=uZkTjUIN3pw
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Added PhoneBox (old phone as agent and usage panel) with download and sign-in token warnings."
 added: 2027-01-01
 ---
 

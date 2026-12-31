@@ -1,8 +1,8 @@
 ---
 title: "The Declauding Situation"
 link: https://www.youtube.com/watch?v=4kmmmblCzY8
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment already covers the Claude Desktop device-check test. Nothing new added; the rest is opinion about Anthropic and its limits on model-training research (not web building)"
 added: 2027-01-01
 ---
 

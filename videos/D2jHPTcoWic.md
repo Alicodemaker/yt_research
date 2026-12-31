@@ -1,8 +1,8 @@
 ---
 title: "5 Questions Every Expert Web Designer Should Ask New Clients"
 link: https://www.youtube.com/watch?v=D2jHPTcoWic
-status: New
-note: ""
+status: Filed
+note: "Guide: 17-templates-checklists. Two discovery call questions added (how people will find the site; what went wrong with the last builder). Why now, success and dislikes were already there."
 added: 2026-12-31
 ---
 

@@ -29,6 +29,7 @@
 **How to grow it**
 - When Claude makes the same mistake 2–3 times, tell it: *"Add this to* *`CLAUDE.md`* *so it works next time on a fresh instance."*
 - **Make skills from real runs:** walk Claude through a task by hand until it works → *"Review what you did and create a skill."* → when it fails later → *"Update the skill so this doesn't happen again."*
+  - Give it one example you liked and one you disliked. Done when a smart intern could follow the skill without asking you anything (Garry Tan's test, as Nate Herk quotes it).
   - After a browser or computer-use task works, turn the click path into a skill, so Claude doesn't have to explore the site again. Watch the first runs on a new site (Nate Herk).
   - **Build order for a checking skill** (Ras Mic): take the follow-up you typed most often this week, say it in plain English, have Claude make it a skill, call it by hand on a new task, and only when the result is good enough give it a trigger. His chain, written in `AGENTS.md`: new-feature (worktree) → code-structure → evidence-driven-testing → before-and-after → PR (with unslop on the description) → greploop.
 - **When Claude gets it wrong, find the failed step before adding a rule** (Simon Scrapes; the loop is gather context → act → verify): it didn't know something → tell it where that information lives; it knew and did the wrong thing → fix the skill or prompt; it didn't notice → fix the check. Judge a new feature the same way: which step does it help, and is that step the one failing?
