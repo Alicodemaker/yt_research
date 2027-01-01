@@ -1,8 +1,8 @@
 ---
 title: "Copy any AI setup you see on YouTube with one Claude Code file"
 link: https://www.youtube.com/watch?v=2PLuCcF5FPI
-status: On hold
-note: "His skill file is on nimrodnagy.com (blocked here, free to join), so not read. This repo's yt-research skill already reads videos; the other tips (read the links first, untrusted links can inject prompts) are general"
+status: Filed
+note: "Guide: 02-project-memory-context, 02-ai-tools. Method for copying a setup from a video, and the skill listed under AI Skills. The skill file needs a free member login, so it was not read"
 added: 2027-01-01
 ---
 
