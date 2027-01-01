@@ -3,11 +3,11 @@
 > 🎯 **Goal:** know what users do, catch errors before they report them, and keep them coming back.
 **Before launch checklist**
 - [ ] **A website:** run the Site-launch check (prompt) (toggle 17) and fix until it says go; run it again after the domain move
-- [ ] Favicon, own 404 page, thank-you page, no broken links or test text, Search Console with the sitemap, a way to roll back and a backup
+- [ ] Favicon, own 404 page, thank-you page, no broken links or test text, Search Console with the sitemap, a way to roll back and a backup. Broken links: `npx linkinator <url> --recurse` (free, no account; tested 2027-01-01) lists every dead link. Done when no link on your own site is dead and you have opened any flagged outside link by hand (some sites, and a cloud session's network rules, block the checker).
 - [ ] PostHog analytics with the key events (signup, onboarding done, the main action)
 - [ ] Sentry error tracking (send a test error to check it works)
 - [ ] Emails: welcome, a nudge after 7 inactive days, a few feature-tip emails over the first 2 weeks (Loops or Resend) Add them from day one, not later, and link the feedback board in settings and in the welcome email (Chris regretted adding both late).
-- [ ] Feedback board with upvotes, easy to find inside the app Add it from day one.
+- [ ] Feedback board with upvotes, easy to find inside the app Add it from day one. You don't need a tool: Claude can build a form with one vote per signed-in user on your own D1 database (ours), with spam protection and a way to hide posts.
 - [ ] Google + Apple sign-in (Raroque's signups went from 40–60% to about 100% after adding them)
 - [ ] Legal pages, and consent before any non-essential cookie or similar tracking (toggle 18; you're in the EU, so GDPR applies). Cookieless analytics still needs a privacy text. Reviewed by a human
 - [ ] SEO basics: titles, meta descriptions, OG images, sitemap, robots.txt

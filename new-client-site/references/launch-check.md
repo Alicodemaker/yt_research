@@ -4,7 +4,7 @@ Site: [URL]. Client's lead address: [email]. Old site, if there is one: [URL].
 
 Check each point on the whole site:
 1. Forms: each one stores the lead in the database, the owner mail goes to the client's address (not mine) and arrives, the visitor mail arrives, and both come from the client's own domain.
-2. Content: broken links, typos, test or sample text, stock or AI faces shown as staff, links to a preview or staging address.
+2. Content: broken links (run `npx linkinator <url> --recurse`), typos, test or sample text, stock or AI faces shown as staff, links to a preview or staging address.
 3. Pages: favicon, own 404 page (open a made-up address), thank-you page, legal pages, share preview (image, title, description).
 4. Search: public pages can be indexed; thank-you, internal and other utility pages are noindex; Search Console is set up and the sitemap submitted.
 5. Old site: every old address still works or redirects.

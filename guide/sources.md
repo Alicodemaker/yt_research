@@ -39,7 +39,7 @@ Official sources behind the guide. They outrank YouTube. A source last checked m
 - SSL/TLS: "Cloudflare strongly recommends using Full or Full (strict)". ([SSL modes](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/))
 - API: the Global API key is "legacy": "When possible, use API tokens instead". ([keys](https://developers.cloudflare.com/fundamentals/api/get-started/keys/))
 - Access: a Zero Trust Free plan exists. The setup docs don't state its user limit. ([setup](https://developers.cloudflare.com/cloudflare-one/setup/))
-- Web Analytics: "free, privacy-first". What it says about cookies and personal data: see the row "Cloudflare Web Analytics: cookies & IP". ([about](https://developers.cloudflare.com/web-analytics/about/))
+- Web Analytics: "free, privacy-first". What it says about cookies and personal data: see the row "Cloudflare Web Analytics: cookies & IP". ([about](https://developers.cloudflare.com/web-analytics/about/)) The version turned on by default leaves out EU visitors; change it in the dashboard ([blog](https://blog.cloudflare.com/the-rum-diaries-enabling-web-analytics-by-default), read 2027-01-01).
 
 ## Astro: Actions & set:html
 

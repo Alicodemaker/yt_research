@@ -13,7 +13,7 @@
   1. Never build on main. Every task starts in its own git worktree off origin/main.
   2. Before coding: restate the task, the files you'll touch and the acceptance criteria.
   3. Deliver only what was asked. No extra refactors, cleanups or features. Don't build for hypothetical future needs.
-  4. Before saying done: run typecheck, lint and tests, and check the UI in Chrome on desktop and mobile with no console errors.
+  4. Before saying done: run typecheck, lint and tests, and check the UI on desktop and mobile with no console errors: in Chrome on the PC, with playwright-cli in a cloud session.
   5. Report exactly which checks passed, failed or were not run. Never claim completion without evidence.
   6. Open a PR with before/after screenshots and the rollback plan, then run greploop (max 2 rounds; skip on docs/content PRs) and merge only when the whole gate passes: CI green, fresh review, security checks, Greptile 5/5 with no open comments, preview checked. Ask me in one sentence before anything that can't be undone.
   7. At the end of a session, append to docs/project-log.md: what was asked, what was decided and why, what shipped.
@@ -180,7 +180,7 @@
 
   Check each point on the whole site:
   1. Forms: each one stores the lead in the database, the owner mail goes to the client's address (not mine) and arrives, the visitor mail arrives, and both come from the client's own domain.
-  2. Content: broken links, typos, test or sample text, stock or AI faces shown as staff, links to a preview or staging address.
+  2. Content: broken links (run `npx linkinator <url> --recurse`), typos, test or sample text, stock or AI faces shown as staff, links to a preview or staging address.
   3. Pages: favicon, own 404 page (open a made-up address), thank-you page, legal pages, share preview (image, title, description).
   4. Search: public pages can be indexed; thank-you, internal and other utility pages are noindex; Search Console is set up and the sitemap submitted.
   5. Old site: every old address still works or redirects.
