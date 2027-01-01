@@ -2,7 +2,7 @@
 title: "I Tested the First \"Design Taste\" Model (It Actually Gets UX)"
 link: https://www.youtube.com/watch?v=jTc7a5_NPuw
 status: Filed
-note: "Guide: 05-design-ui, 02-ai-tools. Give a design tool the product, not just its URL. Juice design model sent to AI tools (tryjuice.ai blocked, not read)."
+note: "Guide: 05-design-ui, 02-ai-tools. Give a design tool the product, not just its URL. Juice design model in AI tools, checked on its own site."
 added: 2027-01-01
 ---
 
