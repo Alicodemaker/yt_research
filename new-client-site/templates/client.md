@@ -137,7 +137,7 @@ Answer:
 Source:
 
 ### Is SEO/marketing bought?
-*needed to start*
+*needed to start* · form field `traffic` says how people should find the site and who does the marketing; whether they buy it from you is settled on the call
 Example: No.
 
 Answer:

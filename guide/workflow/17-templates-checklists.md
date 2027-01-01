@@ -149,7 +149,7 @@
 
   - **Their example, "Web traffic report – GA4":** problem: pulling basic traffic data meant configuring reports across views by hand. Inputs: date range (last 30 days), comparison period (previous 30 days), property, metrics focus (traffic, conversions, bounce rate). Deliverables: traffic summary, period-over-period comparison, top pages and sources, growth signals and areas to improve. Savings: 2–3 hours → about 5 minutes per report (their figures, not checked).
 - ▸ 📄 Client intake (form for the client + call questions)
-  Use it on every client project (toggle 13, step 1): send the link with your first contact. The form is `docs/client-intake/index.html` (English and Danish; add `#da` or `#en` to the link). It asks only what the website uses. The form and questions are ours, built from Rino's two exercise projects. Done when a test answer with a photo has reached your e-mail, and the folder holds the transcript and the client's answers.
+  Use it on every client project (toggle 13, step 1): send the link with your first contact. The form is `docs/client-intake/index.html` (English and Danish; add `#da` or `#en` to the link). It asks only what the website and your offer use. The answer about an earlier website (`previous`) is a private note for the call and your offer: keep it out of `client.md` and off the site. The form and questions are ours, built from Rino's two exercise projects. Done when a test answer with a photo has reached your e-mail, and the folder holds the transcript and the client's answers.
   - **Set up once (free; the form needs a host that can send it):** (1) make a free Netlify account; (2) drag the `client-intake` folder onto [app.netlify.com/drop](https://app.netlify.com/drop); (3) on the site, open Forms, enable form detection, and deploy the folder again; (4) under Forms, add an email notification with your own address; (5) send a test with a photo and check the answer and the file arrive, and repeat it after any new deploy. If an answer is missing, look in the spam list under Forms. Netlify's docs: form requests are limited to 8 MB, one file per field (the page shrinks up to 8 photos to fit).
   - **As a Claude artifact it is a preview only:** it cannot send, so it offers the text to copy.
   - **Client data:** answers are stored in your Netlify account. Delete them when the project ends, and say in your privacy text that you use Netlify.
@@ -169,6 +169,7 @@
   12. How will people find the site (search, social, ads, referrals), and who does the marketing?
   13. If you had a website builder or agency before: what went wrong, and why not them again?
   ```
+  - **12 and 13** are also in the form: if they are answered there, ask about the answer instead of asking again.
   - **12:** ask it even of clients who only want a site (Jeffrey, Lytbox). If they haven't thought about it, say plainly that a site alone won't bring customers, and offer what you can do. If they have a marketing person or agency, ask to work with them.
   - **13:** the answer shows what to avoid and which worries to answer before you quote (Jeffrey).
 - ▸ 📄 Site-launch check (prompt)
