@@ -1,8 +1,8 @@
 ---
 title: "I investigated 43 open source Github repos that print $$$"
 link: https://www.youtube.com/watch?v=Vp_4em-d7SE
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 13-client-website-playbook, 19-marketing-traffic. 15 repos added, 6 already listed, 22 out of scope; outreach, lead reply, review survey, win-back and QR tracking steps. Prices and figures left out."
 added: 2027-01-01
 ---
 

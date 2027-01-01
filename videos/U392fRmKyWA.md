@@ -1,8 +1,8 @@
 ---
 title: "Meet Onlook - The Cursor for Designers & PMs"
 link: https://www.youtube.com/watch?v=U392fRmKyWA
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools already lists Onlook and 05-design-ui already says to point at the exact element; nothing new added. The video (Aug 2025) shows the older web builder with built-in publishing; the README now describes a desktop app. Shadcnblocks templates link in the description not opened (host blocked)."
 added: 2027-01-01
 ---
 
