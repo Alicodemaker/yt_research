@@ -2,7 +2,7 @@
 title: "How we cut our agent loop costs by 90%"
 link: https://www.youtube.com/watch?v=Til3_L_Wbag
 status: Filed
-note: "Guide: 14-models-cost (fresh session per scheduled run plus a small state file; scheduled tasks no longer described as re-sending the chat; compacting does not keep a loop small). His article and T3 Code mod (agent-native.com) were blocked; cost figures not used"
+note: "Guide: 14-models-cost (fresh session per scheduled run plus a small state file; scheduled tasks no longer described as re-sending the chat; compacting does not keep a loop small). The article is under text and the T3 Code mod under AI tools (Agent-Native); yearly cost figures not used"
 added: 2027-01-01
 ---
 

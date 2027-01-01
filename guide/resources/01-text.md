@@ -1,6 +1,16 @@
 # Text
 
 - ▸ guides
+  - ▸ [**The hidden cost of agentic loops**](https://www.agent-native.com/articles/the-hidden-cost-of-agentic-loops/) (Steve Sewell, Builder.io, 30 December 2026)
+    - Everyday coding: **leave the defaults alone**. Claude Code is built for one big job in one chat.
+    - A short loop (watching one pull request until its checks pass): **keep the conversation**, e.g. `/loop 30m check CI on this PR until it passes`. While the chat is cached this can be the cheapest option.
+    - A loop that runs for days: **a scheduled task with a fresh session and two files**, `thread-instructions.md` (the job, how, when to stop) and `thread-state.md` (what is open, what the next run needs, under 10 lines).
+    - Starting fresh without a good handoff: **don't**. Three loops switched to fresh runs each cost more per run, because Claude had to look everything up again.
+    - The agent searches a long history file for what is still open: **give it only the latest list**. Working out where to look then cost 68% less, with the same right answers in all 42 tries.
+    - Writing the handoff: **name what to keep** (exact cause, fixes ruled out, the test that proves it). "Give me a short summary" lost important details.
+    - Setting a very low auto-compact limit: **not globally**. At 75k tokens Codex compacted ten times in seven minutes.
+    - Waking an agent only to keep the cache warm: **don't**. At one check every half hour, 48 reads a day of an old log cost more than writing it again once.
+    - In Claude Code Desktop: **Code → Scheduled → New task → Local**, pick the folder with the two files and paste the prompt.
   - ▸ [**Why I chose Pages CMS (and not WordPress) for my blog**](https://www.davefoy.com/blog/choosing-a-cms/) (Dave Foy, 13 November 2026)
     - Picking a CMS for a client site: **ask "which parts does someone actually need to edit?"**, not "which CMS?". On this site only the blog needed an editing screen.
     - Repeated structured content that only you update (a tools list): **use Astro content collections with no CMS**. Each item is a small text file with fields, a template lays them out, and the AI adds new items.
