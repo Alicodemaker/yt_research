@@ -1,8 +1,8 @@
 ---
 title: "I wish I used AI Skills Sooner (and the top 10 you'll actually use)"
 link: https://www.youtube.com/watch?v=rJpuT2Twi2Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 18-security-privacy-accessibility. Used: new skill entries (Trail of Bits, Expo, Vercel agent skills, Claudeception, Token Optimizer). superpowers, skill-creator, context7, ECC and humanizer were already listed."
 added: 2027-01-02
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Why I Build Native Apps with AI (Not Web Apps)"
 link: https://www.youtube.com/watch?v=4eGh7JGPm9M
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents, 12-ai-features-inside-your-apps, 16-where-the-creators-disagree. Own subscription in a personal app via ACP; VMs or a second computer for UI tests; end-to-end over unit tests."
 added: 2027-01-02
 ---
 

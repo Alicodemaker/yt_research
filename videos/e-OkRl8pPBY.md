@@ -1,8 +1,8 @@
 ---
 title: "How to Get Ahead of AI in 2027 (10 Hard Truths)"
 link: https://www.youtube.com/watch?v=e-OkRl8pPBY
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 19-marketing-traffic. Used: record your screen to teach the agent, ask what would help it know you, one hub for connectors; free software for emails (19)."
 added: 2027-01-01
 ---
 

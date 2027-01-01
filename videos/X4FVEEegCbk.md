@@ -1,8 +1,8 @@
 ---
 title: "Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know"
 link: https://www.youtube.com/watch?v=X4FVEEegCbk
-status: New
-note: ""
+status: Filed
+note: "Guide: 12-ai-features-inside-your-apps. Used: which knowledge goes in a skill, MCP, RAG or memory."
 added: 2027-01-02
 ---
 

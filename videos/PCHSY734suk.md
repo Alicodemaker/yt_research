@@ -1,8 +1,8 @@
 ---
 title: "How to Build an PROFITABLE AI App in 2027 (beginner friendly / real prompts / with AI)"
 link: https://www.youtube.com/watch?v=PCHSY734suk
-status: New
-note: ""
+status: Filed
+note: "Guide: 04-planning-specs, 08-testing-verification, 10-ship-deploy, 16-where-the-creators-disagree. Apple submission checklist (10), native vs Expo (16). Idea, paywall and marketing points were already in 03, 11 and 19."
 added: 2027-01-01
 ---
 

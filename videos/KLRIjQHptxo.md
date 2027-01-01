@@ -1,8 +1,8 @@
 ---
 title: "Stop Building AI Agents. One Folder Helped Me Make $753,000 in 3 Months"
 link: https://www.youtube.com/watch?v=KLRIjQHptxo
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 16-where-the-creators-disagree, 02-ai-tools. Used: one agent and a folder structure, ICM Architect skill (entry in AI tools)."
 added: 2027-01-01
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "How to Actually Build Claude Skills like a Pro"
 link: https://www.youtube.com/watch?v=rjtZv2eXeR4
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 02-project-memory-context. Used: one small skill per job, build from a run done in chat, reference files per step, subagents for research and connectors, options at human steps, eval with skill-creator, self-improvement rule. Pointer in toggle 2."
 added: 2027-01-02
 ---
 

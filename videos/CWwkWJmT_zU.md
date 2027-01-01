@@ -1,8 +1,8 @@
 ---
 title: "The BEST Way To Start a Project (Better-T-Stack)"
 link: https://www.youtube.com/watch?v=CWwkWJmT_zU
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack. Better-T-Stack was already covered; no change."
 added: 2027-01-02
 ---
 

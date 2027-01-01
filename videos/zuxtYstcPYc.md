@@ -1,8 +1,8 @@
 ---
 title: "I Made an Animated Video on My Phone: FREE vs PRO… The Catch Surprised Me (Antigravity Mobile)"
 link: https://www.youtube.com/watch?v=zuxtYstcPYc
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Added making a short animation from a phone (blocked downloads, Drive access)."
 added: 2027-01-01
 ---
 

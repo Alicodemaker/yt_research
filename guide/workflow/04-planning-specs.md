@@ -47,6 +47,10 @@
   ```javascript
   Review the plan in docs/ and its roadmap, and start on phase 1. Stop after phase 1 and show me the proof that it works.
   ```
+  A new app: get the files written before any code (adapted from Takashi Murakami's folder prompt; the same app built from files was far better than from a one-line idea). You read the files, then build one phase at a time:
+  ```javascript
+  /grill-with-docs I want to build [app] on my own. The one thing mine does that others don't: [...]. Don't write code yet. Ask me one question at a time, suggest an answer for each, and tell me if I ask for something version 1 doesn't need. Then write docs/PRD.md (what, for whom, every screen, price and trial, version 1 and later), docs/MILESTONES.md (phases with boxes to tick and how we know each is done; phase 1 is the smallest releasable version), docs/ARCHITECTURE.md, docs/DESIGN.md (colours, two fonts, one card, one button, spacing) and short rules in AGENTS.md. Stop when the files are written.
+  ```
 - ▸ ⚠️ Pitfalls
   - Letting Claude decide UI and architecture by not mentioning them. You end up with a product you're not excited about.
   - No "not doing" section. Review the diff for missing work *and* for extra work nobody asked for.

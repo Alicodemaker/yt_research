@@ -1,8 +1,8 @@
 ---
 title: "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr"
 link: https://www.youtube.com/watch?v=XZcVa0TcgEE
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Used: GPT-Live Screen Agent and its steer skill."
 added: 2027-01-01
 ---
 

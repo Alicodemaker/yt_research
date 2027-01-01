@@ -1,8 +1,8 @@
 ---
 title: "Claude Skills That Embarrass SaaS Companies"
 link: https://www.youtube.com/watch?v=72oyrCeEgv4
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Used: Cap, Open Design, OpenReply (with the three-question test for replacing paid tools), Documenso. HyperFrames, Twenty and Chatwoot were already there. Concat (video editor), PhotoCraft and ZernFlow left out."
 added: 2027-01-01
 ---
 

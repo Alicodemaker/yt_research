@@ -1,8 +1,8 @@
 ---
 title: "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations"
 link: https://www.youtube.com/watch?v=7Y656bMpANs
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 02-ai-tools. Added MCP for Blender and react-three-rapier under 3D objects; Lemo-Opuscar and video-shotcraft were already in 02-ai-tools."
 added: 2027-01-02
 ---
 

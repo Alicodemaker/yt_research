@@ -1,8 +1,8 @@
 ---
 title: "Everything I Learned in College Is Useless Now. Learn This Instead."
 link: https://www.youtube.com/watch?v=EJ5lzKo0sGk
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 10-ship-deploy, 11-launch-monitoring. Used: design limits up front, self-hosted CI runners, agent-readable logs."
 added: 2027-01-01
 ---
 

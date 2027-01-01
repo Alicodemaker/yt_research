@@ -1,8 +1,8 @@
 ---
 title: "Most AI Multi-Agent Systems Are Just for Show. Here’s a Cheaper Way"
 link: https://www.youtube.com/watch?v=-I-JKNYVhEo
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 16-where-the-creators-disagree. Used: folder-as-roles (business file, role folders, results folder), when to build a bigger system. Token cost of multi-agent already in 07."
 added: 2027-01-02
 ---
 

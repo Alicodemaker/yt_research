@@ -1,8 +1,8 @@
 ---
 title: "Top 10 Repos to Start Your 2027 Local AI Arc"
 link: https://www.youtube.com/watch?v=_CGNtui_HD0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Used: Strata only (local models for Claude Code, watch). The other nine repos are unrelated to building sites or early alphas."
 added: 2027-01-01
 ---
 

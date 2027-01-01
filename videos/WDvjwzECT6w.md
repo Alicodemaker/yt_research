@@ -1,8 +1,8 @@
 ---
 title: "My Development Workflow: How I Program with AI"
 link: https://www.youtube.com/watch?v=WDvjwzECT6w
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context, 10-ship-deploy. Confirms shared AGENTS.md, agent-run deploys and log checks; no change."
 added: 2027-01-02
 ---
 

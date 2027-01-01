@@ -1,8 +1,8 @@
 ---
 title: "AI Agents: The Most Valuable Skill You Can Learn in 2027 (Full Course)"
 link: https://www.youtube.com/watch?v=5p-sq8v3OXw
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-project-memory-context. Used: one top folder with @ tags, memory file for corrections, one hub for connectors. Rest confirms 02 and 07. Long video: first two thirds read, rest searched."
 added: 2027-01-02
 ---
 

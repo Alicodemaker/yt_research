@@ -1,8 +1,8 @@
 ---
 title: "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)"
 link: https://www.youtube.com/watch?v=exDMmwHpd7Q
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Added editing in a chat with references, a paper storyboard and three motion rules."
 added: 2027-01-02
 ---
 

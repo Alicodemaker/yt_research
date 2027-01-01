@@ -1,8 +1,8 @@
 ---
 title: "Skills vs. Subagents: How AI Coding Agents Divide Work"
 link: https://www.youtube.com/watch?v=Ui3NfHhkhZI
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents. Confirms the existing skill or subagent guidance; no change."
 added: 2027-01-02
 ---
 

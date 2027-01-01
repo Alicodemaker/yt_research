@@ -1,8 +1,8 @@
 ---
 title: "Building with AI Agents the right way! ft. T3 Code"
 link: https://www.youtube.com/watch?v=cDg6VmrpETs
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 02-ai-tools. VPS set up by the agent for T3 Code (01); delegation, hidden secret fields, auto-resume (02-ai-tools)."
 added: 2027-01-02
 ---
 

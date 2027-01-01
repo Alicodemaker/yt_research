@@ -1,8 +1,8 @@
 ---
 title: "T3 Code's Orchestrator V2: What You Need to Know"
 link: https://www.youtube.com/watch?v=fJwhaC_Fn-8
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. T3 Code Orchestrator V2: delegation, handoffs, schedules, webhooks (nightly at the time of the video)."
 added: 2027-01-02
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Claude Code Writes the Code... Theo's Skills Ship It"
 link: https://www.youtube.com/watch?v=GGrvSnpPTGo
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Order for trying tstack: file-pr and babysit-pr first, then full stop, full send last."
 added: 2027-01-02
 ---
 

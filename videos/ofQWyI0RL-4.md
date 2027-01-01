@@ -1,8 +1,8 @@
 ---
 title: "Why I Use Pi and T3 Code Instead of Hermes"
 link: https://www.youtube.com/watch?v=ofQWyI0RL-4
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools, 16-where-the-creators-disagree. Pi inside T3 Code; view that small models should stay away from production code."
 added: 2027-01-02
 ---
 

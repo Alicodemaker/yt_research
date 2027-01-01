@@ -1,8 +1,8 @@
 ---
 title: "How I Make My Videos"
 link: https://www.youtube.com/watch?v=BlSCtaANr9o
-status: New
-note: ""
+status: Filed
+note: "Guide: 19-marketing-traffic. Confirms title and thumbnail before the script; the rest is studio gear and editing habits, not used."
 added: 2027-01-01
 ---
 

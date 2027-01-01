@@ -1,8 +1,8 @@
 ---
 title: "Updated Essential AI Skills For 2026"
 link: https://www.youtube.com/watch?v=tu4rU4YD1Jk
-status: New
-note: ""
+status: Filed
+note: "Guide: 07-building-with-agents. General AI skills roadmap (prompting, tools, agents, AI coding); nothing new for the guide."
 added: 2027-01-02
 ---
 

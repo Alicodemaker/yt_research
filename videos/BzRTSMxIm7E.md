@@ -1,8 +1,8 @@
 ---
 title: "Use Claude Skills Better Than 99% of Web Designers"
 link: https://www.youtube.com/watch?v=BzRTSMxIm7E
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 02-ai-tools. Added the MotionSites skill that starts from a finished design."
 added: 2027-01-02
 ---
 

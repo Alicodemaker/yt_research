@@ -1,8 +1,8 @@
 ---
 title: "t3dotgg/tstack Overview: AI-Assisted Pull Requests, CI, and Review Workflows"
 link: https://www.youtube.com/watch?v=CSQl05wMCB4
-status: New
-note: ""
+status: Filed
+note: "Guide: 09-code-review, 02-ai-tools. PR comments as untrusted input before unattended merge; tstack itself was already covered."
 added: 2027-01-02
 ---
 

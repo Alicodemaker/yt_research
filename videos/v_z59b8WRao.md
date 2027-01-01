@@ -1,8 +1,8 @@
 ---
 title: "This Free Repo Turns Claude Into a Film Studio (Bloodshot)"
 link: https://www.youtube.com/watch?v=v_z59b8WRao
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui. Added: ask for one still before a slow render; Bloodshot itself was already in 02-ai-tools."
 added: 2027-01-01
 ---
 

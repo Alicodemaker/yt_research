@@ -1,8 +1,8 @@
 ---
 title: "Insane GitHub Repos To Actually 10x Claude Video Editing"
 link: https://www.youtube.com/watch?v=oTWUyW_bR-g
-status: New
-note: ""
+status: Filed
+note: "Guide: 05-design-ui, 19-marketing-traffic, 02-ai-tools. Added reanimate, rossark-motion and the launch/demo film tools (entries in AI tools)."
 added: 2027-01-02
 ---
 

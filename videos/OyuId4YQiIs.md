@@ -1,8 +1,8 @@
 ---
 title: "OpenCode 2.0: Biggest Update Ever (Free + Local Models)"
 link: https://www.youtube.com/watch?v=OyuId4YQiIs
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. OpenCode 2.0 entry: shared sessions, background agents, local models, permissions."
 added: 2027-01-02
 ---
 

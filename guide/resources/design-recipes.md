@@ -59,6 +59,23 @@ Source: [Chip, five shaders zero code](https://madebychip.com/five-shaders-zero-
 - Photos in menus and next to product names, so visitors know what each name is.
 - Doodles, stickers (star shapes with rounded points, a quirky display font, an offset shadow at full opacity), slow parallax in wide margins.
 
+## Trends for 2027 (Self-Made Web Designer, Chris Misterek; his verdicts, not tested)
+
+Inspiration only: toggle 5 and the house rules still win. "Green" = fine on client work, "yellow" = full strength on your own portfolio, toned down for a client.
+
+- **Menu as a moment** (green): plan the navigation with the design: a fly-out, an unusual layout or a planned hover per link. It still has to work as a menu.
+- **The page as a place** (yellow): a room you explore instead of stacked sections. For a client: give one section depth (blurred background, slightly different scroll speeds).
+- **The owner on the page** (yellow): a 3D avatar. For a client: a few photos with the same position and light where only the pose or expression changes, swapped on hover or scroll.
+- **Off-grid layout** (green): images orbit or shift around the headline. Keep plenty of white space so the eye still lands on the text.
+- **Monospace as the main font** (green, best for technical brands): keep it large with generous line spacing and not for long articles. Free on Google Fonts: JetBrains Mono, Fragment Mono, Anonymous Pro. (Ours: it counts as one of your two families; as small decoration it is an AI tell, toggle 5.)
+- **The whole colour wheel** (green): many colours paced evenly. For a client: keep the neutrals and let one section show them. (However, toggle 5 keeps one accent for what people click, so the risk is buttons drowning; style only.)
+- **Trinkets** (yellow-green): a few small objects or characters that react on hover. For a client: icons in unusual places or one small 3D object to play with.
+- **Impossible nature** (green, mostly health and nature brands): believable but unreal landscapes. (Ours: never in place of photos of the client's real work, toggle 5.)
+- **Made by hand** (yellow): paper, riso and hand-drawn looks in 2 or 3 colours. The light version, grain on one card or element, fits most sites.
+- **Old meets new** (yellow): classical art next to modern components; he says it is already overdone, above all the touching-hands picture.
+- **Chrome** (yellow, music or streetwear brands): liquid-metal type or one shiny 3D object.
+- **Old desktop helper** (yellow): a Windows-XP-style guide character. Visitors with a task find it in the way; keep it to a portfolio or the 404 page.
+
 ## Effect styles (decorative; for cards, stickers, illustrations)
 
 - Clay: a desaturated colour with two inner shadows (light top-right, dark bottom-left) and a drop shadow; good for isometric illustrations.

@@ -1,8 +1,8 @@
 ---
 title: "Breaking down my current tech stack"
 link: https://www.youtube.com/watch?v=3c4UyGRBnmM
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-architecture-your-default-stack, 16-where-the-creators-disagree. Stripe sync function, config in the repo; Turnstile disagreement. Stack otherwise matches. Video from Aug 2025."
 added: 2027-01-02
 ---
 

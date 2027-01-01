@@ -1,8 +1,8 @@
 ---
 title: "I Tried 100+ AI Tools. These 10 Are the Best"
 link: https://www.youtube.com/watch?v=aMql0YbZzY0
-status: New
-note: ""
+status: Filed
+note: "Guide: 02-ai-tools. Used: Ollama, whisper.cpp. T3 Code, Tailscale, Drizzle and OpenCode were already covered. CLIProxyAPI and CamouCat left out (break provider or site terms); Paperclip left out (he stopped using it)."
 added: 2027-01-01
 ---
 
