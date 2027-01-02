@@ -68,7 +68,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **OpenMausBot** ([link](https://github.com/milind-soni/OpenMausBot)): open-source team of AI bots in a chat app, a Grok Bot alternative. Not now: a similar tool is already listed. From: Vp_4em-d7SE.
 - **Runnable** (link not found): agent that takes an idea and delivers a finished result, also on a schedule. Not now: sponsor, paid. From: oTWUyW_bR-g.
 - **Genspark** (link not found): all-in-one online agent with free starter credits. Not now: sponsor; video judged weak. From: xXS83RALMtc.
-- **Chrome DevTools MCP** (link not found): Google Chrome server that lets an agent drive and inspect a browser. Not now: named in the guide but had no tool entry; Playwright is listed. From: 5p-sq8v3OXw.
 - **Skydive** ([link](https://x.com/OpenAI/status/2132557293476823050), not opened): OpenAI's voice assistant that watches your screen and controls the mouse. Not now: desktop control; open copies are listed. From: e-OkRl8pPBY, _CGNtui_HD0.
 
 ## App and site builders, design
@@ -111,7 +110,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Autumn** (link not found): payments layer on top of Stripe set up in one config file. Not now: not tested; plain Stripe is in the guide. From: 3c4UyGRBnmM.
 - **Polar** (link not found): payments service built for developers. Not now: not tested. From: 3c4UyGRBnmM.
 - **OpenAuth** (link not found): open-source login server. Not now: not our stack. From: 3c4UyGRBnmM.
-- **Plausible** (link not found): simple open-source website analytics. Not now: named in the guide but had no tool entry. From: 3c4UyGRBnmM.
 - **hCaptcha** (link not found): bot check for forms, an alternative to Turnstile. Not now: paid above the free level; toggle 16 covers the choice. From: 3c4UyGRBnmM.
 - **Vercel BotID** (link not found): bot check for apps hosted on Vercel. Not now: only works on Vercel. From: 3c4UyGRBnmM.
 - **Arcjet** (link not found): bot detection, rate limits and email checks in code. Not now: sponsor and the creator's investment. From: 3c4UyGRBnmM.
@@ -157,7 +155,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 
 ## Marketing, traffic and sales
 
-- **ZernFlow** ([link](https://github.com/zernio-dev/zernflow)): open ManyChat alternative: chat flows for Instagram, WhatsApp and more. Not now: filed as left out with the video tools; can bring leads. From: 72oyrCeEgv4.
 - **Rankspot** (link not found): SEO and AI search tool that your agent runs. Not now: sponsor or own product, paid. From: 72oyrCeEgv4, ukwOLRPfm-c.
 - **Surfer SEO** (link not found): helps write content that ranks in search. Not now: paid; only named. From: tu4rU4YD1Jk.
 - **Jasper** (link not found): AI writing tool for marketing. Not now: paid; only named. From: tu4rU4YD1Jk.
@@ -174,7 +171,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Applyra** ([link](https://applyra.io/)): keyword research for the app stores. Not now: paid, phone apps. From: PCHSY734suk.
 - **ScreensDesign** ([link](https://screensdesign.com)): recordings of real app screens. Not now: Mobbin is already listed. From: PCHSY734suk.
 - **RevenueCat** ([link](https://www.revenuecat.com)): handles app subscriptions and paywalls. Not now: phone apps only. From: PCHSY734suk.
-- **PostHog** ([link](https://posthog.com)): product analytics: what users do in your app. Not now: named in the guide but had no tool entry. From: PCHSY734suk.
 - **DataFast** ([link](https://DataFa.st)): website analytics tied to revenue (creator's own). Not now: paid. From: hRAxPjo0TR0.
 - **Meta Ads connector** (link not found): Meta's official connection so an agent can work with your ad account. Not now: it can spend money and change live ads, so read its docs first. From: 5p-sq8v3OXw.
 - **Narrate Social** (link not found): the guest's own agent that scrapes platforms and drafts posts with images. Not now: their own product, not reviewed; scraping can break a platform's terms. From: aMql0YbZzY0.
@@ -220,7 +216,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Dify** ([link](https://github.com/langgenius/dify)): visual builder for AI apps and workflows. Not now: not about websites, web apps or traffic then; n8n is covered. From: Vp_4em-d7SE.
 - **Presenton** ([link](https://github.com/presenton/presenton)): makes slide decks with AI on your own server. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
 - **Paperless-ngx** ([link](https://github.com/paperless-ngx/paperless-ngx)): scans and archives paper documents, searchable. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
-- **Invoice Ninja** ([link](https://github.com/invoiceninja/invoiceninja)): invoices, quotes and payments. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
 - **Frappe HR** ([link](https://github.com/frappe/hrms)): HR and payroll system. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
 - **InvenTree** ([link](https://github.com/inventree/InvenTree)): stock and parts tracking. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
 - **Traccar** ([link](https://github.com/traccar/traccar)): GPS tracking for vehicles. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
