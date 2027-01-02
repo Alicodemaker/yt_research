@@ -334,7 +334,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **local.ai registry** (link not checked; the name as heard): registry where people list their hardware and setups for running models. Not now: only for local models. From: G_vzZ07UW8E.
 - **Quadrillion** ([link](https://quadrillion.ai), not opened: blocked): research chat with free GPU time while it launches, mentioned by a caller. Not now: ML research, not sites. From: JmGhJ97kgww, bIiczh79rmY.
 - **Omarchy** ([link](https://github.com/basecamp/omarchy)): MIT Linux setup by DHH that the creator runs agents on. Not now: you use Android, Windows and cloud sessions. From: rI0gtGvtdKY, QPWLDkHJyQc.
-- **Artificial Analysis** ([link](https://artificialanalysis.ai), not opened): site that compares AI models on benchmarks, price and speed. Not now: toggle 14 says to compare on your own prompts. From: c9l0CYY1v6w, sUddxdQqeNc.
 - **AI hardware: Intel Arc B70, Nvidia RTX 3090, Nvidia DGX Spark, AWS Trainium** (links not opened): graphics cards, a desktop box and cloud chips for running models. Not now: paid hardware, only for running your own models. From: G_vzZ07UW8E, sUddxdQqeNc, c9l0CYY1v6w, JmGhJ97kgww.
 
 ## Other small or desktop-app kits

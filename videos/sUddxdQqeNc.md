@@ -2,7 +2,7 @@
 title: "How to stay ahead in AI at lower costs."
 link: https://www.youtube.com/watch?v=sUddxdQqeNc
 status: Filed
-note: "Guide: 09-code-review, 16-where-the-creators-disagree, 06-tools-not-used-yet. Used: shrink a huge diff, cheap model first, KittyLitter, Local Studio, This Is Local AI. Also listed: Artificial Analysis, AI hardware."
+note: "Guide: 09-code-review, 16-where-the-creators-disagree, 02-ai-tools, 06-tools-not-used-yet. Used: shrink a huge diff, cheap model first, KittyLitter, Local Studio, This Is Local AI. Also listed: Artificial Analysis (02-ai-tools), AI hardware."
 added: 2027-01-02
 ---
 
