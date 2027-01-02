@@ -54,7 +54,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] `/.well-known/security.txt` with Contact + Expires (< 1 year) ([RFC 9116](../sources.md#rfc-9116-securitytxt))
 **Forms & input** ([Actions](../sources.md#astro-actions--sethtml) · [checkOrigin](../sources.md#astro-security-config-checkorigin-csp) · [Turnstile](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Validate on the server with Astro Actions (Zod)
-- [ ] Turnstile on public forms, verified server-side with Siteverify
+- [ ] Turnstile on public forms, with the widget visible (ours; why: [toggle 16](16-where-the-creators-disagree.md), "Turnstile on every public form?"), verified server-side with Siteverify
 - [ ] Rate-limit form and login paths (Free plan: path-based rules)
 - [ ] Public form endpoint hardened: a body-size limit (about 2 KB), only the exact fields you expect, a second rate limit per (hashed) email address, the same neutral "request received" reply for new and known addresses, cheap checks first so only clean requests reach the database and email ([Flavio Copes](https://flaviocopes.com/harden-public-form-endpoint/))
 - [ ] `security.checkOrigin` stays on; JSON endpoints get their own origin check
