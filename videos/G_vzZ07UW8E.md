@@ -1,8 +1,8 @@
 ---
 title: "How I make Money with AI Agents"
 link: https://www.youtube.com/watch?v=G_vzZ07UW8E
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility, 06-tools-not-used-yet. Used: check that agent dev servers are not open to the internet; LM Studio, ExLlamaV3, HackerOne, local.ai registry. Job applications and revenue talk left out. Also listed: job sites, AI hardware, Brave."
 added: 2027-01-02
 ---
 

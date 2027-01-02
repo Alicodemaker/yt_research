@@ -1,8 +1,8 @@
 ---
 title: "DeepSeek V4.1 Flash Live: Games, Swarms & My Website Security"
 link: https://www.youtube.com/watch?v=rI0gtGvtdKY
-status: New
-note: ""
+status: Filed
+note: "Guide: 18-security-privacy-accessibility, 06-tools-not-used-yet. Used: let an agent look for holes in your own site, then fix. Model claims and game demos left out."
 added: 2027-01-02
 ---
 

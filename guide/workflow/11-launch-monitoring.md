@@ -14,6 +14,7 @@
 - [ ] Landing page that sells the outcome
 **After launch**
 - **North-star metric: week-1 retention.** Judge every feature and onboarding change by whether it moves this number.
+- **Something live just broke? Say "get it back up first, find the cause after"** (adapted from 0xSero, whose YouTube stream died and whose agent kept investigating until they restarted the program themself). Try the plain restart or roll back (toggle 17) yourself while the agent looks.
 - **Daily automation:** a scheduled agent pulls new Sentry errors, fixes the ones it's confident about and opens PRs for you to review. A variation (Your Average Tech Bro, with Grok Build): each new error starts a cloud agent that reproduces it, fixes it, proves the fix by running the app and using it (not only unit tests), then merges on its own. Take the reproduce-and-use-the-app proof (toggle 8). (However, merging with no checker risks a wrong fix going live unnoticed, so keep your merge gate, toggle 9.)
 - **Make production readable for the agent before you need it** (Arjay McCandless): send logs, metrics and traces to one store (they use OpenTelemetry) and give the agent a read-only command-line way to query it, so it can trace a failure itself. (Ours: read-only, and keep personal data out of the logs.)
 - **SEO as a scheduled agent:** give it one goal (more search clicks) and a measuring tool (Search Console, Bing Webmaster Tools, analytics) so it keeps what moves the number and drops the rest; a short daily report.

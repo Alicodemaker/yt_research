@@ -14,6 +14,8 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 10. Core Web Vitals: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1.
 **Build & deploy**
 - [ ] Pages are static by default; render on demand only where needed (forms, login)
+- [ ] Dev servers the agent started answer only on your own computer or your tailnet (0xSero says Codex often leaves them open to the internet). Ask it: "list every server you started, the port and address it listens on, and stop the ones we don't need"
+- [ ] Let an agent look for holes in your own site (0xSero, on their own website): first "only explore, don't exploit, and report", read the report, then "fix all of these" and have it check that none is left. Only on a site you own or have written permission to test; ours: run the fixes on a preview, not the live client site
 - [ ] Deploy on Cloudflare Workers with static assets, not Pages ([why](../sources.md#cloudflare-workers-headers--secrets))
 **Secrets** ([Astro](../sources.md#astro-environment-variables--secrets) · [Cloudflare](../sources.md#cloudflare-workers-headers--secrets))
 - [ ] Secrets set with `wrangler secret put`; local ones in `.dev.vars` / `.env`, both git-ignored

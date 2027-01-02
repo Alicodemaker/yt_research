@@ -1,8 +1,8 @@
 ---
 title: "I Don't Read Code Anymore"
 link: https://www.youtube.com/watch?v=qFAfAFGcIc0
-status: New
-note: ""
+status: Filed
+note: "Guide: 16-where-the-creators-disagree, 06-tools-not-used-yet. Used: not reading code but running end-to-end tests, Canvi, Bend, Superwhisper."
 added: 2027-01-02
 ---
 

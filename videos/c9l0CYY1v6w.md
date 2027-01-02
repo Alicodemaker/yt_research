@@ -1,8 +1,8 @@
 ---
 title: "AI Agent Tierlist"
 link: https://www.youtube.com/watch?v=c9l0CYY1v6w
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-tools-not-used-yet. Used: harnesses not listed yet (Oh My Pi, Amp, ZCode, Kimi Code, Crush, Gemini CLI, Local Studio, Three.js). The tier list is opinion and changes no step. Also listed: Artificial Analysis, AI hardware."
 added: 2027-01-02
 ---
 

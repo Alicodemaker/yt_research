@@ -1,8 +1,8 @@
 ---
 title: "Pi or T3 Code? What I Actually Want From an AI Harness"
 link: https://www.youtube.com/watch?v=QPWLDkHJyQc
-status: New
-note: ""
+status: Filed
+note: "Guide: 01-setup-environment, 11-launch-monitoring, 02-ai-tools, 06-tools-not-used-yet. Used: voice-typing line in CLAUDE.md, Hex, restore first and investigate after (adapted)."
 added: 2027-01-02
 ---
 
