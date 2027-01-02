@@ -51,6 +51,7 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 - [yt channels](resources/00-yt-channels.md)
 - [Text](resources/01-text.md)
 - [AI tools](resources/02-ai-tools.md)
+- [Tools not used yet](resources/06-tools-not-used-yet.md)
 - [Client OS starting prompt](resources/03-client-os-starting-prompt.md)
 - [Design recipes](resources/design-recipes.md)
 - [Prompt library](resources/04-prompts.md)
@@ -59,7 +60,7 @@ The guide, one file per topic. Videos are in [`videos/`](../videos/), official s
 ## How this guide works
 
 - **Scope:** building websites and web apps with AI, and web design itself. A video about one tool (Framer, Webflow, WordPress) still counts when its technique carries over: file the technique, not the tool.
-- **Videos:** one file each in [`videos/`](../videos/); `status`: No transcript → New → On hold (reason in `note`) or Filed (guide updated + changelog row). Videos with nothing to keep are deleted, with the reason in the changelog.
+- **Videos:** one file each in [`videos/`](../videos/); `status`: No transcript → New → On hold (reason in `note`) or Filed (guide updated + changelog row). A video is never deleted without asking the user; one with nothing to keep is On hold as a delete candidate. Every tool it names goes in [AI tools](resources/02-ai-tools.md) or [Tools not used yet](resources/06-tools-not-used-yet.md).
 - **Articles:** [text](resources/01-text.md) → guides, one entry per article, newest at the top, in the format below.
 
 ### Article entry format
