@@ -94,7 +94,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **aicms** ([link](https://getaicms.com/)): a website you change by asking (Nimrod's own product). Not now: creator's own paid product. From: PCEgf9VuLz0, i7VfwYm0meo.
 - **Autometa** ([link](https://autometa.dev)): service that turns an idea into finished software. Not now: creator's paid service. From: oTWUyW_bR-g.
 - **ui.sh** ([link](https://ui.sh)): paid design skill for Claude Code, from the Tailwind team. Not now: new sign-ups are closed. From: 2B2a2_QKXgo.
-- **taste-skill** ([link](https://github.com/Leonxlnx/taste-skill)): design skill against generic AI-looking pages. Not now: not one of the three tested in the video. From: 2B2a2_QKXgo.
 - **UI skill blind test** ([link](https://ui-skill-blind-test.overseed.ai/)): page where you rank three AI-built designs without knowing which skill made them. Not now: the result is already in toggle 5. From: 2B2a2_QKXgo.
 - **Better-T-Stack** ([link](https://better-t-stack.dev)): one command that sets up a new TypeScript project with the parts you pick. Not now: covered in toggle 6 but had no tool entry. From: CWwkWJmT_zU.
 - **Ultracite** (link not found): lint and format setup offered by Better-T-Stack. Not now: only shown. From: CWwkWJmT_zU.
