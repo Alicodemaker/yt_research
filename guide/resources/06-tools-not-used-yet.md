@@ -10,7 +10,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Freehand** ([link](https://github.com/microsoft/FreeHand)): agent harness that leaves most decisions to the model. Not now: filed as unrelated to building sites. From: _CGNtui_HD0.
 - **Paperclip** ([link](https://github.com/paperclipai/paperclip)): app that runs a team of agents like a company, with goals and costs. Not now: the creator stopped using it. From: aMql0YbZzY0.
 - **GBrain** ([link](https://github.com/garrytan/gbrain)): shared memory for your agents, kept in Markdown files. Not now: memory is already covered by other methods. From: 7act2C9Vwm0.
-- **AI Onboard** (link not found): Claude Code plugin that builds a file describing your business so the AI remembers it (Remy Gaskell). Not now: creator's paid plugin. From: 5p-sq8v3OXw.
+- **AI Onboard** ([link](https://openresidency.com/onboard), not opened): Claude Code plugin that builds a file describing your business so the AI remembers it (Remy Gaskell). Not now: creator's paid plugin. From: 5p-sq8v3OXw.
 - **Vana skill creator** (link not found): skill that writes and improves other skills (Ben AI). Not now: skill-creator already does this job. From: rjtZv2eXeR4.
 - **Prompt Cowboy** ([link](https://promptcowboy.ai/)): turns a rough idea into a fuller prompt. Not now: only a description link. From: rjtZv2eXeR4.
 - **Inference optimisation skill** ([link](https://github.com/sybilsolutions/inference-optimisation-skill)): what it does: not checked (no README found). Not now: filed as local model tuning, not web work. From: ofQWyI0RL-4.
@@ -20,7 +20,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **VSCodium** ([link](https://vscodium.com/)): VS Code without Microsoft's tracking. Not now: you don't need a new editor. From: H_U_TlJShZE.
 - **OpenClaw** (link not found): always-on personal agent you message from chat. Not now: similar tools are listed or used. From: WDvjwzECT6w.
 - **Google Antigravity** ([link](https://antigravity.google/mobile)): Google's AI coding app, also on phones. Not now: only mentioned in passing; you use Claude Code. From: zuxtYstcPYc, 4U6uNznuO98.
-- **Viktor** (link not found): AI coworker (sponsor). Not now: sponsor link only. From: aMql0YbZzY0.
+- **Viktor** ([link](https://ref.viktor.com/awarner-yt-v1-description), the video's referral link, not opened): AI coworker in Slack that works towards a goal you give it. Not now: paid sponsor. From: aMql0YbZzY0.
 - **Granola** (link not found): meeting notes and dictation app, used here to talk to an agent. Not now: paid; only named. From: T96AFzABoJM.
 - **Composio** ([link](https://composio.dev/)): connects your agent to many apps' accounts. Not now: only mentioned inside other entries. From: e-OkRl8pPBY.
 - **Exa** (link not found): search service for AI agents. Not now: named without a link. From: changelog 2026-12-24.
@@ -38,6 +38,14 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **EdubaWare** ([link](https://chat.eduba.io)): the creator's tool for sharing agent folders with a team, with folder permissions. Not now: creator's own product. From: KLRIjQHptxo.
 - **Nate's Library MCP** ([link](https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library)): the creator's prompt kits and guides inside your AI. Not now: creator's newsletter product. From: we5kyHc751I.
 - **MiniMax H3** (link not found): open video model used for the local character swap. Not now: part of the video editing note only. From: h_RLxkYgDEY.
+- **Claude Council skill** (link not found): five personas answer, fresh sessions review the answers without names, one last session gives the verdict; for decisions. Not now: roast-room and fstack-roast cover it. From: 5p-sq8v3OXw.
+- **Obsidian** ([link](https://obsidian.md)): note app on Markdown files, used as an agent's "second brain". Not now: a plain folder does the job, and the video says it gets messy for teams. From: 5p-sq8v3OXw.
+- **Node.js** ([link](https://nodejs.org)): runs JavaScript tools; needed to install skills with `npx`. Not now: a requirement, not a pick. From: hR8yktJ0prI.
+- **More skills.sh picks** ([link](https://skills.sh)): back-end dev guidelines, minimalist UI, building native UI, Shopify design. Not now: only shown; check any skill before installing (toggle 2). From: hR8yktJ0prI.
+- **Jira and Trello** (link not found): task boards. Not now: only named; Linear is listed. From: aMql0YbZzY0.
+- **Finite** (link not found): the creator's own Chrome extension that blocks social feeds, made with Codex. Not now: personal focus, not building. From: e-OkRl8pPBY.
+- **Reverse-engineer-anything skill** (link not found): skill said to rebuild existing software. Not now: only named; copying a product can break its terms or rights. From: 72oyrCeEgv4.
+- **Devmaxx** ([link](https://www.devmaxx.dev/get), not opened): the creator's system design lessons. Not now: their own app, for learning. From: EJ5lzKo0sGk.
 
 ## Running agents from elsewhere, voice and input
 
@@ -61,6 +69,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Runnable** (link not found): agent that takes an idea and delivers a finished result, also on a schedule. Not now: sponsor, paid. From: oTWUyW_bR-g.
 - **Genspark** (link not found): all-in-one online agent with free starter credits. Not now: sponsor; video judged weak. From: xXS83RALMtc.
 - **Chrome DevTools MCP** (link not found): Google Chrome server that lets an agent drive and inspect a browser. Not now: named in the guide but had no tool entry; Playwright is listed. From: 5p-sq8v3OXw.
+- **Skydive** ([link](https://x.com/OpenAI/status/2132557293476823050), not opened): OpenAI's voice assistant that watches your screen and controls the mouse. Not now: desktop control; open copies are listed. From: e-OkRl8pPBY, _CGNtui_HD0.
 
 ## App and site builders, design
 
@@ -109,6 +118,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Arcjet** (link not found): bot detection, rate limits and email checks in code. Not now: sponsor and the creator's investment. From: 3c4UyGRBnmM.
 - **Axiom** (link not found): service for searching app logs and traces. Not now: not needed at our size. From: 3c4UyGRBnmM.
 - **Graphite** (link not found): online code review tool. Not now: only named. From: 3c4UyGRBnmM.
+- **leap.new** ([link](https://leap.new)): AI app builder the creator used with Clerk in another video. Not now: you build with Claude Code. From: hR8yktJ0prI.
 
 ## Images, video, audio and animation
 
@@ -152,7 +162,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Rankspot** (link not found): SEO and AI search tool that your agent runs. Not now: sponsor or own product, paid. From: 72oyrCeEgv4, ukwOLRPfm-c.
 - **Surfer SEO** (link not found): helps write content that ranks in search. Not now: paid; only named. From: tu4rU4YD1Jk.
 - **Jasper** (link not found): AI writing tool for marketing. Not now: paid; only named. From: tu4rU4YD1Jk.
-- **beehiiv** (link not found): newsletter platform with an MCP. Not now: sponsor. From: 5p-sq8v3OXw.
+- **beehiiv** ([link](https://beehiiv.link/6wyzzm), the video's referral link, not opened): newsletter platform with an MCP. Not now: sponsor. From: 5p-sq8v3OXw.
 - **Klaviyo** (link not found): email marketing for online shops. Not now: only named. From: 5p-sq8v3OXw.
 - **Typefully** (link not found): writes and schedules posts for X and others. Not now: only named. From: e-OkRl8pPBY.
 - **Sendspark** ([link](https://sendspark.com/)): personal video messages for outreach. Not now: sponsor-style. From: rjtZv2eXeR4.
@@ -167,6 +177,9 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **RevenueCat** ([link](https://www.revenuecat.com)): handles app subscriptions and paywalls. Not now: phone apps only. From: PCHSY734suk.
 - **PostHog** ([link](https://posthog.com)): product analytics: what users do in your app. Not now: named in the guide but had no tool entry. From: PCHSY734suk.
 - **DataFast** ([link](https://DataFa.st)): website analytics tied to revenue (creator's own). Not now: paid. From: hRAxPjo0TR0.
+- **Meta Ads connector** (link not found): Meta's official connection so an agent can work with your ad account. Not now: it can spend money and change live ads, so read its docs first. From: 5p-sq8v3OXw.
+- **Narrate Social** (link not found): the guest's own agent that scrapes platforms and drafts posts with images. Not now: their own product, not reviewed; scraping can break a platform's terms. From: aMql0YbZzY0.
+- **AgentMail** (link not found): mail address for an agent. Not now: only named. From: e-OkRl8pPBY.
 
 ## Testing, security and privacy
 
@@ -200,6 +213,8 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **fal** (link not found): API for running image and video models. Not now: paid; only named. From: 3c4UyGRBnmM, e-OkRl8pPBY.
 - **Deepgram** (link not found): speech-to-text API. Not now: paid; only named. From: e-OkRl8pPBY.
 - **Mermaid Live** (link not found): web editor for text-based diagrams. Not now: only opened in a demo. From: XZcVa0TcgEE.
+- **Ignite** (link not found; the captions' spelling, maybe Egnyte, unchecked): business file sharing. Not now: only named. From: KLRIjQHptxo.
+- **OpenStreetMap** ([link](https://www.openstreetmap.org/)): free map data, used for places inside TREK. Not now: only shown; could suit a client map, but its free map tiles have a [usage policy](https://operations.osmfoundation.org/policies/tiles/). From: 9g63h74T2kk.
 
 ## Business tools
 
@@ -222,18 +237,25 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Frappe Cloud** ([link](https://frappe.io/)): hosting from Frappe, used here for a virtual server for agents. Not now: the video used a referral offer. From: cDg6VmrpETs.
 - **1Password** (link not found): paid password manager an agent can use to share keys. Not now: only named; test carefully before giving an agent access. From: 5p-sq8v3OXw.
 - **Calendly** (link not found): booking page for meetings. Not now: only named. From: 5p-sq8v3OXw.
+- **Resend** ([link](https://resend.com)): sends email from your app; the creator moved a newsletter list into it with an agent. Not now: already in the default stack. From: 5p-sq8v3OXw.
+- **Better Stack** ([link](https://betterstack.com/), not opened): the channel's own logging and monitoring service. Not now: paid product; Uptime Kuma is listed. From: gGKtoykrNYA.
 
 ## Travel and remote access
 
-- **TREK** ([link](https://github.com/liketrek/TREK)): self-hosted trip planner with maps, costs and AI (hosted option at elest.io). Not now: a travel app, not about building sites. From: 9g63h74T2kk.
+- **TREK** ([link](https://github.com/liketrek/TREK)): self-hosted trip planner with maps, costs and AI (hosted option at elest.io). Not now: a travel app; only its ideas are borrowed (toggle 5). From: 9g63h74T2kk.
 - **HelpWire** (link not found): remote control of your PC. Not now: Android app was only "coming soon". From: changelog 2026-12-24.
 - **TightVNC** (link not found): free remote control for Windows. Not now: free version is not encrypted. From: changelog 2026-12-24.
+- **Elestio** ([link](https://elest.io/), not opened): paid hosting that installs and updates open-source apps for you. Not now: the video's own product; we host on Cloudflare. From: 9g63h74T2kk.
 
 ## Local AI and research projects
 
 - **grad** ([link](https://github.com/Gradiated/grad)): trains a small model from your app's logs to do one job. Not now: advanced model training. From: _CGNtui_HD0.
 - **MFlashKV** ([link](https://github.com/MiniMax-AI/MFlashKV)): low-level code for GPUs to read fast disks. Not now: deep research, not about websites, web apps or traffic. From: _CGNtui_HD0.
 - **USTM-1** ([link](https://github.com/Mingaycat/USTM-1)): tiny joke chatbot that runs on a calculator. Not now: toy. From: _CGNtui_HD0.
+- **Open WebUI** ([link](https://github.com/open-webui/open-webui)): chat window for local models run with Ollama. Not now: you work in Claude Code. From: aMql0YbZzY0.
+- **Hugging Face** ([link](https://huggingface.co)): site where you download open models. Not now: only for local models. From: aMql0YbZzY0.
+- **LangSmith** (link not found): stores AI traces, one data source for grad. Not now: Langfuse is listed. From: _CGNtui_HD0.
+- **vLLM and SGLang** (link not found): servers that run your own trained model. Not now: only for self-trained models. From: _CGNtui_HD0.
 
 ## Other small or desktop-app kits
 

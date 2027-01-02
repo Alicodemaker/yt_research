@@ -2,7 +2,7 @@
 title: "12 Insane Claude Skills Blowing Up Right Now (I wish someone showed me these sooner)"
 link: https://www.youtube.com/watch?v=abiyz0XiLVs
 status: Filed
-note: "Guide: 02-ai-tools. Used: find-skills, claude-mem, UI UX Pro Max. The other nine skills were already listed (Ponytail, Superpowers, Matt Pocock, Cloudflare security audit, Archify, HyperFrames, Hallmark, Unslop, Impeccable). Star and install counts left out."
+note: "Guide: 02-ai-tools, 02-project-memory-context. Used: find-skills, claude-mem, UI UX Pro Max, check what a skill installer adds. The other nine skills were already listed. Read in full."
 added: 2027-01-02
 ---
 

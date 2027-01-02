@@ -2,7 +2,7 @@
 title: "How to Get Ahead of AI in 2027 (10 Hard Truths)"
 link: https://www.youtube.com/watch?v=e-OkRl8pPBY
 status: Filed
-note: "Guide: 02-project-memory-context, 19-marketing-traffic. Used: record your screen to teach the agent, ask what would help it know you, one hub for connectors; free software for emails (19)."
+note: "Guide: 02-project-memory-context, 19-marketing-traffic, 06-tools-not-used-yet. Used: record your screen to teach the agent, ask what would help it know you, one hub for connectors, free software for emails. Read in full; nothing new for the steps."
 added: 2027-01-01
 ---
 

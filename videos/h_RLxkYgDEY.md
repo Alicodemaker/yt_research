@@ -2,7 +2,7 @@
 title: "I Reverse Engineered Higgsfield and Made It Free"
 link: https://www.youtube.com/watch?v=h_RLxkYgDEY
 status: Filed
-note: "Guide: 19-marketing-traffic. Local character swap with ComfyUI, kept as a video editing note at the user's request, with consent and custom-node alerts."
+note: "Guide: 19-marketing-traffic, 12-ai-features-inside-your-apps. Local character swap with ComfyUI, kept as a video editing note at the user's request, with consent and custom-node alerts. Borrowed: copy-a-prompt option for a free tool. Read in full."
 added: 2027-01-01
 ---
 

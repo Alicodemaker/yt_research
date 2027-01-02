@@ -2,7 +2,7 @@
 title: "Everything I Learned in College Is Useless Now. Learn This Instead."
 link: https://www.youtube.com/watch?v=EJ5lzKo0sGk
 status: Filed
-note: "Guide: 06-architecture-your-default-stack, 10-ship-deploy, 11-launch-monitoring. Used: design limits up front, self-hosted CI runners, agent-readable logs."
+note: "Guide: 05-design-ui, 06-architecture-your-default-stack, 10-ship-deploy, 11-launch-monitoring, 18-security-privacy-accessibility, 06-tools-not-used-yet. Used: search fallback order, fix known holes now, design limits up front, self-hosted CI runners, agent-readable logs. Read in full."
 added: 2027-01-01
 ---
 

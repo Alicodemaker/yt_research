@@ -2,7 +2,7 @@
 title: "OpenCode Full Course for Beginners (2027)"
 link: https://www.youtube.com/watch?v=hR8yktJ0prI
 status: Filed
-note: "Guide: 02-ai-tools. OpenCode entry: plan then build, AGENTS.md, skills, MCP, compact."
+note: "Guide: 02-ai-tools, 06-tools-not-used-yet. OpenCode entry: plan then build, AGENTS.md, skills, MCP, compact; frontend-design skill under AI Skills; unused tools listed. Read in full."
 added: 2027-01-02
 ---
 

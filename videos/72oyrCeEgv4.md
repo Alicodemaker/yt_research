@@ -2,7 +2,7 @@
 title: "Claude Skills That Embarrass SaaS Companies"
 link: https://www.youtube.com/watch?v=72oyrCeEgv4
 status: Filed
-note: "Guide: 02-ai-tools. Used: Cap, Open Design, OpenReply (with the three-question test for replacing paid tools), Documenso. HyperFrames, Twenty and Chatwoot were already there. Concat (video editor), PhotoCraft and ZernFlow left out."
+note: "Guide: 02-ai-tools, 06-tools-not-used-yet. Used: Cap, Open Design, OpenReply (with the three-question test), Documenso and the lead chain, test Twenty on a copy first. HyperFrames and Chatwoot were already there. Concat, PhotoCraft and ZernFlow not used. Read in full."
 added: 2027-01-01
 ---
 

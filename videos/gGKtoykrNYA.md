@@ -2,7 +2,7 @@
 title: "I Replaced Notion, Linear, and Slack With One Tool (Huly)"
 link: https://www.youtube.com/watch?v=gGKtoykrNYA
 status: Filed
-note: "Guide: 02-ai-tools. Huly added at the user's request, with the alert that its repo is frozen and the hosted version has shut down."
+note: "Guide: 02-ai-tools, 13-client-website-playbook, 06-tools-not-used-yet. Huly added at the user's request, with the alert that its repo is frozen and the hosted version has shut down. Borrowed: client requests become GitHub issues. Read in full."
 added: 2027-01-01
 ---
 
