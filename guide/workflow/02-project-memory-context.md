@@ -32,6 +32,7 @@
 - **Docs:** everything else, linked from `brain.md`.
 **How to grow it**
 - When Claude makes the same mistake 2–3 times, tell it: *"Add this to* *`CLAUDE.md`* *so it works next time on a fresh instance."*
+  > 💡 *Why: one slip can be chance, a repeat is a pattern. Like client questions: one that keeps coming back earns a place in the FAQ.*
 - **Make skills from real runs:** walk Claude through a task by hand until it works → *"Review what you did and create a skill."* → when it fails later → *"Update the skill so this doesn't happen again."*
   - Full checklist for building a good skill (description, short `SKILL.md`, reference files, scripts, testing): AI tools → AI Skills, under skill-creator.
   - Give it one example you liked and one you disliked. Done when a smart intern could follow the skill without asking you anything (Garry Tan's test, as Nate Herk quotes it).

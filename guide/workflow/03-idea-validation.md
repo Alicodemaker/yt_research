@@ -6,6 +6,7 @@
 2. **Build a rough prototype fast.** For throwaway experiments, speed beats process. One designer's flipped order (Cecilia Kim, own app): describe the idea by voice to a coding agent, get a barebones working version, **use it yourself with real data before opening a design tool**, then cut it down to one person (you): ask what is needed and what is redundant, and hide nothing important behind a "view details" button. Only then design. Done when you would open it again tomorrow.
 3. **Make one killer demo:** a single video or screenshot that a stranger understands *and* wants within 10 seconds, without you saying a word. A screenshot is enough to start. Optional: HyperFrames (AI tools; free and no account when run locally, needs Node and FFmpeg, slow to render) makes a short promo from your site's link.
 4. **Cold test it:** show it and say only *"What do you think of this?"* Watch their face. Score clarity and excitement out of 10. Ask "how would you actually use it?" to catch the wrong mental model. Use fresh people each round.
+   > 💡 *Why: a visitor to your site gets no one beside them to explain it. Testing in silence shows what they would see.*
 5. **Landing page + waitlist.** Sell the outcome, not features (nobody wants the fire flower, they want to be giant Mario). Answer the top objections. One clear CTA.
 6. **Let the feedback change the product**, not just the marketing.
 7. **Kill ideas that can't fill a waitlist.** Raroque killed about 5 ideas this way.

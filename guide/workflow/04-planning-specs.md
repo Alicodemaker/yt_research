@@ -6,6 +6,7 @@
 2. **Think in features, not product descriptions.** If the 4 core features work, you have the product.
 3. **Get interviewed.** Ask Claude to grill you with the AskUserQuestion tool. When a decision is made, say *"lock it"* = write it into the spec.
 4. **Write the plan to a file** with 4 sections: what we're doing · steps · **what we're NOT doing** (incl. guardrails: what must not be touched) · **how we'll verify** (acceptance criteria).
+   > 💡 *Why: AI fills gaps with guesses. It's like a client brief: what you leave out comes back as a surprise.*
 5. **Keep a glossary** in `docs/CONTEXT.md`: each term, what it means, aliases to avoid. Let the interview update it and use the same words in code, UI and with the client (e.g. "service page", "quote request"). **Keep decisions with their reason too** (Tenacity): one short architecture decision record (ADR) per choice in `docs/adr/`, numbered and named, e.g. "session in an HttpOnly cookie, because page scripts can't read it". `CLAUDE.md` only points there, so agents stop guessing and don't load every decision every time (`/grill-with-docs` and the domain-modeling skill write them).
 6. **Big jobs:** a phased roadmap of tickets, each small enough for one session; do the riskiest part first. Review each phase before giving the go for the next one.
 7. **UI work:** ask for an HTML mockup instead of reading a long technical plan (toggle 5).

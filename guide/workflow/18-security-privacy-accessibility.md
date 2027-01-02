@@ -34,6 +34,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] Auto-renewal on with a card; the account email is one the client reads. Simply renews webhotel and domain separately
 - [ ] Email: SPF + DKIM + DMARC from the provider. DMARC ends at `p=reject` (Simply default; Hostinger starts at `p=none`)
 - [ ] Moving DNS to Cloudflare: copy MX, SPF, DKIM and DMARC first, then switch nameservers, then add Cloudflare's DS record at the registrar
+  > 💡 *Why: MX tells the internet where to deliver the client's email. Move house without passing on the address and the post goes missing.*
 - [ ] Handover: remove your access when done (Simply: change FTP/DB passwords too)
 - [ ] Client email: a real mailbox (Simply) added as a separate account in the Gmail app / Outlook / Apple Mail. No external forwarding (Simply advises against it), and no Gmail "Send as" (ends January 2027) ([Gmail](../sources.md#gmail-third-party-accounts-pop-gmailify-send-as-ending))
 - [ ] Cloudflare Email Routing only for receive-only addresses (e.g. a form address → the client's inbox). It's not a mailbox and can't send normal email ([Email Routing](../sources.md#cloudflare-email-routing-forwarding--email-sending))
@@ -54,6 +55,7 @@ Checked against the official docs on 2026-11-26. Sources and details are in the 
 - [ ] `/.well-known/security.txt` with Contact + Expires (< 1 year) ([RFC 9116](../sources.md#rfc-9116-securitytxt))
 **Forms & input** ([Actions](../sources.md#astro-actions--sethtml) · [checkOrigin](../sources.md#astro-security-config-checkorigin-csp) · [Turnstile](../sources.md#cloudflare-turnstile-waf-rate-limiting-hsts))
 - [ ] Validate on the server with Astro Actions (Zod)
+  > 💡 *Why: a check in the browser is a polite sign on the door, and anyone can walk past it. The server check is the lock.*
 - [ ] Turnstile on public forms, with the widget visible (ours; why: [toggle 16](16-where-the-creators-disagree.md), "Turnstile on every public form?"), verified server-side with Siteverify
 - [ ] Rate-limit form and login paths (Free plan: path-based rules)
 - [ ] Public form endpoint hardened: a body-size limit (about 2 KB), only the exact fields you expect, a second rate limit per (hashed) email address, the same neutral "request received" reply for new and known addresses, cheap checks first so only clean requests reach the database and email ([Flavio Copes](https://flaviocopes.com/harden-public-form-endpoint/))

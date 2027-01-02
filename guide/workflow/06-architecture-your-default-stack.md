@@ -21,6 +21,7 @@
 **Architecture rules**
 - **Tell the agent the limits before it designs** (Arjay McCandless): what the app must do, how fast and reliable, how it will be read and written, how many users you expect, what you can pay and how hard it would be to switch service. Without this it guesses, and tends to pile on queues and caches for a tiny app or leave one server for real traffic. Push back on both.
 - The browser never talks to the database directly: browser → server → database.
+  > 💡 *Why: like a restaurant, guests order through a waiter and stay out of the kitchen. On a quote form, your server code is the waiter.*
 - **Stripe checkout inside your site:** AI often defaults to a redirect to Stripe's hosted page; ask for embedded checkout if you want it on your own page.
 - **Stripe state through one function** (Theo's [stripe-recommendations](https://github.com/t3dotgg/stripe-recommendations), README read 2027-01-01, not tested): create the Stripe customer and save its ID against your user before checkout; write one sync function that fetches that customer's current subscription from Stripe and stores it; call it from the success page and from every relevant webhook, instead of patching your database event by event (events don't arrive in a guaranteed order).
 - **Prefer services you set up with files in the repo** over dashboard clicking (Theo): the agent can read and change them, and no hidden dashboard setting changes how the app behaves.
