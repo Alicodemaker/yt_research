@@ -235,7 +235,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **GrapheneOS** ([link](https://github.com/GrapheneOS/platform_manifest)): privacy-focused Android system for Pixel phones. Not now: not about websites, web apps or traffic. From: xrNpxpGz_os.
 - **abliteration.ai** ([link](https://abliteration.ai/)): models with safety refusals removed. Not now: out of scope and risky. From: M9Yy1dAZEOY.
 - **Venice** ([link](https://venice.ai/)): private, uncensored AI chat and API. Not now: out of scope. From: M9Yy1dAZEOY, H_U_TlJShZE.
-- **CodeRabbit** ([link](https://www.coderabbit.ai/pricing)): online AI code review. Pricing page: one developer on a personal GitHub account gets $50 of review credits free every month. Not now: only named in the guide, no tool entry. From: PCEgf9VuLz0.
 - **AIR Scanner** ([link](https://www.air.security/blog-posts/ai-hulud)): vendor's scanner for planted hooks in agent config files, skills, plugins and MCP servers (only the blog post read). Not now: vendor product; toggle 18 has the manual check. From: 8bEf5ffmYRQ.
 - **reCAPTCHA** ([link](https://developers.google.com/recaptcha)): Google's bot check for forms. Not now: Turnstile is our choice. From: 3c4UyGRBnmM.
 - **WireGuard** ([link](https://www.wireguard.com/)): open-source private network, an alternative to Tailscale. Not now: Tailscale is easier. From: cDg6VmrpETs.
