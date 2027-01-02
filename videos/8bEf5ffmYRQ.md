@@ -2,7 +2,7 @@
 title: "An AI Worm Is Here & It's Nasty... When It Works."
 link: https://www.youtube.com/watch?v=8bEf5ffmYRQ
 status: Filed
-note: "Guide: 18-security-privacy-accessibility. Used: AI Hulud worm checks (planted agent config and workflows; isolate before revoking the token). The Air Security and Crimson7 reports were blocked."
+note: "Guide: 18-security-privacy-accessibility, 06-tools-not-used-yet. Used: AI Hulud worm checks (planted agent config and workflows; isolate before revoking the token). The Air Security and Crimson7 reports were blocked. Re-read 2027-01-02: the AIR and Crimson7 reports are now read and cited; the earlier 'blocked' no longer applies."
 added: 2027-01-01
 ---
 

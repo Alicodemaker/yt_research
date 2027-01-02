@@ -2,7 +2,7 @@
 title: "12 Web Design Trends for 2027"
 link: https://www.youtube.com/watch?v=r5xwW3NHUTI
 status: Filed
-note: "Guide: design-recipes. Added the 12 trends for 2027 with verdicts, as inspiration only."
+note: "Guide: design-recipes, 06-tools-not-used-yet. Added the 12 trends for 2027 with verdicts, as inspiration only. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-01
 ---
 

@@ -2,7 +2,7 @@
 title: "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr"
 link: https://www.youtube.com/watch?v=XZcVa0TcgEE
 status: Filed
-note: "Guide: 02-ai-tools. Used: GPT-Live Screen Agent and its steer skill."
+note: "Guide: 02-ai-tools, 08-testing-verification, 06-tools-not-used-yet. Used: GPT-Live Screen Agent and its steer skill. Re-read 2027-01-02: design QA: report unreadable text from a closer crop; V view filed."
 added: 2027-01-01
 ---
 

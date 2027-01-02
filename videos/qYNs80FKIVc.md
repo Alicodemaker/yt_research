@@ -2,7 +2,7 @@
 title: "5 Best Practices for Building AI Agent Skills"
 link: https://www.youtube.com/watch?v=qYNs80FKIVc
 status: Filed
-note: "Guide: 02-ai-tools, 02-project-memory-context. Used: the skill-building checklist under skill-creator (description as trigger, real expertise and gotchas, 500-line body, scripts for fragile steps). Vetting skills was already covered there. Left out the audit percentages and the 64/1,024 character limits (agentskills.io blocked)."
+note: "Guide: 02-ai-tools, 02-project-memory-context. Used: the skill-building checklist under skill-creator (description as trigger, real expertise and gotchas, 500-line body, scripts for fragile steps). Vetting skills was already covered there. Left out the audit percentages and the 64/1,024 character limits (agentskills.io blocked). Re-read 2027-01-02: added the spec limits for skill name and description."
 added: 2027-01-02
 ---
 

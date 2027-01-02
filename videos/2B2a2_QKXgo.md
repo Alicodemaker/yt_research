@@ -2,7 +2,7 @@
 title: "I blind-tested 3 Claude Code design skills. One won every round."
 link: https://www.youtube.com/watch?v=2B2a2_QKXgo
 status: Filed
-note: "Guide: 05-design-ui. Added the blind one-shot test of ui.sh, Impeccable and frontend-design."
+note: "Guide: 05-design-ui, 06-tools-not-used-yet. Added the blind one-shot test of ui.sh, Impeccable and frontend-design. Re-read 2027-01-02: only global things in the top bar; blind test link updated."
 added: 2027-01-02
 ---
 

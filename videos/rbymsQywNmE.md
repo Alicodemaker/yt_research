@@ -2,7 +2,7 @@
 title: "Forget Claude. Ajax Can NOW Recreate ANY Viral Short (100% FREE)"
 link: https://www.youtube.com/watch?v=rbymsQywNmE
 status: Filed
-note: "Guide: 14-models-cost. A shorter skill for a small local model; the video-editing test and the company claims not used."
+note: "Guide: 14-models-cost, 06-tools-not-used-yet. A shorter skill for a small local model; the video-editing test and the company claims not used. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-01
 ---
 

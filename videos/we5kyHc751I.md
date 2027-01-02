@@ -2,7 +2,7 @@
 title: "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model"
 link: https://www.youtube.com/watch?v=we5kyHc751I
 status: Filed
-note: "Guide: 02-project-memory-context, 15-advanced-automation, 07-building-with-agents. Used: say who will read it, hill-climb on your own decisions; measured 10x prompt (07). His skills are paid, not used."
+note: "Guide: 02-project-memory-context, 15-advanced-automation, 07-building-with-agents, 06-tools-not-used-yet. Used: say who will read it, hill-climb on your own decisions; measured 10x prompt (07). His skills are paid, not used. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-02
 ---
 

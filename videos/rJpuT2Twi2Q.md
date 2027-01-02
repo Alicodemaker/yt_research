@@ -2,7 +2,7 @@
 title: "I wish I used AI Skills Sooner (and the top 10 you'll actually use)"
 link: https://www.youtube.com/watch?v=rJpuT2Twi2Q
 status: Filed
-note: "Guide: 02-ai-tools, 18-security-privacy-accessibility. Used: new skill entries (Trail of Bits, Expo, Vercel agent skills, Claudeception, Token Optimizer). superpowers, skill-creator, context7, ECC and humanizer were already listed."
+note: "Guide: 02-ai-tools, 18-security-privacy-accessibility, 12-ai-features-inside-your-apps, 06-tools-not-used-yet. Used: new skill entries (Trail of Bits, Expo, Vercel agent skills, Claudeception, Token Optimizer). superpowers, skill-creator, context7, ECC and humanizer were already listed. Re-read 2027-01-02: ECC database-migrations skill, give your app a skill; Course Catalyst filed."
 added: 2027-01-02
 ---
 

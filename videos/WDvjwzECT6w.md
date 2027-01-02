@@ -2,7 +2,7 @@
 title: "My Development Workflow: How I Program with AI"
 link: https://www.youtube.com/watch?v=WDvjwzECT6w
 status: Filed
-note: "Guide: 02-project-memory-context, 10-ship-deploy. Confirms shared AGENTS.md, agent-run deploys and log checks; no change."
+note: "Guide: 02-project-memory-context, 10-ship-deploy, 06-tools-not-used-yet. Confirms shared AGENTS.md, agent-run deploys and log checks; no change. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-02
 ---
 

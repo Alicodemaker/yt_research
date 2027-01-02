@@ -2,7 +2,7 @@
 title: "Learn to Learn in 12 Minutes"
 link: https://www.youtube.com/watch?v=CN4CfZTogaw
 status: Filed
-note: "Guide: 02-project-memory-context, 03-idea-validation, 04-planning-specs, 06-architecture-your-default-stack, 07-building-with-agents, 08-testing-verification, 10-ship-deploy, 13-client-website-playbook, 18-security-privacy-accessibility. Used: new facts stick when connected to what you know, so short tips now and then with familiar comparisons, plus one say-it-back prompt."
+note: "Guide: 02-project-memory-context, 03-idea-validation, 04-planning-specs, 06-architecture-your-default-stack, 07-building-with-agents, 08-testing-verification, 10-ship-deploy, 13-client-website-playbook, 18-security-privacy-accessibility, 01-the-lesson-method. Used: new facts stick when connected to what you know, so short tips now and then with familiar comparisons, plus one say-it-back prompt. Re-read 2027-01-02: confusion is normal, draw the connections."
 added: 2027-01-01
 ---
 

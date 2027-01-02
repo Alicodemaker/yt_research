@@ -2,7 +2,7 @@
 title: "TypeScript Crash Course 2027: Everything You Need To Know"
 link: https://www.youtube.com/watch?v=NNS4a9_nY44
 status: Filed
-note: "Guide: 08-testing-verification. TypeScript basics; added that types are stripped, not checked, and outside data needs a check. Typecheck and Zod were already covered."
+note: "Guide: 08-testing-verification, 06-tools-not-used-yet. TypeScript basics; added that types are stripped, not checked, and outside data needs a check. Typecheck and Zod were already covered. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-01
 ---
 

@@ -1,7 +1,7 @@
 # 🧪 **The lesson method** (what every lesson follows)
 
 1. **Interview** — I ask what you already know, so we skip what you've got.
-2. **Map** — I show the 3–5 concepts in this lesson and how they depend on each other.
+2. **Map** — I show the 3–5 concepts in this lesson and how they depend on each other. If it gets confusing later, that is normal: draw how the pieces connect before asking for the answer (adapted from Justin Sung).
 3. **Watch** — only the listed videos (or the listed parts). Not more.
 4. **Build with Claude** — the "do with Claude" task. Ask "explain like I'm learning" for anything new.
 5. **Do it alone** — the "do alone" task, without AI. Stuck? Ask me to explain *just that part*, then redo the whole step from scratch without help. Then I grade your version and rewrite it into the best possible output, with a short "what changed and why" list. Your draft is the learning record; the optimized version is what ships.

@@ -2,7 +2,7 @@
 title: "The BEST Way To Start a Project (Better-T-Stack)"
 link: https://www.youtube.com/watch?v=CWwkWJmT_zU
 status: Filed
-note: "Guide: 06-architecture-your-default-stack. Better-T-Stack was already covered; no change."
+note: "Guide: 06-architecture-your-default-stack, 06-tools-not-used-yet. Better-T-Stack was already covered; no change. Re-read 2027-01-02: paste the scaffold command into the README; unused stack options filed."
 added: 2027-01-02
 ---
 

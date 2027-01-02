@@ -2,7 +2,7 @@
 title: "7 AI Skills That Will Make Muslims Rich in 2027"
 link: https://www.youtube.com/watch?v=xK0LJRzKFJM
 status: Filed
-note: "Guide: 13-client-website-playbook. Seven AI services to sell (websites, then upsells with monthly fees). Nothing new; prices, income and savings figures are unchecked and left out."
+note: "Guide: 13-client-website-playbook. Seven AI services to sell (websites, then upsells with monthly fees). Nothing new; prices, income and savings figures are unchecked and left out. Re-read 2027-01-02: finding outdated sites past the first results page."
 added: 2027-01-02
 ---
 

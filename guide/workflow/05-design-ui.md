@@ -110,7 +110,7 @@
 - [ ] One icon set (Heroicons, Lucide). Never mix outline and filled; active tab = filled.
 - [ ] Restrained palette; soft dividers; a dark gray instead of pure black. Shadows soft or none (y offset at least the x offset, blur 1.3–2× the y offset, 15–20% opacity).
 - [ ] Every action gives feedback: nothing → toast → animation → refined animation. Long waits name each step ("Uploading… Analyzing… Done").
-- [ ] Every state designed as carefully as the happy path: empty states offer a next action; error messages say exactly how to fix it ("phone number needs 8 digits"), never "something went wrong"; form failures, offline and slow network handled.
+- [ ] Every state designed as carefully as the happy path: empty states offer a next action; error messages say exactly how to fix it ("phone number needs 8 digits"), never "something went wrong"; form failures, offline and slow network handled. Check it with a brand-new account: no blank area or broken chart, and none of another account's data shows (adapted from Mikey No Code).
 - [ ] When a result is a stand-in (no live data yet), say so next to it, for example "usual weather for these dates, not a forecast" (adapted from TREK's weather).
 - **Copy is design too:** empty, error and win screens sound like a person; notifications are specific and well-timed, never "don't forget to log today".
 - [ ] Hero visual shows the real service or outcome and backs up the headline. No abstract blobs or generic stock.
@@ -148,6 +148,7 @@
 **App screens** (dashboards, web apps, mobile)
 - **State in the URL:** filters, search, sort and tabs live in the URL query (nuqs in React/Next.js), so a copied link opens the same view and Back works.
 - **Data drives the form:** fixed categories as chips, numbers right-aligned, long text truncated, inactive rows greyed out; time-ordered data as a timeline, not a table; colour only where it means something (red = urgent); avatars for who did what.
+- **The top bar holds only global things** (search, notifications, help); a date filter or export button belongs on the page itself (adapted from Hal Shin's blind test).
 - **Dashboard layout:** the sidebar holds navigation (grouped, settings and help at the bottom, a clear active state); the most important card goes top-left; delete duplicate controls and cards that don't help a decision. Type is smaller and the grid stricter than on a landing page.
 - **Popover, modal or page:** a popover for simple, non-blocking settings; a modal for complex, blocking tasks (confirm with a toast); a new page with a back link or breadcrumbs for big or lasting things. Tables get search, filter and sort; selecting rows reveals bulk actions.
 - **Charts:** a value axis, gridlines, a summary and a date range; straight lines (not curved or fading); one bar per unit.
@@ -199,7 +200,7 @@
 - Opus is the strongest design model; other models need reference images.
 - Expect AI's first output to be the starting line, not the finish. Premium details take many rounds.
 - **One change per prompt:** say "surgical change to this section only". Five asks in one prompt get two done and drift elsewhere.
-- **A feedback round** (Rino, L09, L17): one numbered list, with numbered screenshots ("in screenshot 1 …"), saying what feels wrong and why. Have it copy the version folder first and work in the copy (V2), so you can compare. Then check the answer off number by number.
+- **A feedback round** (Rino, L09, L17): one numbered list, with numbered screenshots ("in screenshot 1 …"), saying what feels wrong and why. Have it copy the version folder first and work in the copy (V2), so you can compare. Then check the answer off number by number. Also name what you like, so it isn't changed (adapted from Kaye).
 - **Give a design tool the product, not just its address** (Hal Shin, testing the Juice design model): given only a URL it could not open, it guessed what the product did and designed a safety app for lone workers as a cybersecurity platform. Paste what the product does, who it is for and the page text, or run the tool from your coding agent so it can read the project. Done when the first draft names the right product and audience.
 - **Hand over the real assets:** logos, photos and hex codes. Claude tends to swap a logo strip for typed names and real photos for stock.
 - **References beat descriptions, but focused:** a short prompt with screenshots of one direction beats a long description (toggle 16). One design system + one organizing idea per product; pasting every reference at once gives a "Frankenstein" that's worse than no direction. For motion, attach a video of the reference. Use clean screenshots of real products: Claude drops the small details of busy Dribbble shots. One sentence can also turn a page you like into a draft for your product (Neville Medhora: tell it to copy a "12 reasons you haven't bought" page and make it for your course). (However, copying a whole page risks using text or design that isn't yours and claims that aren't true for you: borrow the structure and check every claim.)

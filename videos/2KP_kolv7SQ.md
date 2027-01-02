@@ -2,7 +2,7 @@
 title: "Learn T3 Code in 25 Minutes (From Setup to Your First PR)"
 link: https://www.youtube.com/watch?v=2KP_kolv7SQ
 status: Filed
-note: "Guide: 01-setup-environment, 02-ai-tools. Always-on machine for agent workspaces (01); T3 Code threads, provider switching, several machines (02-ai-tools)."
+note: "Guide: 01-setup-environment, 02-ai-tools, 06-tools-not-used-yet. Always-on machine for agent workspaces (01); T3 Code threads, provider switching, several machines (02-ai-tools). Re-read 2027-01-02: T3 Code: worktree is optional per thread; agent-device filed as not used yet."
 added: 2027-01-02
 ---
 

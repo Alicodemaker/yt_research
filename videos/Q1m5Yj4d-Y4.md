@@ -2,7 +2,7 @@
 title: "Give me 12 minutes, I'll Make AI Agents Click Forever"
 link: https://www.youtube.com/watch?v=Q1m5Yj4d-Y4
 status: Filed
-note: "Guide: 01-setup-environment, 02-project-memory-context, 07-building-with-agents. Confirms only (harness, MCP, skills, sandbox, approvals, subagents); no change."
+note: "Guide: 01-setup-environment, 02-project-memory-context, 07-building-with-agents, 06-tools-not-used-yet. Confirms only (harness, MCP, skills, sandbox, approvals, subagents); no change. Re-read 2027-01-02: tools from the video filed as not used yet."
 added: 2027-01-02
 ---
 

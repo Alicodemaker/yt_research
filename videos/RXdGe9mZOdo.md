@@ -2,7 +2,7 @@
 title: "How I Make AI Apps Look 10x Better with Claude Design + Base44"
 link: https://www.youtube.com/watch?v=RXdGe9mZOdo
 status: Filed
-note: "Guide: 05-design-ui. Confirms design system first, then features, then a consistency pass; nothing new added (Base44 hand-off not used)."
+note: "Guide: 05-design-ui, 06-tools-not-used-yet. Confirms design system first, then features, then a consistency pass; nothing new added (Base44 hand-off not used). Re-read 2027-01-02: check the flow with a brand-new account; tools filed."
 added: 2027-01-02
 ---
 
