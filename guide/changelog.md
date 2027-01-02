@@ -4,6 +4,7 @@
 
 | Date | What came in | Guide changes | Lessons affected |
 | --- | --- | --- | --- |
+| 2027-01-02 | User: add Sitegeist, OpenCode and Hex. Read: the Hex README, the Sitegeist README and its site's pages from the repo (sitegeist.ai and hex.kitlangton.com are blocked), OpenCode's README and Go docs, the Parakeet v3 model card. Nothing installed or tested | AI tools: Hex added; Sitegeist moved up from Tools not used yet; OpenCode (already listed) extended with Go limits, data regions and the desktop beta | — |
 | 2027-01-02 | User: move CodeRabbit up. Pricing page read, not tested | AI tools: CodeRabbit, moved up from Tools not used yet | — |
 | 2027-01-02 | User: recheck unopened links. Tools not used yet links opened where possible, with prices and risks from the pages; some stay unopened (blocked hosts, bot checks). A fresh check re-read the Claude Duet pages, the price pages and saved copies of the Novamira docs (the site now answers 403) | Tools not used yet: 81 entries updated, none removed. AI tools: Claude Duet not available in the EEA (so not in Denmark), UK or Switzerland, said first; extract-taste, Novamira and Pencilino notes updated; billed-yearly added to three prices | — |
 | 2027-01-02 | User: move Claude Duet up. Product page read, not tested | AI tools: Claude Duet, moved up from Tools not used yet | — |

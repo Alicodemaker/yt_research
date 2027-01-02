@@ -2,7 +2,7 @@
 title: "Why I Use Pi and T3 Code Instead of Hermes"
 link: https://www.youtube.com/watch?v=ofQWyI0RL-4
 status: Filed
-note: "Guide: 02-ai-tools, 16-where-the-creators-disagree, 06-tools-not-used-yet. Pi inside T3 Code; view that small models should stay away from production code. Re-read 2027-01-02: tools from the video filed as not used yet."
+note: "Guide: 02-ai-tools, 16-where-the-creators-disagree, 06-tools-not-used-yet. Pi inside T3 Code; view that small models should stay away from production code. Re-read 2027-01-02: tools from the video filed as not used yet; Sitegeist later moved up to AI tools."
 added: 2027-01-02
 ---
 

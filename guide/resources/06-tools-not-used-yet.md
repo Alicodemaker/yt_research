@@ -244,7 +244,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **SerpApi** ([link](https://serpapi.com/)): paid API that returns search engine results (250 free searches, their claim). Not now: sponsor. From: YAKpdrNTxWU, uZkTjUIN3pw.
 - **Scrapling** ([link](https://github.com/D4Vinci/Scrapling)): Python web scraper with stealth browsers and proxy rotation. Not now: can get past bot blocks; terms risk. From: Vp_4em-d7SE.
 - **Browser Use** ([link](https://github.com/browser-use/browser-use)): agent that does tasks in a real browser; now sold as stealth browsing. Not now: not about websites, web apps or traffic then; stealth has a terms risk. From: Vp_4em-d7SE.
-- **Sitegeist** ([link](https://github.com/badlogic/sitegeist)): open-source (AGPL-3.0) AI assistant in the Chrome/Edge sidebar that does web tasks; used here for search. Not now: Pi extra, only shown. From: ofQWyI0RL-4.
 - **changedetection.io** ([link](https://github.com/dgtlmoon/changedetection.io)): tells you when a web page changes, e.g. prices. Not now: not about websites, web apps or traffic; could sell as a client service. From: Vp_4em-d7SE.
 - **Docling** ([link](https://github.com/docling-project/docling)): turns PDFs and office files into text AI can use. Not now: not about websites, web apps or traffic; useful if your app reads documents. From: Vp_4em-d7SE.
 - **Open Notebook** ([link](https://github.com/lfnovo/open-notebook)): private NotebookLM alternative. Not now: not about websites, web apps or traffic. From: Vp_4em-d7SE.
