@@ -30,7 +30,6 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Agent Client Protocol** ([link](https://agentclientprotocol.com/)): standard that lets an app talk to a coding agent, so your own app can use your subscription. Not now: used in toggle 12 but had no tool entry. From: 4eGh7JGPm9M.
 - **Manus** ([link](https://manus.im/), not opened): all-in-one online agent. Not now: only named as one harness among several. From: 5p-sq8v3OXw, tu4rU4YD1Jk.
 - **Perplexity Computer** ([link](https://www.perplexity.ai/hub/blog/introducing-perplexity-computer), not opened): Perplexity's agent that does tasks for you. Not now: only named. From: 5p-sq8v3OXw.
-- **Claude Duet** ([link](https://claude.com/product/claude-duet)): Anthropic's proactive agent that works in your connected apps; included with Pro, Max, Ultra and Team plans. Not now: only named in the video; you may already have it on your plan. From: e-OkRl8pPBY.
 - **ChatGPT Dots** ([link](https://openai.com/index/introducing-dots/)): OpenAI's proactive assistants ("dots") that keep working on tasks; the creator likes it. Not now: only named. From: e-OkRl8pPBY.
 - **Kilo Code** ([link](https://github.com/Kilo-Org/kilocode)): open-source (MIT) AI coding agent for VS Code and JetBrains. Not now: only named. From: 3c4UyGRBnmM.
 - **Cline** ([link](https://github.com/cline/cline)): open-source (Apache-2.0) coding agent for the IDE, terminal and desktop. Not now: only named. From: 3c4UyGRBnmM.
