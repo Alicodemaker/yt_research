@@ -1,8 +1,8 @@
 ---
 title: "Making Money with AI Agents: Find the Demand First"
 link: https://www.youtube.com/watch?v=XUiGYSPjDXA
-status: New
-note: ""
+status: Filed
+note: "Guide: 03-idea-validation, 19-marketing-traffic, 02-ai-tools, 06-tools-not-used-yet. Used: check demand with Google Trends and live prices, businesses without a website, translated captions, research-skills; n8n and JetKVM listed. Also listed: the unnamed repo for businesses without websites."
 added: 2027-01-02
 ---
 

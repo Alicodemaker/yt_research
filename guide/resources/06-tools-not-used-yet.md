@@ -59,6 +59,14 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **DevStash** ([link](https://devstash.io/s/ptn23h4m)): page with the video's code and commands. Not now: only holds this video's code. From: NNS4a9_nY44.
 - **Zod** ([link](https://github.com/colinhacks/zod)): checks outside data in TypeScript (MIT); named in toggles 8 and 18. Not now: already used in those steps. From: NNS4a9_nY44.
 - **stripe-recommendations** ([link](https://github.com/t3dotgg/stripe-recommendations)): Theo's write-up on keeping Stripe payment state in sync (MIT). Not now: toggle 6 covers payments. From: 3c4UyGRBnmM.
+- **Oh My Pi** ([link](https://github.com/can1357/oh-my-pi)): MIT coding agent built on Pi with many extras, including a second model that watches and corrects a weaker one. Not now: you use Claude Code; the creator rates it A but calls it bloated and token-hungry (better lately). From: c9l0CYY1v6w, QPWLDkHJyQc, sUddxdQqeNc.
+- **Amp** ([link](https://ampcode.com), not opened: blocked): coding agent that picks the models for you (smart and fast modes, handoffs). Not now: only named in a tier list. From: c9l0CYY1v6w.
+- **ZCode** (link not found): desktop coding app with goals and loops, used with GLM and local models; pairs with your browser by QR code. Not now: you use Claude Code. From: c9l0CYY1v6w.
+- **Kimi Code** ([link](https://github.com/MoonshotAI/kimi-code)): MIT terminal coding agent from Moonshot AI. Not now: the creator found it buggy. From: c9l0CYY1v6w.
+- **Crush** ([link](https://github.com/charmbracelet/crush)): terminal coding agent from Charm (FSL-1.1-MIT licence, not plain open source). Not now: slow in the creator's test and asked for many permissions. From: c9l0CYY1v6w, QPWLDkHJyQc.
+- **Gemini CLI** ([link](https://github.com/google-gemini/gemini-cli)): Google's terminal coding agent (Apache-2.0). Not now: the creator ranks it at the bottom. From: c9l0CYY1v6w.
+- **Local Studio** ([link](https://github.com/sybil-solutions/local-studio)): 0xSero's MIT fork of T3 Code for running your own models. Not now: only for local models. From: sUddxdQqeNc, c9l0CYY1v6w.
+- **Canvi** ([link](https://github.com/0xSero/canvi)): shared canvas on your Tailscale network where agents publish pages, reports and decks and take comments. Not now: Claude's own artifacts do the job; the creator says try it or build your own. From: qFAfAFGcIc0, QPWLDkHJyQc, bIiczh79rmY.
 
 ## Running agents from elsewhere, voice and input
 
@@ -71,6 +79,9 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Voicepal** ([link](https://go.aliabdaal.com/voicepal/ytd); redirects to voicepal.me, blocked): phone app that turns talk into written text. Not now: not about building. From: C0jOKDJtK9s.
 - **Foqos** ([link](https://www.foqos.app/)): blocks distracting phone apps. Not now: personal focus, not building. From: e-OkRl8pPBY.
 - **Proxmox** ([link](https://www.proxmox.com/en/proxmox-virtual-environment)): turns an old computer into several virtual machines for agents. Not now: only if you need test machines; setup takes work. From: 4eGh7JGPm9M.
+- **KittyLitter** ([link](https://github.com/dnakov/litter)): iOS and Android app (GPL-3.0) to run Codex and Local Studio sessions from your phone. Not now: Claude Code has its own phone app. From: sUddxdQqeNc.
+- **Superwhisper** ([link](https://superwhisper.com), not opened: blocked): voice dictation app; the video says it runs models on your machine and still charges. Not now: Wispr Flow and Hex are listed. From: QPWLDkHJyQc, qFAfAFGcIc0.
+- **Parakeet** ([link](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)): NVIDIA speech-to-text model that Hex and other dictation apps use. Not now: a model inside apps, nothing to set up. From: bIiczh79rmY.
 
 ## Agents that control a computer or phone
 
@@ -83,6 +94,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Genspark** ([link](https://www.genspark.ai/)): all-in-one online agent with free starter credits. Not now: sponsor; video judged weak. From: xXS83RALMtc.
 - **Skydive** ([link](https://openai.com/index/meet-skydive/)): OpenAI's assistant in the ChatGPT desktop app (Mac, and Windows since 2026-12-18) that sees and operates your computer by voice or text. Not now: desktop control; open copies are listed. From: e-OkRl8pPBY, _CGNtui_HD0.
 - **agent-device** ([link](https://github.com/callstack/agent-device)): lets a coding agent drive phone simulators, emulators and real devices (MIT); T3 Code uses it. Not now: for mobile apps; not tested. From: 2KP_kolv7SQ.
+- **Brave** ([link](https://brave.com), not opened): web browser the creator has agents open their results in. Not now: Chrome or Edge works with Claude. From: G_vzZ07UW8E, bybSJb-ZAwc.
 
 ## App and site builders, design
 
@@ -151,6 +163,8 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **MotionSites Studio** ([link](https://studio.motionsites.ai)): plugin and web app to edit MotionSites prompts and images (the creator's own). Not now: extra service on top of the free skill. From: BzRTSMxIm7E.
 - **Trend Swipe File** ([link](https://selfmadewebdesigner.com/2027-trends); redirects to a blocked sign-up page): Figma file with examples of the 12 design trends for 2027. Not now: the trends are already in the design recipes. From: r5xwW3NHUTI.
 - **App Store Submission Checklist** ([link](https://mikeyappchecklist.netlify.app/)): checklist for sending an app to the stores. Free, but sent to your email (you sign up with it). Not now: toggle 10 has our list. From: RXdGe9mZOdo.
+- **Three.js** ([link](https://github.com/mrdoob/three.js)): MIT library for 3D in the browser; the creator asks agents to build games with it. Not now: toggle 5 uses it only through templates. From: c9l0CYY1v6w.
+- **Godot** ([link](https://github.com/godotengine/godot)): free game engine (MIT). Not now: games, not websites. From: QPWLDkHJyQc.
 
 ## Images, video, audio and animation
 
@@ -221,6 +235,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **AgentMail** ([link](https://www.agentmail.to/)): email inboxes for AI agents (API). Not now: only named. From: e-OkRl8pPBY.
 - **VidIQ** ([link](https://vidiq.com/)): YouTube topic and title research, also as a connector for Claude; named in toggle 19. Free to start; now works in Claude and ChatGPT. Not now: not tested. From: rjtZv2eXeR4.
 - **The Roundup** ([link](https://www.theroundup.so/)): AI Labs' daily AI newsletter; the page says "Launching soon" (waitlist only). Not now: news, not a build step. From: oTWUyW_bR-g.
+- **Repo that finds businesses with old or no websites** (link not found; not named in the video): takes Google Maps data for a city. Not now: no name to look up; toggle 19 has the manual way. From: XUiGYSPjDXA.
 
 ## Testing, security and privacy
 
@@ -238,6 +253,8 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **AIR Scanner** ([link](https://www.air.security/blog-posts/ai-hulud)): vendor's scanner for planted hooks in agent config files, skills, plugins and MCP servers (only the blog post read). Not now: vendor product; toggle 18 has the manual check. From: 8bEf5ffmYRQ.
 - **reCAPTCHA** ([link](https://developers.google.com/recaptcha)): Google's bot check for forms. Not now: Turnstile is our choice. From: 3c4UyGRBnmM.
 - **WireGuard** ([link](https://www.wireguard.com/)): open-source private network, an alternative to Tailscale. Not now: Tailscale is easier. From: cDg6VmrpETs.
+- **HackerOne** ([link](https://www.hackerone.com), not opened): platform for paid bug bounty programs; the creator lets agents test targets the programs allow. Not now: earning from bounties is not about building or marketing your sites. From: bybSJb-ZAwc, G_vzZ07UW8E.
+- **Bend** ([link](https://github.com/bendlang/bend)): programming language (Apache-2.0) where proofs check that the code follows your rules. Not now: your sites are TypeScript and Astro. From: qFAfAFGcIc0.
 
 ## Data, scraping and documents
 
@@ -258,6 +275,7 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Ignite** ([Egnyte](https://www.egnyte.com/) opened; that the captions' "Ignite" means it is unchecked): business file sharing. Not now: only named. From: KLRIjQHptxo.
 - **OpenStreetMap** ([link](https://www.openstreetmap.org/)): free map data, used for places inside TREK. Not now: only shown; could suit a client map, but its free map tiles have a [usage policy](https://operations.osmfoundation.org/policies/tiles/). From: 9g63h74T2kk.
 - **NotebookLM** ([link](https://notebooklm.google.com/); now redirects to notebook.google.com, blocked): Google's tool for studying your own sources. Not now: only named for learning. From: tu4rU4YD1Jk.
+- **Project Gutenberg** ([link](https://www.gutenberg.org), not opened): free books; the creator's agent fills a library app from it. Not now: a content source for one app idea. From: QPWLDkHJyQc.
 
 ## Business tools
 
@@ -285,6 +303,10 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Ben AI's fact-checker, process-interviewer and skill-builder skills** ([free page](https://c.benai.co/tugtc-free), not opened: sign-up form behind a bot check): check facts, interview you before building a skill, apply skill best practices (behind his free or paid pages). Not now: gated; skill-creator and grilling cover building. From: rjtZv2eXeR4.
 - **Poe** ([link](https://poe.com/); blocked by a bot check): chat app with several models. Not now: only named. From: tu4rU4YD1Jk.
 - **MacVince's top Mac apps** ([link](https://kasbu.bio/macvince); the page needs JavaScript): his list of favourite Mac apps. Not now: Mac only, not web work. From: BlSCtaANr9o.
+- **Google AI Ultra** (link not checked): Google's top paid AI plan; the video says about $200 a month with storage and GPU hours (not checked). Not now: you pay for Claude. From: JmGhJ97kgww.
+- **n8n** ([link](https://n8n.io), not opened): builds workflows such as sorting support tickets and drafting replies; the creator sees it sold to large companies. Not now: toggle 15 and Activepieces cover automations. From: XUiGYSPjDXA.
+- **JetKVM** ([link](https://jetkvm.com), not opened: blocked): small hardware that controls a computer remotely; the creator's example of a product with demand and few sellers. Not now: an example, not a tool for sites. From: XUiGYSPjDXA.
+- **Job sites: Y Combinator jobs, RemoteOK, Wellfound, Built In, Indeed** (links not opened): the creator's agent searches them for jobs. Not now: job hunting, not building or marketing sites. From: G_vzZ07UW8E.
 
 ## Travel and remote access
 
@@ -306,6 +328,14 @@ Every tool, repo, skill or site that filing left out of the guide, so you can pi
 - **Andrej Karpathy's YouTube** ([channel](https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ)): how language models work. Not now: learning, not a build step. From: ofQWyI0RL-4.
 - **AI Engineering (book)** ([link](https://github.com/chiphuyen/aie-book)): Chip Huyen's book; he also reads Designing Machine Learning Systems and Designing Data-Intensive Applications. Not now: background reading. From: ofQWyI0RL-4.
 - **StrataScratch** ([link](https://www.stratascratch.com/)): data science interview practice (affiliate link in the description). Free to start. Not now: not about building sites. From: tu4rU4YD1Jk.
+- **LM Studio** ([link](https://lmstudio.ai), not opened: blocked): app to run models on your own computer; recommended for MacBooks. Not now: you work in Claude Code. From: G_vzZ07UW8E, sUddxdQqeNc.
+- **ExLlamaV3 (EXL3)** ([link](https://github.com/turboderp-org/exllamav3)): MIT library to run squeezed models on home graphics cards. Not now: only for local models. From: G_vzZ07UW8E.
+- **This Is Local AI** (link not found): 0xSero's benchmark site for open models on home hardware. Not now: only for local models. From: sUddxdQqeNc.
+- **local.ai registry** (link not checked; the name as heard): registry where people list their hardware and setups for running models. Not now: only for local models. From: G_vzZ07UW8E.
+- **Quadrillion** ([link](https://quadrillion.ai), not opened: blocked): research chat with free GPU time while it launches, mentioned by a caller. Not now: ML research, not sites. From: JmGhJ97kgww, bIiczh79rmY.
+- **Omarchy** ([link](https://github.com/basecamp/omarchy)): MIT Linux setup by DHH that the creator runs agents on. Not now: you use Android, Windows and cloud sessions. From: rI0gtGvtdKY, QPWLDkHJyQc.
+- **Artificial Analysis** ([link](https://artificialanalysis.ai), not opened): site that compares AI models on benchmarks, price and speed. Not now: toggle 14 says to compare on your own prompts. From: c9l0CYY1v6w, sUddxdQqeNc.
+- **AI hardware: Intel Arc B70, Nvidia RTX 3090, Nvidia DGX Spark, AWS Trainium** (links not opened): graphics cards, a desktop box and cloud chips for running models. Not now: paid hardware, only for running your own models. From: G_vzZ07UW8E, sUddxdQqeNc, c9l0CYY1v6w, JmGhJ97kgww.
 
 ## Other small or desktop-app kits
 

@@ -1,8 +1,8 @@
 ---
 title: "What Would You Actually Use an AI Agent For?"
 link: https://www.youtube.com/watch?v=bIiczh79rmY
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-tools-not-used-yet. Used: Parakeet, Quadrillion, Canvi source. Teaching talk: nothing that changes a step."
 added: 2027-01-02
 ---
 

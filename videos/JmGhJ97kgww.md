@@ -1,8 +1,8 @@
 ---
 title: "Why I Like DeepSeek’s Speed When GPT Gets Stuck in a Loop"
 link: https://www.youtube.com/watch?v=JmGhJ97kgww
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-tools-not-used-yet. Used: Google AI Ultra, Quadrillion. Model opinions and decoder training change no step. Also listed: AI hardware (Trainium)."
 added: 2027-01-02
 ---
 

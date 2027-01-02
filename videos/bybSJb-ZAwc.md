@@ -1,8 +1,8 @@
 ---
 title: "How I Make Money with Local AI Agents | Using Free Intelligence to Make Money"
 link: https://www.youtube.com/watch?v=bybSJb-ZAwc
-status: New
-note: ""
+status: Filed
+note: "Guide: 06-tools-not-used-yet. Used: HackerOne, Brave. Rest (content, relationships, verifiable goals) is already in the guide; money figures left out."
 added: 2027-01-02
 ---
 
